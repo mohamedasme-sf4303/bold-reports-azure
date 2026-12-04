@@ -1,0 +1,1737 @@
+@using Syncfusion.Server.Base.Helpers
+@{
+    ViewBag.Title = T["AI Assistant"].Value + " - " + _globalAppSettings.SystemSettings.OrganizationName;
+    var reportServerResourceUrl = _globalAppSettings.SystemSettings.CDNLink.TrimEnd('/');
+    var showTokenUsage = (ViewBag.AiAssistIsBoldAiProvider as bool?) == true;
+
+    // AI Assistant actions shown at the start of the shared page header's icon list (before Help / Notifications / Profile).
+    // Wired by wwwroot/Scripts/AI/AssistChat.js through the reports-ai-*-button classes.
+    Func<dynamic, object> aiHeaderActions = @<text>
+        <li class="icon-list-item ai-header-action reports-ai-new-chat-button">
+            <button type="button" class="ai-header-new-chat" title="@T["New Chat"]">@T["New Chat"]</button>
+        </li>
+        <li class="icon-list-item ai-header-action reports-ai-history-button">
+            <button type="button" class="ai-header-icon-btn" title="@T["History"]" aria-controls="thread-pane" aria-expanded="false">
+                <span class="e-icons e-history" aria-hidden="true"></span>
+            </button>
+        </li>
+        @if (showTokenUsage)
+        {
+            <li class="icon-list-item ai-header-action reports-ai-usage-button">
+                <button type="button" class="ai-header-icon-btn" title="View token usage">
+                    <span class="e-icons e-chart" aria-hidden="true"></span>
+                </button>
+            </li>
+        }
+        <li class="icon-list-item ai-header-separator" role="separator" aria-orientation="vertical"></li>
+    </text>;
+
+}
+
+
+@section styles{
+    <link href="https://cdn.syncfusion.com/ej2/34.1.29/ej2-base/styles/tailwind3.css" rel="stylesheet" />
+    <link href="https://cdn.syncfusion.com/ej2/34.1.29/ej2-interactive-chat/styles/tailwind3.css" rel="stylesheet" />
+    <link href="https://cdn.syncfusion.com/ej2/34.1.29/ej2-inputs/styles/tailwind3.css" rel="stylesheet" />
+    <link href="https://cdn.syncfusion.com/ej2/34.1.29/ej2-buttons/styles/tailwind3.css" rel="stylesheet" />
+    <link href="https://cdn.syncfusion.com/ej2/34.1.29/ej2-navigations/styles/tailwind3.css" rel="stylesheet" />
+    <link href="https://cdn.syncfusion.com/ej2/34.1.29/ej2-lists/styles/tailwind3.css" rel="stylesheet" />
+    <link href="https://cdn.syncfusion.com/ej2/34.1.29/ej2-notifications/styles/tailwind3.css" rel="stylesheet" />
+    <link href="https://cdn.syncfusion.com/ej2/34.1.29/ej2-popups/styles/tailwind3.css" rel="stylesheet" />
+    <link href="https://cdn.syncfusion.com/ej2/34.1.29/ej2-dropdowns/styles/tailwind3.css" rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/systemjs/0.19.38/system.js"></script>
+    <script src="https://cdn.syncfusion.com/ej2/34.1.29/dist/ej2.min.js" type="text/javascript"></script>
+    <script src="systemjs.config.js"></script>
+    <style>
+        html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; }
+        #base-footer-div {
+            display: none !important;
+        }
+        /* The page is a column: upgrade banner, page header, chat. The chat takes whatever height is left, so a banner above it
+           no longer pushes the page past the viewport (which showed a second, outer scrollbar). */
+        #server-app-container {
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+        #server-app-container #content-area {
+            display: flex;
+            flex-direction: column;
+            flex: 1 1 auto;
+            float: none;
+            min-height: 0;
+            margin-bottom: 0;
+        }
+        .reporting-ai-assist-shell {
+            display: flex;
+            flex-direction: column;
+            flex: 1 1 auto;
+            min-height: 0;
+            width: 100%;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .reporting-ai-assist-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            height: 54px;
+            padding: 0 16px;
+            border-bottom: 1px solid #dee2e6;
+            flex: 0 0 auto;
+            background: #fff;
+        }
+        .reporting-ai-assist-header .header-icon {
+            font-size: 18px;
+        }
+        .reporting-ai-assist-header .header-title {
+            font-size: 16px;
+            font-weight: 600;
+        }
+        .reporting-ai-assist-body {
+            display: flex;
+            flex: 1 1 auto;
+            min-height: 0;
+            overflow: hidden;
+            position: relative;
+        }
+        .thread-pane {
+            position: fixed;
+            top: var(--reports-ai-history-top, 56px);
+            right: 0;
+            bottom: 0;
+            width: 360px;
+            max-width: 100%;
+            box-sizing: border-box;
+            z-index: 1001;
+            border-left: 1px solid #d8dee8;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            background: #f6f7f9;
+            color: #111827;
+            box-shadow: -18px 0 36px rgba(15, 23, 42, 0.08);
+        }
+        .thread-pane[hidden] {
+            display: none;
+        }
+        .thread-pane-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex: 0 0 auto;
+            height: 48px;
+            padding: 0 16px;
+            border-bottom: 1px solid #d8dee8;
+            background: #fff;
+            font-family: inherit;
+            font-size: 14px;
+            font-weight: 700;
+            color: #111827;
+        }
+        .thread-pane-close {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 28px;
+            height: 28px;
+            padding: 0;
+            border: none;
+            border-radius: 4px;
+            background: transparent;
+            color: #6b7280;
+            cursor: pointer;
+        }
+        .thread-pane-close:hover,
+        .thread-pane-close:focus-visible {
+            background-color: #f3f4f6;
+            color: #111827;
+        }
+        .thread-pane-search {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            flex: 0 0 auto;
+            padding: 16px 24px 12px 16px;
+            border-bottom: 1px solid #d8dee8;
+            background: #f6f7f9;
+        }
+        .thread-pane-search-icon {
+            flex: 0 0 auto;
+            font-size: 16px;
+            color: #6b7280 !important;
+        }
+        /* ID selector + !important: global input[type=text] styles would otherwise draw a full textbox border/focus ring */
+        #thread-pane .thread-pane-search #thread-pane-search-input {
+            flex: 1 1 auto;
+            min-width: 0;
+            width: auto;
+            height: 28px;
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0 !important;
+            border: none !important;
+            border-bottom: 1px solid #6b7280 !important;
+            border-radius: 0 !important;
+            background: transparent !important;
+            box-shadow: none !important;
+            outline: none !important;
+            font-family: inherit;
+            font-size: 14px;
+            line-height: 20px;
+            color: #111827;
+            -webkit-appearance: none;
+            appearance: none;
+        }
+        #thread-pane .thread-pane-search #thread-pane-search-input::placeholder {
+            color: #6b7280;
+            opacity: 1;
+        }
+        #thread-pane .thread-pane-search #thread-pane-search-input:hover {
+            border: none !important;
+            border-bottom: 1px solid #374151 !important;
+            box-shadow: none !important;
+            outline: none !important;
+            background: transparent !important;
+        }
+        #thread-pane .thread-pane-search #thread-pane-search-input:focus {
+            border: none !important;
+            border-bottom: 2px solid #e3165b !important;
+            box-shadow: none !important;
+            outline: none !important;
+            background: transparent !important;
+        }
+        #thread-pane .thread-pane-search #thread-pane-search-input::-ms-clear {
+            display: none;
+        }
+        #thread-pane .thread-pane-search #thread-pane-search-input::-webkit-search-cancel-button {
+            display: none;
+        }
+        .thread-pane-search-clear {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex: 0 0 auto;
+            width: 24px;
+            height: 24px;
+            padding: 0;
+            border: none;
+            border-radius: 4px;
+            background: transparent;
+            color: #374151;
+            font-size: 12px;
+            cursor: pointer;
+        }
+        .thread-pane-search-clear[hidden] {
+            display: none;
+        }
+        .thread-pane-search-clear:hover,
+        .thread-pane-search-clear:focus-visible {
+            background-color: #e5e7eb;
+            color: #111827;
+        }
+        .thread-pane-empty {
+            padding: 24px 16px;
+            text-align: center;
+            font-size: 13.5px;
+            color: #6b7280;
+        }
+        .thread-pane-empty[hidden] {
+            display: none;
+        }
+        .thread-pane-content {
+            flex: 1 1 auto;
+            min-height: 0;
+            overflow: auto;
+            padding: 8px;
+        }
+        #conversation-list,
+        #conversation-list.e-listview,
+        #conversation-list .e-list-parent {
+            border: none !important;
+            background: transparent !important;
+            background-color: transparent !important;
+            margin-top: 8px;
+        }
+        #conversation-list.e-listview .e-list-item,
+        #conversation-list .e-list-item,
+        #conversation-list .e-list-item.e-active,
+        #conversation-list.e-listview .e-list-item.e-active,
+        #conversation-list .e-list-item.e-focused,
+        #conversation-list.e-listview .e-list-item.e-focused,
+        #conversation-list.e-listview .e-list-item:focus,
+        #conversation-list.e-listview .e-list-item:active {
+            border: none !important;
+            border-radius: 6px !important;
+            background: transparent !important;
+            background-color: transparent !important;
+            color: #374151 !important;
+            margin-bottom: 2px;
+            cursor: pointer;
+            outline: none !important;
+            box-shadow: none !important;
+            transition: background-color 0.15s ease;
+        }
+        /* Hover: subtle light highlight on any item */
+        #conversation-list.e-listview .e-list-item:hover,
+        #conversation-list.e-listview .e-list-item.e-hover,
+        #conversation-list .e-list-item:hover,
+        #conversation-list .e-list-item.e-hover {
+            background-color: #f3f4f6 !important;
+            color: #111827 !important;
+        }
+        /* Current chat: stays highlighted whenever the sidebar shows it (light blue row, clearly different from the grey hover) */
+        #conversation-list.e-listview .e-list-item.active-thread,
+        #conversation-list .e-list-item.active-thread {
+            background-color: #e8f0ff !important;
+            box-shadow: none !important;
+            color: #111827 !important;
+            font-weight: 500;
+        }
+        #conversation-list.e-listview .e-list-item.active-thread:hover,
+        #conversation-list .e-list-item.active-thread:hover {
+            background-color: #dce8ff !important;
+        }
+        #conversation-list .e-list-item .e-list-text,
+        #conversation-list.e-listview .e-list-item .e-list-text,
+        #conversation-list.e-listview .e-list-item.e-active .e-list-text {
+            color: #374151 !important;
+            font-size: 13.5px;
+            display: block;
+            flex: 1 1 auto;
+            min-width: 0;
+            text-overflow: ellipsis;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+        #conversation-list.e-listview .e-list-item.active-thread .e-list-text,
+        #conversation-list .e-list-item.active-thread .e-list-text {
+            color: #111827 !important;
+            font-weight: 500;
+        }
+        #conversation-list .e-text-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            min-width: 0;
+            padding: 4px 8px;
+        }
+        /* Right edge of a row: the date by default; on hover the date is replaced by the delete icon (same slot, no layout shift). */
+        #conversation-list .thread-meta {
+            display: inline-grid;
+            flex: 0 0 auto;
+            align-items: center;
+            justify-items: end;
+            min-width: 36px;
+        }
+        #conversation-list .thread-meta > * {
+            grid-area: 1 / 1;
+        }
+        #conversation-list .thread-date {
+            color: #6b7280;
+            font-size: 12px;
+            white-space: nowrap;
+        }
+        #conversation-list .thread-meta .delete-icon {
+            visibility: hidden;
+        }
+        #conversation-list .e-list-item:hover .thread-date,
+        #conversation-list .e-list-item.e-hover .thread-date {
+            visibility: hidden;
+        }
+        #conversation-list .e-list-item:hover .thread-meta .delete-icon,
+        #conversation-list .e-list-item.e-hover .thread-meta .delete-icon {
+            visibility: visible;
+        }
+        #conversation-list .delete-icon {
+            cursor: pointer;
+            flex: 0 0 auto;
+            color: #9ca3af !important;
+            font-size: 14px;
+        }
+        #conversation-list .delete-icon:hover {
+            color: #ef4444 !important;
+        }
+        /* Click feedback: the global Syncfusion ripple (enableRipple) and the e-text-content
+           selected/focus states paint a solid dark block over the clicked chat. Keep it flat. */
+        #conversation-list .e-ripple-element,
+        #conversation-list .e-ripple-element::before,
+        #conversation-list .e-ripple-element::after {
+            display: none !important;
+            background: transparent !important;
+            background-color: transparent !important;
+            opacity: 0 !important;
+        }
+        #conversation-list .e-list-item.e-ripple,
+        #conversation-list .e-list-item .e-ripple {
+            overflow: visible;
+        }
+        #conversation-list .e-list-item .e-text-content,
+        #conversation-list .e-list-item.e-active .e-text-content,
+        #conversation-list .e-list-item.e-focused .e-text-content,
+        #conversation-list .e-list-item.e-hover .e-text-content,
+        #conversation-list .e-list-item:hover .e-text-content,
+        #conversation-list .e-list-item:active .e-text-content {
+            background: transparent !important;
+            background-color: transparent !important;
+            box-shadow: none !important;
+            outline: none !important;
+            border: none !important;
+        }
+        #conversation-list .e-list-item {
+            -webkit-tap-highlight-color: transparent;
+            user-select: none;
+        }
+        #conversation-list .e-list-item:active,
+        #conversation-list.e-listview .e-list-item:active {
+            background-color: #e5e7eb !important;
+        }
+        .ai-model {
+            flex: 1 1 auto;
+            min-width: 0;
+            overflow: hidden;
+            position: relative;
+        }
+        #reporting-ai-assist-placeholder {
+            height: 100%;
+            width: 100%;
+            position: relative;
+        }
+        #reporting-ai-assist-placeholder.e-aiassistview,
+        #reporting-ai-assist-placeholder .e-aiassistview {
+            border: none;
+            border-radius: 0;
+            height: 100%;
+        }
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-toggle .e-spinner-pane,
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-timeline .e-stage-spinner .e-spinner-pane {
+            background-color: transparent !important;
+        }
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-toggle .e-spinner-inner svg circle,
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-toggle .e-spinner-inner svg path {
+            fill: var(--primary-color, #0565ff) !important;
+            stroke: var(--primary-color, #0565ff) !important;
+        }
+        #reporting-ai-assist-placeholder .e-view-content {
+            height: calc(100% - 72px) !important;
+        }
+        /* No grey shimmer skeleton: the live "How this was answered" header is the loading state */
+        #reporting-ai-assist-placeholder .e-content > .e-output-container:not([id]):has(.e-skeleton) {
+            display: none !important;
+        }
+        /* "How this was answered" header: chevron, title, step count, elapsed time, status pill on the right */
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-header {
+            display: block;
+        }
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-toggle {
+            box-sizing: border-box;
+            width: 100%;
+            min-height: 36px;
+            gap: 10px;
+            padding: 0;
+            background: transparent;
+            border-radius: 8px;
+        }
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-toggle:disabled {
+            opacity: 1;
+            cursor: default;
+        }
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-toggle .e-toggle-icon {
+            order: -1;
+            flex: 0 0 auto;
+            color: #374151;
+        }
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-toggle .e-icons.e-check {
+            display: none;
+        }
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-toggle .e-toggle-text {
+            display: flex;
+            flex: 1 1 auto;
+            align-items: center;
+            gap: 10px;
+            min-width: 0;
+            text-align: left;
+        }
+        #reporting-ai-assist-placeholder .ai-think-title {
+            flex: 0 0 auto;
+            font-size: 14px;
+            font-weight: 600;
+            line-height: 20px;
+            color: #0f172a;
+        }
+        #reporting-ai-assist-placeholder .ai-think-steps {
+            flex: 0 0 auto;
+            font-size: 12px;
+            font-weight: 400;
+            color: #6b7280;
+        }
+        #reporting-ai-assist-placeholder .ai-think-time {
+            flex: 0 0 auto;
+            white-space: nowrap;
+            padding: 1px 8px;
+            border-radius: 10px;
+            background: #eef0f5;
+            font-size: 11px;
+            font-weight: 600;
+            line-height: 16px;
+            color: #374151;
+        }
+        #reporting-ai-assist-placeholder .ai-think-status {
+            flex: 0 0 auto;
+            margin-left: auto;
+            padding: 2px 10px;
+            border-radius: 12px;
+            font-size: 11px;
+            font-weight: 600;
+            line-height: 16px;
+            white-space: nowrap;
+        }
+        #reporting-ai-assist-placeholder .ai-think-status-running { background: #eaf0ff; color: #2f4fa8; }
+        #reporting-ai-assist-placeholder .ai-think-status-complete { background: #e3f5ec; color: #0b6b3a; }
+        #reporting-ai-assist-placeholder .ai-think-status-failed,
+        #reporting-ai-assist-placeholder .ai-think-status-cancelled { background: #fde8ee; color: #c0123c; }
+        /* Thinking description = cancelled note + STEPS heading + trace footer. Header and timeline are siblings of it,
+           so the description is laid out with CSS order: header, note, STEPS, timeline, footer. */
+        #reporting-ai-assist-placeholder .e-thinking-active,
+        #reporting-ai-assist-placeholder .e-thinking-finished {
+            display: flex;
+            flex-direction: column;
+        }
+        #reporting-ai-assist-placeholder .e-thinking-finished > .e-aiassist-thinking-header { order: 1; }
+        #reporting-ai-assist-placeholder .e-thinking-finished > .e-thinking-response-content { order: 2; display: contents; }
+        #reporting-ai-assist-placeholder .e-thinking-finished > .e-aiassist-thinking-timeline,
+        #reporting-ai-assist-placeholder .e-thinking-finished > .e-single-stage-container { order: 4; }
+        /* While a run is rendering, the header shows only the step in progress below its title; the full step list opens on click */
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-toggle .e-active-spinner {
+            display: none;
+        }
+        #reporting-ai-assist-placeholder .ai-live-step {
+            padding: 0 0 0 22px;
+            font-size: 12px;
+            line-height: 18px;
+            color: #6b7280;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        #reporting-ai-assist-placeholder .e-thinking-active:has(.e-timeline-expanded) .ai-live-step {
+            display: none;
+        }
+        #reporting-ai-assist-placeholder .ai-think-note {
+            order: 2;
+            padding: 0 0 0 22px;
+            font-size: 12px;
+            font-weight: 600;
+            line-height: 18px;
+            color: #6b7280;
+        }
+        #reporting-ai-assist-placeholder .e-thinking-finished:has(.e-timeline-expanded) .ai-think-note {
+            display: none;
+        }
+        #reporting-ai-assist-placeholder .ai-think-steps-heading {
+            order: 3;
+            display: none;
+            padding: 12px 0 4px 22px;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: #94a3b8;
+        }
+        #reporting-ai-assist-placeholder .e-thinking-finished:has(.e-timeline-expanded) .ai-think-steps-heading {
+            display: block;
+        }
+        #reporting-ai-assist-placeholder .ai-think-footer {
+            order: 5;
+            display: none;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 0 0 22px;
+        }
+        #reporting-ai-assist-placeholder .e-thinking-finished:has(.e-timeline-expanded) .ai-think-footer {
+            display: flex;
+        }
+        #reporting-ai-assist-placeholder .ai-trace-label {
+            font-family: Consolas, "Courier New", monospace;
+            font-size: 11px;
+            color: #94a3b8;
+        }
+        #reporting-ai-assist-placeholder .ai-trace-id {
+            color: #7d93c0;
+        }
+        #reporting-ai-assist-placeholder .ai-trace-copy {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 6px;
+            border: none;
+            border-radius: 6px;
+            background: transparent;
+            font-family: inherit;
+            font-size: 12px;
+            font-weight: 600;
+            color: #334155;
+            cursor: pointer;
+        }
+        #reporting-ai-assist-placeholder .ai-trace-copy:hover,
+        #reporting-ai-assist-placeholder .ai-trace-copy:focus-visible {
+            background: #f1f5f9;
+        }
+        #reporting-ai-assist-placeholder .ai-trace-copy:focus-visible {
+            outline: 2px solid var(--primary-color, #0565ff);
+            outline-offset: 1px;
+        }
+        #reporting-ai-assist-placeholder .ai-trace-copied {
+            color: #0b6b3a;
+        }
+        /* Syncfusion caps an opened step list at max-height 2000px (single step: 1000px) with overflow visible, so a long run
+           (long reasoning text, many tool calls) spilled out of its box and the trace line, Copy trace and the answer were
+           drawn on top of the last steps. The list grows with its content instead; collapsed stays 0 (Syncfusion rule). */
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-timeline.e-timeline-expanded,
+        #reporting-ai-assist-placeholder .e-single-stage-container.e-timeline-expanded {
+            max-height: none;
+            overflow: visible;
+        }
+        /* Timeline: compact rows, green tick for done, hollow grey circle for steps that never finished (cancelled) */
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-timeline {
+            border: none;
+            padding: 0 0 0 22px;
+        }
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-timeline .e-timeline-content {
+            font-size: 12px;
+            line-height: 18px;
+            color: #1f2937;
+            word-break: break-word;
+        }
+        /* plain bullets, not "1. 2. 3." list numbers */
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-timeline .e-timeline-items,
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-timeline .e-timeline-item {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-timeline .e-timeline-item::marker {
+            content: "";
+        }
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-timeline .e-timeline-content p {
+            margin: 0;
+        }
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-timeline .e-thinking-timeline-item-container {
+            align-items: flex-start;
+            margin: 0;
+        }
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-timeline .e-thinking-timeline-item-container .content {
+            padding: 0 0 12px 12px;
+            margin: 0;
+        }
+        /* 16px status dots: green with a white tick when done, hollow grey when the step never finished */
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-timeline .e-thinking-timeline-item-container .indicator:not(.e-stage-spinner) {
+            box-sizing: border-box;
+            width: 16px;
+            height: 16px;
+            min-width: 16px;
+            min-height: 16px;
+            margin-top: 1px;
+            border: 1.5px solid #16a34a;
+            border-radius: 50%;
+            background: #16a34a;
+            color: #fff;
+            font-size: 9px;
+            line-height: 1;
+        }
+        /* Step in progress: Syncfusion draws a 32px bordered spinner circle (and its svg is forced to 20px), which made the row taller,
+           pushed the text right and clipped the circle. Draw it as the same 16px circle as the other rows. */
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-timeline .e-thinking-timeline-item-container .indicator.e-stage-spinner {
+            box-sizing: border-box;
+            width: 16px;
+            height: 16px;
+            min-width: 16px;
+            min-height: 16px;
+            margin-top: 1px;
+            padding: 0;
+            border: none;
+            background: transparent;
+            overflow: visible;
+        }
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-timeline .e-thinking-timeline-item-container .indicator.e-stage-spinner .e-spinner-pane {
+            width: 16px;
+            height: 16px;
+            background: transparent !important;
+        }
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-timeline .e-thinking-timeline-item-container .indicator.e-stage-spinner svg {
+            width: 16px !important;
+            height: 16px !important;
+            padding: 0;
+        }
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-timeline .e-thinking-timeline-item-container .indicator.ai-step-cancelled {
+            border-color: #cbd5e1;
+            background: #fff;
+            color: transparent;
+        }
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-timeline .e-thinking-timeline-item-container .indicator.ai-step-cancelled::before {
+            content: "";
+        }
+        #reporting-ai-assist-placeholder .e-aiassist-thinking-timeline .e-thinking-timeline-item-container .progress-line::after {
+            top: 18px;
+            height: calc(100% + 10px);
+            width: 1px;
+            background-color: #e2e8f0;
+        }
+        /* A run with exactly one step (for example only "Answer delivered.") is drawn by Syncfusion as a bordered box,
+           not as a timeline. Restyle that box as one timeline row so it matches runs with two or more steps (Bold BI). */
+        #reporting-ai-assist-placeholder .e-single-stage-container {
+            align-items: flex-start;
+            gap: 12px;
+            padding: 0 0 12px 22px;
+            border: none;
+            border-radius: 0;
+            background: transparent;
+            font-size: 12px;
+            line-height: 18px;
+        }
+        #reporting-ai-assist-placeholder .e-single-stage-container.e-timeline-expanded {
+            margin-top: 0;
+        }
+        #reporting-ai-assist-placeholder .e-single-stage-container .e-single-stage-content {
+            color: #1f2937;
+            word-break: break-word;
+        }
+        #reporting-ai-assist-placeholder .e-single-stage-container .e-single-stage-content p {
+            margin: 0;
+        }
+        #reporting-ai-assist-placeholder .e-single-stage-container:not(:has(.e-stage-icon))::before {
+            content: "";
+            flex: 0 0 16px;
+            box-sizing: border-box;
+            width: 16px;
+            height: 16px;
+            margin-top: 1px;
+            border: 1.5px solid #16a34a;
+            border-radius: 50%;
+            background: #16a34a url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'><path d='M4.5 8.3l2.4 2.4 4.6-5'/></svg>") center / 16px 16px no-repeat;
+        }
+        #reporting-ai-assist-placeholder .e-single-stage-container.e-stage-failed:not(:has(.e-stage-icon))::before {
+            border-color: #dc2626;
+            background: #dc2626 url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round'><path d='M5.2 5.2l5.6 5.6M10.8 5.2l-5.6 5.6'/></svg>") center / 16px 16px no-repeat;
+        }
+        #reporting-ai-assist-placeholder .e-single-stage-container.e-stage-inprogress:not(:has(.e-stage-icon))::before {
+            border-color: #bfdbfe;
+            border-top-color: var(--primary-color, #0565ff);
+            background: transparent;
+            animation: ai-single-step-spin 0.9s linear infinite;
+        }
+        @@keyframes ai-single-step-spin {
+            to { transform: rotate(360deg); }
+        }
+        @@media (prefers-reduced-motion: reduce) {
+            #reporting-ai-assist-placeholder .e-single-stage-container.e-stage-inprogress:not(:has(.e-stage-icon))::before {
+                animation: none;
+            }
+        }
+        /* cancelled single step keeps its own hollow-circle icon */
+        #reporting-ai-assist-placeholder .e-single-stage-container .e-stage-icon.ai-step-cancelled {
+            flex: 0 0 16px;
+            box-sizing: border-box;
+            width: 16px;
+            height: 16px;
+            margin-top: 1px;
+            padding: 0;
+            border: 1.5px solid #cbd5e1;
+            border-radius: 50%;
+            background: #fff;
+        }
+        #reporting-ai-assist-placeholder .e-single-stage-container .e-stage-icon.ai-step-cancelled::before {
+            content: "";
+        }
+        .reports-ai-usage-popup {
+            width: 360px;
+            max-width: calc(100vw - 32px);
+            padding: 16px;
+            border: 1px solid #d7dce3;
+            border-radius: 4px;
+            background: #fff;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+            z-index: 10000;
+        }
+        .reports-ai-usage-header {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+        .reports-ai-usage-header strong {
+            font-size: 14px;
+            color: #1f2937;
+        }
+        .reports-ai-usage-loading {
+            font-size: 12px;
+            color: #667085;
+        }
+        .reports-ai-usage-list {
+            margin: 0;
+        }
+        .reports-ai-usage-list > div {
+            display: flex;
+            justify-content: space-between;
+            gap: 16px;
+            padding: 10px 0;
+            border-top: 1px solid #eef0f3;
+        }
+        .reports-ai-usage-list dt,
+        .reports-ai-usage-list dd {
+            margin: 0;
+            font-size: 13px;
+        }
+        .reports-ai-usage-list dd {
+            font-weight: 600;
+            color: #1f2937;
+        }
+        .reports-ai-usage-list .remaining dd {
+            color: var(--primary-color, #4f46e5);
+        }
+        .reports-ai-usage-error {
+            font-size: 13px;
+            color: #d92d20;
+        }
+        #reporting-ai-assist-placeholder .e-banner-view {
+            align-items: center;
+            display: flex;
+            flex: 1 1 auto;
+            justify-content: center;
+            margin-left: 0;
+            min-height: 0;
+            width: 100%;
+        }
+        #reporting-ai-assist-placeholder .banner-content {
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            gap: 10px;
+        }
+        #reporting-ai-assist-placeholder .banner-content .e-assistview-icon::before {
+            font-size: 35px;
+        }
+        #reporting-ai-assist-placeholder .banner-content h3 {
+            margin: 0;
+            font-size: 28px;
+            line-height: 1.2;
+            font-weight: 600;
+        }
+        #reporting-ai-assist-placeholder .banner-content i {
+            color: #5f6f82;
+            font-size: 16px;
+            line-height: 1.5;
+        }
+        #reporting-ai-assist-placeholder .banner-content .activation-warning-msg {
+            color: #d9383a;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.5;
+            margin: 0;
+        }
+        #reporting-ai-assist-placeholder .banner-content .session-error-msg {
+            color: #d9383a;
+            font-size: 16px;
+            font-weight: 500;
+            line-height: 1.5;
+            margin: 0;
+            max-width: 640px;
+        }
+        #reporting-ai-assist-placeholder .banner-content .ai-license-error {
+            align-items: center;
+            background-color: #fff5f5;
+            border: 1px solid #d9383a;
+            border-radius: 4px;
+            display: flex;
+            gap: 16px;
+            max-width: 640px;
+            padding: 20px 24px;
+            text-align: left;
+            width: calc(100% - 48px);
+        }
+        #reporting-ai-assist-placeholder .banner-content .ai-license-error.rate-limit-error {
+            background-color: #fffcf0;
+            border-color: #d4a017;
+        }
+        #reporting-ai-assist-placeholder .banner-content .ai-license-error.rate-limit-error .ai-license-error-icon {
+            color: #b8860b;
+        }
+        #reporting-ai-assist-placeholder .banner-content .ai-license-error.rate-limit-error .ai-license-error-content strong {
+            color: #8b6914;
+        }
+        #reporting-ai-assist-placeholder .banner-content .ai-license-error-icon {
+            color: #d9383a;
+            flex: 0 0 auto;
+            font-size: 28px;
+        }
+        #reporting-ai-assist-placeholder .banner-content .ai-license-error-content {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        #reporting-ai-assist-placeholder .banner-content .ai-license-error-content strong {
+            color: #b42318;
+            font-size: 16px;
+            font-weight: 600;
+        }
+        #reporting-ai-assist-placeholder .banner-content .ai-license-error-content span {
+            color: #344054;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        #reporting-ai-assist-placeholder .banner-content .ai-license-success {
+            align-items: center;
+            background-color: #f0fdf4;
+            border: 1px solid #12b76a;
+            border-radius: 4px;
+            display: flex;
+            gap: 16px;
+            max-width: 640px;
+            padding: 20px 24px;
+            text-align: left;
+            width: calc(100% - 48px);
+        }
+        #reporting-ai-assist-placeholder .banner-content .ai-license-success-icon {
+            color: #039855;
+            flex: 0 0 auto;
+            font-size: 28px;
+        }
+        #reporting-ai-assist-placeholder .banner-content .ai-license-success-content {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        #reporting-ai-assist-placeholder .banner-content .ai-license-success-content strong {
+            color: #027a48;
+            font-size: 16px;
+            font-weight: 600;
+        }
+        #reporting-ai-assist-placeholder .banner-content .ai-license-success-content span,
+        #reporting-ai-assist-placeholder .banner-content .license-admin-guidance {
+            color: #344054;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        #reporting-ai-assist-placeholder .banner-content .ai-license-actions {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            margin-top: 14px;
+        }
+        #reporting-ai-assist-placeholder .banner-content .ai-license-actions .activated-license-btn:disabled {
+            background-color: #12b76a;
+            border-color: #12b76a;
+            color: #fff;
+            cursor: default;
+            opacity: 1;
+        }
+        #reporting-ai-assist-placeholder .banner-content .manage-license-link {
+            color: #4f46e5;
+            font-size: 14px;
+            font-weight: 600;
+            text-decoration: none;
+        }
+        #reporting-ai-assist-placeholder .banner-content .manage-license-link:hover {
+            text-decoration: underline;
+        }
+        #reporting-ai-assist-placeholder .banner-content .activate-action-link {
+            color: #0565ff;
+            font-size: 16px;
+            font-weight: 600;
+            text-decoration: underline;
+            cursor: pointer;
+            margin-top: 4px;
+        }
+        #reporting-ai-assist-placeholder .banner-content .activate-action-link:hover {
+            color: #044ec4;
+        }
+        .reporting-ai-mention.e-popup {
+            border-radius: 10px;
+            background-color: #f8f9fc;
+            border: 1px solid #dde1ea;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.13);
+            overflow: hidden;
+        }
+        .reporting-ai-mention.e-popup .e-list-parent {
+            padding: 6px 0;
+            margin: 0;
+            background-color: #f8f9fc;
+        }
+        .reporting-ai-mention.e-popup .e-list-item {
+            padding: 8px 16px;
+            height: auto;
+            line-height: 1.5;
+            border-left: none !important;
+            background-color: transparent;
+            color: #1e293b;
+            font-size: 13.5px;
+            cursor: pointer;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .reporting-ai-mention.e-popup .e-list-item:hover,
+        .reporting-ai-mention.e-popup .e-list-item.e-active,
+        .reporting-ai-mention.e-popup .e-list-item.e-hover {
+            background-color: #ede9fb;
+            color: #1e293b;
+        }
+        /* Category name (before the dot) rendered in purple */
+        .reporting-ai-mention.e-popup .e-list-item .e-mention-category {
+            color: #6d28d9;
+            font-weight: 600;
+        }
+        /* Report name (dot + name) rendered in dark gray */
+        .reporting-ai-mention.e-popup .e-list-item .e-mention-report-name {
+            color: #374151;
+            font-weight: 400;
+        }
+        /* Beta label next to the AI Assistant header title */
+        .ai-beta-badge {
+            display: inline-block;
+            margin-left: 5px;
+            font-size: 16px;
+            font-weight: 400;
+            color: #00f;
+            line-height: 24px;
+        }
+        /* The chat's own header is not used: the title and actions are in the shared page header above the chat. */
+        #reporting-ai-assist-placeholder .e-view-header {
+            display: none !important;
+        }
+        /* Shared page header (_TopHeaderSection): flush with the chat, AI title on the left, actions before Help / Notifications / Profile */
+        #top-header-section-container {
+            position: relative;
+            z-index: 1010;
+            margin-bottom: 0;
+            flex: 0 0 auto;
+        }
+        /* Title: same sizes as the former chat header (icon 32px, text 17px light, Beta 16px blue) */
+        #top-header-section-container .reports-ai-title-icon {
+            flex: 0 0 auto;
+            margin-right: 5px;
+            font-size: 32px;
+            font-weight: 400;
+            line-height: 1;
+            color: #0565ff;
+        }
+        #top-header-section-container .reports-ai-title-text {
+            padding: 5px;
+            color: #1f2937;
+            font-size: 17px;
+            font-weight: 300;
+            line-height: 24px;
+        }
+        #top-header-section-container .page-header-badge {
+            display: inline-block;
+            margin-left: 5px;
+            font-size: 16px;
+            font-weight: 400;
+            color: #00f;
+            line-height: 24px;
+        }
+        #top-header-section-container #top-nav .ai-header-action {
+            display: flex;
+            align-items: center;
+            margin: 0 2px;
+        }
+        #top-header-section-container #top-nav .ai-header-new-chat {
+            box-sizing: border-box;
+            min-width: 86px;
+            height: 30px;
+            margin-right: 6px;
+            padding: 0 12px;
+            border: 1px solid #246bfe;
+            border-radius: 6px;
+            background: #246bfe;
+            color: #fff;
+            font: inherit;
+            font-size: 12px;
+            font-weight: 700;
+            line-height: 18px;
+            text-transform: uppercase;
+            white-space: nowrap;
+            cursor: pointer;
+            box-shadow: 0 2px 6px rgba(36, 107, 254, 0.25);
+            transition: background-color 0.16s ease, border-color 0.16s ease;
+        }
+        #top-header-section-container #top-nav .ai-header-new-chat:hover,
+        #top-header-section-container #top-nav .ai-header-new-chat:focus {
+            border-color: #1a5ae0;
+            background: #1a5ae0;
+        }
+        #top-header-section-container #top-nav .ai-header-new-chat:focus-visible,
+        #top-header-section-container #top-nav .ai-header-icon-btn:focus-visible {
+            outline: 2px solid #0565ff;
+            outline-offset: 2px;
+        }
+        #top-header-section-container #top-nav .ai-header-icon-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 32px;
+            height: 32px;
+            padding: 0;
+            border: none;
+            border-radius: 4px;
+            background: transparent;
+            color: #334155;
+            cursor: pointer;
+        }
+        #top-header-section-container #top-nav .ai-header-icon-btn .e-icons {
+            font-size: 16px;
+            color: inherit;
+        }
+        #top-header-section-container #top-nav .ai-header-icon-btn:hover,
+        #top-header-section-container #top-nav .ai-header-icon-btn:focus {
+            background-color: #f3f4f6;
+            color: #111827;
+        }
+        #top-header-section-container #top-nav .reports-ai-history-button.history-open .ai-header-icon-btn {
+            background-color: #eef2ff;
+            color: #0565ff;
+        }
+        #top-header-section-container #top-nav .ai-header-separator {
+            width: 1px;
+            height: 24px;
+            margin: 0 8px;
+            background: #d8dee8;
+        }
+        /* Dataset name rendered in teal/green to distinguish from reports */
+        .reporting-ai-mention.e-popup .e-list-item .e-mention-dataset-name {
+            color: #374151;
+            font-weight: 500;
+        }
+        /* No results message */
+        .reporting-ai-mention.e-popup .e-no-data {
+            padding: 8px 16px;
+            color: #6b7280;
+            font-size: 13px;
+        }
+        .reporting-ai-mention-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            width: 100%;
+        }
+        .reporting-ai-mention-item .e-assist-file-format-icon {
+            flex: 0 0 auto;
+            font-size: 16px;
+        }
+        .reporting-ai-mention-item-name {
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            color: #1e293b;
+            font-size: 13.5px;
+        }
+        #reporting-ai-assist-placeholder .e-mention-chip {
+            display: inline-block;
+            max-width: 100%;
+            padding: 0 6px;
+            border-radius: 4px;
+            background-color: rgba(5, 101, 255, 0.12);
+            color: var(--primary-color, #0565ff);
+            font-weight: 500;
+            line-height: 20px;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            vertical-align: bottom;
+        }
+        /* ── Body: welcome landing + input card ───────────────────────────── */
+        #reporting-ai-assist-placeholder .e-footer:not(.e-footer-template) {
+            box-sizing: border-box;
+            width: min(940px, calc(100% - 48px));
+            max-width: 940px;
+            margin: 0 auto 24px;
+            border: 1px solid #e3e7ee;
+            border-radius: 16px;
+            background: #fff;
+            box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+            transition: border-color 0.15s ease, box-shadow 0.15s ease;
+        }
+        #reporting-ai-assist-placeholder .e-footer:not(.e-footer-template).e-footer-focused,
+        #reporting-ai-assist-placeholder .e-footer:not(.e-footer-template):focus-within {
+            border-color: var(--primary-color, #0565ff);
+            box-shadow: 0 0 0 3px rgba(5, 101, 255, 0.12);
+        }
+        #reporting-ai-assist-placeholder .e-footer .e-assist-textarea {
+            min-height: 56px;
+            padding: 16px 20px 4px;
+            font-size: 14px;
+            line-height: 22px;
+            color: #111827;
+        }
+        #reporting-ai-assist-placeholder .e-footer .e-assist-textarea[placeholder]:empty::before {
+            color: #6b7280;
+        }
+        #reporting-ai-assist-placeholder .e-footer .e-footer-icons-wrapper {
+            padding: 4px 12px 12px;
+        }
+        #reporting-ai-assist-placeholder .e-footer .e-footer-icons-wrapper .e-toolbar,
+        #reporting-ai-assist-placeholder .e-footer .e-footer-icons-wrapper .e-toolbar-items {
+            background: transparent !important;
+        }
+        /* Send button: round, up arrow. Syncfusion only adds "disabled" on the icon while the prompt is empty
+           and never adds "enabled", so the active (blue) state is "not disabled". */
+        #reporting-ai-assist-placeholder .e-footer .e-footer-icons-wrapper .e-toolbar .e-toolbar-item:has(.e-assist-send) {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        #reporting-ai-assist-placeholder .e-footer .e-footer-icons-wrapper .e-toolbar .e-tbar-btn:has(.e-assist-send) {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            box-sizing: border-box;
+            width: 32px;
+            height: 32px;
+            min-width: 32px;
+            min-height: 32px;
+            margin: 0;
+            padding: 0 !important;
+            border: 1px solid #246bfe;
+            border-radius: 50%;
+            background: #246bfe;
+            box-shadow: none;
+            line-height: 0;
+            transition: background-color 0.15s ease, border-color 0.15s ease;
+        }
+        #reporting-ai-assist-placeholder .e-footer .e-footer-icons-wrapper .e-toolbar .e-tbar-btn:has(.e-assist-send:not(.disabled)):hover,
+        #reporting-ai-assist-placeholder .e-footer .e-footer-icons-wrapper .e-toolbar .e-tbar-btn:has(.e-assist-send:not(.disabled)):focus {
+            border-color: #1a5ae0;
+            background: #1a5ae0;
+        }
+        #reporting-ai-assist-placeholder .e-footer .e-footer-icons-wrapper .e-toolbar .e-tbar-btn:has(.e-assist-send.disabled),
+        #reporting-ai-assist-placeholder .e-footer .e-footer-icons-wrapper .e-toolbar .e-tbar-btn:has(.e-assist-send.disabled):hover,
+        #reporting-ai-assist-placeholder .e-footer .e-footer-icons-wrapper .e-toolbar .e-tbar-btn:has(.e-assist-send.disabled):focus {
+            border-color: #e3e6f1;
+            background: #eef0f7;
+        }
+        #reporting-ai-assist-placeholder .e-footer .e-assist-send {
+            position: static;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 20px;
+            height: 20px;
+            margin: 0 !important;
+            padding: 0 !important;
+            font-size: 0 !important;
+            line-height: 0;
+            transform: none;
+        }
+        #reporting-ai-assist-placeholder .e-footer .e-assist-send::before {
+            content: "";
+            display: block;
+            flex: 0 0 20px;
+            width: 20px;
+            height: 20px;
+            margin: 0;
+            padding: 0;
+            background-color: #fff;
+            -webkit-mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M12 20V4M7.5 8.5L12 4l4.5 4.5'/></svg>") center / contain no-repeat;
+            mask: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M12 20V4M7.5 8.5L12 4l4.5 4.5'/></svg>") center / contain no-repeat;
+        }
+        #reporting-ai-assist-placeholder .e-footer .e-assist-send.disabled::before {
+            background-color: #7a8099;
+        }
+        #reporting-ai-assist-placeholder .e-footer .e-assist-send.disabled {
+            opacity: 1;
+        }
+        /* Pause / stop button (shown while a response streams): 40px blue circle with a centred white square.
+           The footer row is kept 40px tall in both states so the card does not jump when send turns into stop. */
+        #reporting-ai-assist-placeholder .e-footer .e-footer-icons-wrapper {
+            padding-bottom: 8px;
+        }
+        #reporting-ai-assist-placeholder .e-footer .e-footer-icons-wrapper .e-toolbar,
+        #reporting-ai-assist-placeholder .e-footer .e-footer-icons-wrapper .e-toolbar-items {
+            min-height: 40px;
+            align-items: center;
+        }
+        #reporting-ai-assist-placeholder .e-footer .e-footer-icons-wrapper .e-toolbar .e-toolbar-item:has(.e-assist-stop) {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 40px;
+            min-height: 40px;
+        }
+        #reporting-ai-assist-placeholder .e-footer .e-footer-icons-wrapper .e-toolbar .e-tbar-btn:has(.e-assist-stop) {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            box-sizing: border-box;
+            width: 40px;
+            height: 40px;
+            min-width: 40px;
+            max-width: 40px;
+            min-height: 40px;
+            margin: 0;
+            padding: 0 !important;
+            border: none;
+            background: transparent;
+            line-height: 0;
+        }
+        #reporting-ai-assist-placeholder .e-footer .e-footer-icons-wrapper .e-toolbar .e-tbar-btn:has(.e-assist-stop) .e-btn-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 0;
+            margin: 0;
+            padding: 0;
+        }
+        #reporting-ai-assist-placeholder .e-footer .e-assist-stop.e-icons {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            box-sizing: border-box;
+            width: 40px;
+            height: 40px;
+            margin: 0;
+            padding: 0 !important;
+            border: 1px solid #246bfe;
+            border-radius: 50%;
+            background: #246bfe;
+            color: #fff;
+            font-size: 0;
+            line-height: 1;
+            text-align: center;
+        }
+        #reporting-ai-assist-placeholder .e-footer .e-assist-stop.e-icons::before {
+            content: "";
+            display: block;
+            width: 14px;
+            height: 14px;
+            margin: 0;
+            padding: 0;
+            border-radius: 3px;
+            background: #fff;
+        }
+        /* Syncfusion recolours the stop glyph to the theme colour on hover/press; keep it white on blue */
+        #reporting-ai-assist-placeholder .e-footer .e-footer-icons-wrapper .e-toolbar .e-toolbar-item .e-tbar-btn:hover .e-assist-stop,
+        #reporting-ai-assist-placeholder .e-footer .e-footer-icons-wrapper .e-toolbar .e-toolbar-item .e-tbar-btn:focus .e-assist-stop,
+        #reporting-ai-assist-placeholder .e-footer .e-footer-icons-wrapper .e-toolbar .e-toolbar-item .e-tbar-btn:active .e-assist-stop {
+            border-color: #1a5ae0;
+            background: #1a5ae0;
+            color: #fff;
+        }
+        /* Suggestion chips */
+        #reporting-ai-assist-placeholder .e-suggestions li {
+            height: 36px;
+            margin: 0 0 12px 12px;
+            border: 1px solid #e3e7ee;
+            border-radius: 8px;
+            background: #fff;
+            box-shadow: none;
+            color: #374151;
+            font-size: 13.5px;
+            transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+        }
+        #reporting-ai-assist-placeholder .e-suggestions li:hover {
+            border-color: var(--primary-color, #0565ff);
+            background: #f5f8ff;
+            color: #0b3fb3;
+        }
+        /* Welcome banner content */
+        #reporting-ai-assist-placeholder .banner-content .ai-welcome-avatar {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex: 0 0 auto;
+            box-sizing: border-box;
+            /* 70px footprint (as in Bold BI): 60px circle + 5px halo on every side */
+            width: 60px;
+            height: 60px;
+            margin: 5px;
+            border-radius: 50%;
+            background: var(--primary-color, #0565ff);
+            color: #fff;
+            font-size: 32px;
+            line-height: 1;
+            box-shadow: 0 0 0 5px rgba(5, 101, 255, 0.15), 0 6px 14px rgba(5, 101, 255, 0.22);
+        }
+        #reporting-ai-assist-placeholder .banner-content .ai-welcome-avatar::before {
+            display: block;
+            margin: 0;
+            line-height: 1;
+        }
+        #reporting-ai-assist-placeholder .banner-content .ai-welcome-title {
+            margin: 8px 0 0;
+            font-size: 18px;
+            line-height: 1.4;
+            font-weight: 500;
+            color: #111827;
+        }
+        #reporting-ai-assist-placeholder .banner-content .ai-welcome-subtitle {
+            margin: 0;
+            font-size: 16px;
+            line-height: 1.5;
+            font-weight: 400;
+            color: #374151;
+        }
+        /* Empty state: greeting, input card and suggestions form one centred column.
+           The Syncfusion wrappers are flattened (display: contents) so the footer can sit between banner and suggestions. */
+        #reporting-ai-assist-placeholder.ai-empty-state {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+            overflow-y: auto;
+        }
+        #reporting-ai-assist-placeholder.ai-empty-state::before,
+        #reporting-ai-assist-placeholder.ai-empty-state::after {
+            content: "";
+            flex: 1 1 0;
+            min-height: 16px;
+        }
+        #reporting-ai-assist-placeholder.ai-empty-state::before { order: 0; }
+        #reporting-ai-assist-placeholder.ai-empty-state::after { order: 99; flex-grow: 1.6; }
+        #reporting-ai-assist-placeholder.ai-empty-state .e-view-content,
+        #reporting-ai-assist-placeholder.ai-empty-state .e-views,
+        #reporting-ai-assist-placeholder.ai-empty-state .e-view-container,
+        #reporting-ai-assist-placeholder.ai-empty-state .e-content-container {
+            display: contents !important;
+        }
+        #reporting-ai-assist-placeholder.ai-empty-state .e-content-container .e-content {
+            display: none;
+        }
+        #reporting-ai-assist-placeholder.ai-empty-state .e-banner-view {
+            order: 1;
+            flex: 0 0 auto;
+            width: min(940px, calc(100% - 48px));
+            height: auto;
+            margin: 0;
+        }
+        #reporting-ai-assist-placeholder.ai-empty-state .banner-content {
+            height: auto;
+            gap: 8px;
+            padding: 8px 0 28px;
+        }
+        #reporting-ai-assist-placeholder.ai-empty-state .e-footer:not(.e-footer-template) {
+            order: 2;
+            flex: 0 0 auto;
+            margin: 0;
+        }
+        #reporting-ai-assist-placeholder.ai-empty-state .e-suggestions {
+            order: 3;
+            flex: 0 0 auto;
+            box-sizing: border-box;
+            width: min(940px, calc(100% - 48px));
+            margin-top: 20px;
+            padding: 0;
+        }
+        #reporting-ai-assist-placeholder.ai-empty-state .e-suggestions ul {
+            justify-content: center;
+        }
+        #reporting-ai-assist-placeholder.ai-empty-state .e-suggestions li {
+            margin: 0 6px 12px;
+        }
+        /* Conversation view (Bold BI layout): messages and input card share one centred 940px column; input card pinned below the scrolling messages */
+        #reporting-ai-assist-placeholder:not(.ai-empty-state) {
+            display: flex;
+            flex-direction: column;
+            background: linear-gradient(to bottom, #fff 78%, #f3f6fb 100%);
+        }
+        #reporting-ai-assist-placeholder:not(.ai-empty-state) .e-view-content {
+            flex: 1 1 auto;
+            min-height: 0;
+            height: auto !important;
+            -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 28px), transparent 100%);
+            mask-image: linear-gradient(to bottom, #000 calc(100% - 28px), transparent 100%);
+        }
+        #reporting-ai-assist-placeholder:not(.ai-empty-state) .e-view-container {
+            box-sizing: border-box;
+            width: min(940px, calc(100% - 48px));
+            max-width: 940px;
+            margin: 0 auto;
+            padding-bottom: 28px;
+        }
+        /* Assistant avatar next to each response: solid blue circle with the white AI-agent glyph (as in Bold BI) */
+        #reporting-ai-assist-placeholder .e-view-container .e-output-icon.e-assistview-icon {
+            flex: 0 0 auto;
+            box-sizing: border-box;
+            width: 40px;
+            height: 40px;
+            min-width: 40px;
+            margin: 0 16px 0 0;
+            padding: 0;
+            border: none;
+            border-radius: 50%;
+            background: #246bfe;
+            color: #fff;
+            align-self: flex-start;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        /* User message: right-aligned grey bubble without the default avatar */
+        #reporting-ai-assist-placeholder .e-view-container .e-prompt-container {
+            max-width: 100%;
+        }
+        #reporting-ai-assist-placeholder .e-view-container .e-prompt-content {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 0;
+            padding-right: 0;
+        }
+        #reporting-ai-assist-placeholder .e-view-container .e-prompt-content .e-prompt-details {
+            min-width: 0;
+        }
+        #reporting-ai-assist-placeholder .e-view-container .e-prompt-content .e-prompt-text {
+            box-sizing: border-box;
+            padding: 10px 16px;
+            border: none !important;
+            border-radius: 16px;
+            background: #f3f4f6 !important;
+            color: #111827 !important;
+            font-size: 14px;
+            line-height: 20px;
+        }
+        #reporting-ai-assist-placeholder .e-view-container .e-prompt-icon.e-icons {
+            display: none !important;
+        }
+                /* Copy / like / dislike icons under an answer: no hover, focus or pressed effect. Syncfusion's generic toolbar-button rules
+           add a grey background, a darker icon and a padding change (0 -> 0 4px) that makes the icon jump; keep the resting look.
+           A keyboard focus ring is kept for accessibility (:focus-visible only). */
+        #reporting-ai-assist-placeholder .e-content-footer .e-toolbar .e-toolbar-item .e-tbar-btn,
+        #reporting-ai-assist-placeholder .e-content-footer .e-toolbar .e-toolbar-item .e-tbar-btn:hover,
+        #reporting-ai-assist-placeholder .e-content-footer .e-toolbar .e-toolbar-item .e-tbar-btn:focus,
+        #reporting-ai-assist-placeholder .e-content-footer .e-toolbar .e-toolbar-item .e-tbar-btn:active,
+        #reporting-ai-assist-placeholder .e-content-footer .e-toolbar .e-toolbar-item .e-tbar-btn:hover:active {
+            padding: 0 4px !important;
+            background: transparent !important;
+            border-color: transparent !important;
+            box-shadow: none !important;
+            outline: none !important;
+            transition: none !important;
+        }
+        #reporting-ai-assist-placeholder .e-prompt-toolbar .e-toolbar .e-toolbar-item .e-tbar-btn,
+        #reporting-ai-assist-placeholder .e-prompt-toolbar .e-toolbar .e-toolbar-item .e-tbar-btn:hover,
+        #reporting-ai-assist-placeholder .e-prompt-toolbar .e-toolbar .e-toolbar-item .e-tbar-btn:focus,
+        #reporting-ai-assist-placeholder .e-prompt-toolbar .e-toolbar .e-toolbar-item .e-tbar-btn:active,
+        #reporting-ai-assist-placeholder .e-prompt-toolbar .e-toolbar .e-toolbar-item .e-tbar-btn:hover:active {
+            padding: 0 4px !important;
+            background: transparent !important;
+            border-color: transparent !important;
+            box-shadow: none !important;
+            outline: none !important;
+            transition: none !important;
+        }
+        #reporting-ai-assist-placeholder .e-content-footer .e-toolbar .e-toolbar-item .e-tbar-btn .e-icons,
+        #reporting-ai-assist-placeholder .e-content-footer .e-toolbar .e-toolbar-item .e-tbar-btn:hover .e-icons,
+        #reporting-ai-assist-placeholder .e-content-footer .e-toolbar .e-toolbar-item .e-tbar-btn:focus .e-icons,
+        #reporting-ai-assist-placeholder .e-content-footer .e-toolbar .e-toolbar-item .e-tbar-btn:active .e-icons,
+        #reporting-ai-assist-placeholder .e-content-footer .e-toolbar .e-toolbar-item .e-tbar-btn:hover:active .e-icons {
+            color: var(--color-sf-icon-color, #6b7280) !important;
+        }
+        #reporting-ai-assist-placeholder .e-prompt-toolbar .e-toolbar .e-toolbar-item .e-tbar-btn .e-icons,
+        #reporting-ai-assist-placeholder .e-prompt-toolbar .e-toolbar .e-toolbar-item .e-tbar-btn:hover .e-icons,
+        #reporting-ai-assist-placeholder .e-prompt-toolbar .e-toolbar .e-toolbar-item .e-tbar-btn:focus .e-icons,
+        #reporting-ai-assist-placeholder .e-prompt-toolbar .e-toolbar .e-toolbar-item .e-tbar-btn:active .e-icons,
+        #reporting-ai-assist-placeholder .e-prompt-toolbar .e-toolbar .e-toolbar-item .e-tbar-btn:hover:active .e-icons {
+            color: var(--color-sf-icon-color, #6b7280) !important;
+        }
+        #reporting-ai-assist-placeholder .e-content-footer .e-toolbar .e-toolbar-item .e-tbar-btn:focus-visible {
+            outline: 2px solid var(--primary-color, #0565ff) !important;
+            outline-offset: 1px;
+            border-radius: 4px;
+        }
+        #reporting-ai-assist-placeholder .e-prompt-toolbar .e-toolbar .e-toolbar-item .e-tbar-btn:focus-visible {
+            outline: 2px solid var(--primary-color, #0565ff) !important;
+            outline-offset: 1px;
+            border-radius: 4px;
+        }
+        #reporting-ai-assist-placeholder .e-content-footer .e-toolbar .e-toolbar-item .e-tbar-btn { cursor: pointer; }
+        #reporting-ai-assist-placeholder .e-prompt-toolbar .e-toolbar .e-toolbar-item .e-tbar-btn { cursor: pointer; }
+        /* First line of the response is centred on the 40px icon (measured 5px) */
+        #reporting-ai-assist-placeholder .e-view-container .e-output-container > .e-output {
+            padding-top: 5px;
+            min-width: 0;
+        }
+        #reporting-ai-assist-placeholder .e-view-container .e-output-container:has(.e-aiassist-thinking-header) > .e-output {
+            padding-top: 0;
+        }
+        #reporting-ai-assist-placeholder .e-view-container .e-output-icon.e-assistview-icon::before {
+            content: "\e9f7";
+            font-family: "server" !important;
+            font-size: 22px;
+            line-height: 1;
+            color: #fff;
+        }
+        #reporting-ai-assist-placeholder:not(.ai-empty-state) .e-footer:not(.e-footer-template) {
+            flex: 0 0 auto;
+            width: min(940px, calc(100% - 48px));
+            margin: 8px auto 20px;
+        }
+                /* Input blocked (token limit exceeded, licence problem, AI service failure): greyed card, no caret, no send */
+        #reporting-ai-assist-placeholder .e-footer.ai-input-blocked:not(.e-footer-template),
+        #reporting-ai-assist-placeholder .e-footer.ai-input-blocked:not(.e-footer-template):focus-within,
+        #reporting-ai-assist-placeholder .e-footer.ai-input-blocked:not(.e-footer-template).e-footer-focused {
+            background: #f9fafb !important;
+            border-color: #e5e7eb !important;
+            box-shadow: none !important;
+        }
+        #reporting-ai-assist-placeholder .e-footer.ai-input-blocked .e-assist-textarea {
+            cursor: not-allowed;
+            user-select: none;
+        }
+        #reporting-ai-assist-placeholder .e-footer.ai-input-blocked .e-assist-textarea[placeholder]:empty::before {
+            color: #9a6a00;
+        }
+        #reporting-ai-assist-placeholder .e-footer.ai-input-blocked .e-footer-icons-wrapper {
+            pointer-events: none;
+            opacity: 0.55;
+        }
+        /* Smooth fade transition on placeholder text change */
+        .e-assist-textarea::placeholder {
+            transition: opacity 0.4s ease;
+        }
+        .e-assist-textarea.placeholder-fade::placeholder {
+            opacity: 0;
+        }
+        /* Prevent the Mention component from adding extra borders/height to the AI textarea */
+        .e-assist-textarea.e-mention {
+            border: none !important;
+            min-height: unset !important;
+            resize: none !important;
+        }
+        /* Hide the invisible host div used to mount the Mention component */
+        .reporting-ai-mention-host {
+            height: 0;
+            overflow: hidden;
+            position: absolute;
+        }
+        @@media screen and (max-width: 680px) {
+            .thread-pane {
+                width: 85%;
+                min-width: 0;
+                max-width: 320px;
+            }
+        }
+    </style>
+}
+
+@section scripts{
+    <script nonce="@Context.Items["ScriptNonce"]" src="https://cdn.syncfusion.com/ej2/34.1.29/dist/ej2.min.js"></script>
+    <script nonce="@Context.Items["ScriptNonce"]">
+        ej.base.registerLicense('Ngo9BigBOggjHTQxAR8/V1JAaF5cXGhAd1p/WGJbYl1xZFdFallYTnNWSV9jS3hTfkRrWHhacnZURWRYWU91Ww==');
+        window.reportingAiAssistConfig = {
+            reportsChatUrl: "@ViewBag.AiAssistChatBaseUrl" + "/v1.0-beta/reports/chat",
+            sessionStartUrl: "@ViewBag.AiAssistChatBaseUrl" + "/v1.0-beta/reports/chat/session/start",
+            sessionEndUrl: "@ViewBag.AiAssistChatBaseUrl" + "/v1.0-beta/reports/chat/session/end",
+            promptSuggestionUrl: "@ViewBag.AiAssistChatBaseUrl" + "/v1.0-beta/reports/chat/suggestions",
+            licenseActivationUrl: "@Url.Action("ActivateLicense", "ReportingAi")",
+            usageUrl: "@Url.Action("GetAiUsage", "ReportingAi")",
+            saveConversationUrl: "@Url.Action("SaveConversation", "ReportingAi")",
+            getConversationsUrl: "@Url.Action("GetConversations", "ReportingAi")",
+            getConversationUrl: "@Url.Action("GetConversation", "ReportingAi", new { conversationId = "__conversationId__" })",
+            deleteConversationUrl: "@Url.Action("DeleteConversation", "ReportingAi", new { conversationId = "__conversationId__" })",
+            getDatasetsAndReportsUrl: "@Url.Action("GetDatasetsAndReports", "ReportingAi")",
+            isBoldAiProvider: @Json.Serialize(ViewBag.AiAssistIsBoldAiProvider),
+            isAdmin: @Json.Serialize(ViewBag.AiAssistIsAdmin),
+            manageLicenseUrl: @Json.Serialize(ViewBag.AiAssistManageLicenseUrl),
+            token: "@ViewBag.AiAssistToken",
+            baseUrl: "@ViewBag.AiAssistBaseUrl",
+            siteUrl: "@ViewBag.AiAssistSiteUrl",
+            siteId: "@_globalAppSettings.SystemSettings.TenantId",
+            clientId: "@ViewBag.AiAssistClientId",
+            environment: "@ViewBag.AiAssistEnvironment",
+            productVersion: "@ViewBag.AiAssistProductVersion",
+            userId: "@ViewBag.AiAssistUserId",
+            userEmail: "@ViewBag.AiAssistUserEmail",
+            userName: "@ViewBag.AiAssistUserName",
+            dataSetId: "@ViewBag.DataSetId",
+            reportList: @Json.Serialize(ViewBag.ReportList),
+            mentionReportList: @Json.Serialize(ViewBag.MentionReportList),
+            mentionDatasetList: @Json.Serialize(ViewBag.MentionDatasetList),
+            aiservicekey: "@ViewBag.AiAssistLicenseKey",
+            reportServiceUrl: "@ViewBag.AiAssistReportServiceUrl"
+        };
+    </script>
+    <script id="bannerContent" type="text/x-jsrender">
+        <div class="banner-content">
+            <div class="e-icons e-assistview-icon"></div>
+            <h3>@T["AI Assistance"] <span class='ai-beta-badge'>@T["Beta"]</span></h3>
+            <i>@T["To get started, provide input or choose a suggestion."]</i>
+        </div>
+    </script>
+    <environment include="Development,CloudDevelopment">
+        <script nonce="@Context.Items["ScriptNonce"]" asp-append-version="true" src="@reportServerResourceUrl/cdn/scripts/bootstrapjs.js" integrity="@IntegrityTagHelper.GetIntegrity("wwwroot/cdn/scripts/bootstrapjs.js")" crossorigin="anonymous"></script>
+    </environment>
+    <environment exclude="Development,CloudDevelopment">
+        <script nonce="@Context.Items["ScriptNonce"]" asp-append-version="true" src="@reportServerResourceUrl/cdn/scripts/bootstrapjs.min.js" integrity="@IntegrityTagHelper.GetIntegrity("wwwroot/cdn/scripts/bootstrapjs.min.js")" crossorigin="anonymous"></script>
+    </environment>
+    <script nonce="@Context.Items["ScriptNonce"]" src="https://cdn.syncfusion.com/ej2/34.1.29/ej2-lists/dist/global/ej2-lists.min.js"></script>
+    <script nonce="@Context.Items["ScriptNonce"]" src="https://cdn.syncfusion.com/ej2/34.1.29/ej2-interactive-chat/dist/global/ej2-interactive-chat.min.js"></script>
+    <environment include="Development,CloudDevelopment">
+        <script nonce="@Context.Items["ScriptNonce"]" asp-append-version="true" src="@reportServerResourceUrl/cdn/scripts/assist-chat.js" integrity="@IntegrityTagHelper.GetIntegrity("wwwroot/cdn/scripts/assist-chat.js")" crossorigin="anonymous"></script>
+    </environment>
+    <environment exclude="Development,CloudDevelopment">
+        <script nonce="@Context.Items["ScriptNonce"]" asp-append-version="true" src="@reportServerResourceUrl/cdn/scripts/assist-chat.min.js" integrity="@IntegrityTagHelper.GetIntegrity("wwwroot/cdn/scripts/assist-chat.min.js")" crossorigin="anonymous"></script>
+    </environment>
+    <script nonce="@Context.Items["ScriptNonce"]">
+        // Hydrate the application logo in case layout.js lazyload did not run for this page.
+        $(document).ready(function () {
+            var $logo = $('[data-id="application-logo"].lazyload');
+            if ($logo.length) {
+                $logo.parent().append($('<img>').attr({
+                    src: $logo.attr('data-src'),
+                    alt: $logo.attr('data-alt'),
+                    id: $logo.attr('data-id')
+                }));
+                var src = $logo.attr('data-src');
+                if (src && src.slice(-3).toLowerCase() === 'svg') {
+                    $('#application-logo').addClass('application-logo-svg');
+                }
+                $logo.remove();
+            }
+        });
+    </script>
+}
+
+@section MainSection{
+    @await Html.PartialAsync("../Shared/_TopHeaderSection", new ViewDataDictionary(ViewData) { { "PageHeader", T["AI Assistant"].Value }, { "PageHeaderIconCss", "su su-ai-agent reports-ai-title-icon" }, { "PageHeaderTextCss", "reports-ai-title-text" }, { "PageHeaderBadge", T["Beta"].Value }, { "TopMenuLeadingItems", aiHeaderActions } })
+    <div class="reporting-ai-assist-shell">
+        @* <div class="reporting-ai-assist-header">
+            <span class="header-icon e-icons e-assistview-icon"></span>
+            <span class="header-title">AI Assistant</span>
+        </div> *@
+        <div class="reporting-ai-assist-body">
+            <div class="ai-model">
+                <div id="reporting-ai-assist-placeholder" aria-busy="true" aria-label="@T["Loading AI assistant"]"></div>
+            </div>
+        </div>
+    </div>
+    @* History sidebar: moved to the document body by AssistChat.js so it overlays the page instead of sitting inside the layout *@
+    <aside id="thread-pane" class="thread-pane" aria-label="@T["History"]" hidden>
+        <div class="thread-pane-header">
+            <span>@T["History"]</span>
+            <button id="thread-pane-close" class="thread-pane-close" type="button" aria-label="Close history" title="Close">
+                <span class="e-icons e-close" aria-hidden="true"></span>
+            </button>
+        </div>
+        <div class="thread-pane-search">
+            <span class="e-icons e-search thread-pane-search-icon" aria-hidden="true"></span>
+            <input id="thread-pane-search-input" class="thread-pane-search-input" type="text" autocomplete="off" spellcheck="false"
+                   placeholder="@T["Search chats..."]" aria-label="@T["Search chats..."]" />
+            <button id="thread-pane-search-clear" class="thread-pane-search-clear" type="button" aria-label="@T["Clear search"]" title="@T["Clear search"]" hidden>
+                <span class="e-icons e-close" aria-hidden="true"></span>
+            </button>
+        </div>
+        <div class="thread-pane-content">
+            <div id="conversation-list"></div>
+            <div id="thread-pane-empty" class="thread-pane-empty" role="status" aria-live="polite" hidden></div>
+        </div>
+    </aside>
+    @* Invisible host elements for the Mention components (popups render in document.body) *@
+    <div id="reporting-ai-mention-host" class="reporting-ai-mention-host" aria-hidden="true"></div>
+    <div id="reporting-ai-dataset-mention-host" class="reporting-ai-mention-host" aria-hidden="true"></div>
+}
