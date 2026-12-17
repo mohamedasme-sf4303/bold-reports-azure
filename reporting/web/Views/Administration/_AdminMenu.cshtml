@@ -136,7 +136,7 @@
                     <li class="mobile-hidden">
                         <a id="authentication-settings-link" class="admin-menu-item @(currentUrl.IndexOf(authenticationSettingsUrl, StringComparison.CurrentCultureIgnoreCase) > -1 || (!ServerAppConfig.IsSelfHosted && currentUrl.IndexOf(adSettingsUrl,StringComparison.CurrentCultureIgnoreCase) > -1) ? "active" : string.Empty)" href="@(ServerAppConfig.IsSelfHosted ? authenticationSettingsUrl : adSettingsUrl)" role="tab">
                             <i class="su su-lock"></i>
-                            <span>@T["Authentication"]</span>
+                            <span>@(ServerAppConfig.IsSelfHosted ? T["Authentication"] : T["User Directories"])</span>
                         </a>
                     </li>
                 }

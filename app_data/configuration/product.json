@@ -14,7 +14,7 @@
     {
       "Name": "BoldReports",
       "SetupName": "BoldReportsServer",
-      "Version": "16.1.12",
+      "Version": "16.1.14",
       "IDPVersion": "5.1.27",
       "IsCommonLogin": true
     }

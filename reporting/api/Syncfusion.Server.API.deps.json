@@ -38,27 +38,27 @@
   },
   "targets": {
     ".NETCoreApp,Version=v10.0": {
-      "Syncfusion.Server.API/16.1.12": {
+      "Syncfusion.Server.API/16.1.14": {
         "dependencies": {
           "Azure.Extensions.AspNetCore.Configuration.Secrets": "1.4.0",
           "Azure.Identity": "1.18.0",
-          "Bold.Licensing": "16.1.12",
-          "BoldReports.CRI.Barcode": "16.1.12",
-          "BoldReports.CRI.Html": "16.1.12",
-          "BoldReports.CRI.Pdf": "16.1.12",
-          "BoldReports.CRI.PredictiveAnalytics": "16.1.12",
-          "BoldReports.CRI.Shape": "16.1.12",
-          "BoldReports.CRI.Signature": "16.1.12",
-          "BoldReports.Data.AWSSecretsManager": "16.1.12",
-          "BoldReports.Data.Csv": "16.1.12",
-          "BoldReports.Data.Databricks": "16.1.12",
-          "BoldReports.Data.ElasticSearch": "16.1.12",
-          "BoldReports.Data.Excel": "16.1.12",
-          "BoldReports.Data.MicrosoftFabric": "16.1.12",
-          "BoldReports.Data.SSAS": "16.1.12",
-          "BoldReports.Data.Trino": "16.1.12",
-          "BoldReports.Data.WebData": "16.1.12",
-          "BoldReports.Net.Core": "16.1.12",
+          "Bold.Licensing": "16.1.14",
+          "BoldReports.CRI.Barcode": "16.1.14",
+          "BoldReports.CRI.Html": "16.1.14",
+          "BoldReports.CRI.Pdf": "16.1.14",
+          "BoldReports.CRI.PredictiveAnalytics": "16.1.14",
+          "BoldReports.CRI.Shape": "16.1.14",
+          "BoldReports.CRI.Signature": "16.1.14",
+          "BoldReports.Data.AWSSecretsManager": "16.1.14",
+          "BoldReports.Data.Csv": "16.1.14",
+          "BoldReports.Data.Databricks": "16.1.14",
+          "BoldReports.Data.ElasticSearch": "16.1.14",
+          "BoldReports.Data.Excel": "16.1.14",
+          "BoldReports.Data.MicrosoftFabric": "16.1.14",
+          "BoldReports.Data.SSAS": "16.1.14",
+          "BoldReports.Data.Trino": "16.1.14",
+          "BoldReports.Data.WebData": "16.1.14",
+          "BoldReports.Net.Core": "16.1.14",
           "Microsoft.ApplicationInsights.AspNetCore": "2.23.0",
           "Microsoft.AspNetCore.Authentication.AzureAD.UI": "6.0.36",
           "Microsoft.AspNetCore.Authentication.JwtBearer": "8.0.14",
@@ -75,19 +75,19 @@
           "Oracle.ManagedDataAccess.Core": "23.26.100",
           "SecurityCodeScan.VS2019": "5.6.7",
           "StyleCop.Analyzers": "1.2.0-beta.556",
-          "Syncfusion.Server.API.Base": "16.1.12",
-          "Syncfusion.Server.Base": "16.1.12",
-          "Syncfusion.Server.Base.ActiveDirectory": "16.1.12",
-          "Syncfusion.Server.Base.Collaboration": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.DesignerService": "16.1.12",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.Item": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.MarkdownSharp": "16.1.12",
-          "Syncfusion.Server.Base.Notification": "16.1.12",
-          "Syncfusion.Server.Base.Scheduler": "16.1.12",
-          "Syncfusion.Server.Base.TemplateGenerator": "16.1.12",
+          "Syncfusion.Server.API.Base": "16.1.14",
+          "Syncfusion.Server.Base": "16.1.14",
+          "Syncfusion.Server.Base.ActiveDirectory": "16.1.14",
+          "Syncfusion.Server.Base.Collaboration": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.DesignerService": "16.1.14",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.Item": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.MarkdownSharp": "16.1.14",
+          "Syncfusion.Server.Base.Notification": "16.1.14",
+          "Syncfusion.Server.Base.Scheduler": "16.1.14",
+          "Syncfusion.Server.Base.TemplateGenerator": "16.1.14",
           "System.DirectoryServices": "10.0.15",
           "Microsoft.AspNetCore.Antiforgery": "10.0.0.0",
           "Microsoft.AspNetCore.Authentication.Abstractions": "10.0.0.0",
@@ -2071,12 +2071,12 @@
           "lib/netstandard2.0/BitMiracle.LibTiff.NET.dll": {}
         }
       },
-      "Bold.Data.Analytics.Base/16.1.12": {
+      "Bold.Data.Analytics.Base/16.1.14": {
         "compile": {
           "lib/net9.0/Bold.Data.Analytics.Base.dll": {}
         }
       },
-      "Bold.Licensing/16.1.12": {
+      "Bold.Licensing/16.1.14": {
         "dependencies": {
           "Newtonsoft.Json": "13.0.3"
         },
@@ -2084,19 +2084,19 @@
           "lib/net10.0/Bold.Licensing.dll": {}
         }
       },
-      "BoldReports.CRI.Barcode/16.1.12": {
+      "BoldReports.CRI.Barcode/16.1.14": {
         "dependencies": {
           "BarcodeLib": "3.1.5",
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Syncfusion.Pdf.Imaging.Net.Core": "35.2.12"
         },
         "compile": {
           "lib/net10.0/BoldReports.CRI.Barcode.dll": {}
         }
       },
-      "BoldReports.CRI.Html/16.1.12": {
+      "BoldReports.CRI.Html/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Syncfusion.HtmlToPdfConverter.Net.Linux": "35.2.12",
           "Syncfusion.HtmlToPdfConverter.Net.Mac": "35.2.12",
           "Syncfusion.HtmlToPdfConverter.Net.Windows": "35.2.12"
@@ -2105,79 +2105,79 @@
           "lib/net10.0/BoldReports.CRI.Html.dll": {}
         }
       },
-      "BoldReports.CRI.Pdf/16.1.12": {
+      "BoldReports.CRI.Pdf/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Syncfusion.PdfToImageConverter.Net.Core": "35.2.12"
         },
         "compile": {
           "lib/net10.0/BoldReports.CRI.Pdf.dll": {}
         }
       },
-      "BoldReports.CRI.PredictiveAnalytics/16.1.12": {
+      "BoldReports.CRI.PredictiveAnalytics/16.1.14": {
         "dependencies": {
-          "Bold.Data.Analytics.Base": "16.1.12",
-          "BoldReports.Net.Core": "16.1.12"
+          "Bold.Data.Analytics.Base": "16.1.14",
+          "BoldReports.Net.Core": "16.1.14"
         },
         "compile": {
           "lib/net10.0/BoldReports.CRI.PredictiveAnalytics.dll": {}
         }
       },
-      "BoldReports.CRI.Shape/16.1.12": {
+      "BoldReports.CRI.Shape/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12"
+          "BoldReports.Net.Core": "16.1.14"
         },
         "compile": {
           "lib/net10.0/BoldReports.CRI.Shape.dll": {}
         }
       },
-      "BoldReports.CRI.Signature/16.1.12": {
+      "BoldReports.CRI.Signature/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12"
+          "BoldReports.Net.Core": "16.1.14"
         },
         "compile": {
           "lib/net10.0/BoldReports.CRI.Signature.dll": {}
         }
       },
-      "BoldReports.Data.AWSSecretsManager/16.1.12": {
+      "BoldReports.Data.AWSSecretsManager/16.1.14": {
         "dependencies": {
           "AWSSDK.SecretsManager": "4.0.4.6",
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Newtonsoft.Json": "13.0.3"
         },
         "compile": {
           "lib/net10.0/BoldReports.Data.AWSSecretsManager.dll": {}
         }
       },
-      "BoldReports.Data.Csv/16.1.12": {
+      "BoldReports.Data.Csv/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Newtonsoft.Json": "13.0.3"
         },
         "compile": {
           "lib/net10.0/BoldReports.Data.Csv.dll": {}
         }
       },
-      "BoldReports.Data.Databricks/16.1.12": {
+      "BoldReports.Data.Databricks/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12"
+          "BoldReports.Net.Core": "16.1.14"
         },
         "compile": {
           "lib/net10.0/BoldReports.Data.Databricks.dll": {}
         }
       },
-      "BoldReports.Data.ElasticSearch/16.1.12": {
+      "BoldReports.Data.ElasticSearch/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Newtonsoft.Json": "13.0.3"
         },
         "compile": {
           "lib/net10.0/BoldReports.Data.ElasticSearch.dll": {}
         }
       },
-      "BoldReports.Data.Excel/16.1.12": {
+      "BoldReports.Data.Excel/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Newtonsoft.Json": "13.0.3",
           "Syncfusion.XlsIO.Net.Core": "35.2.12"
         },
@@ -2185,9 +2185,9 @@
           "lib/net10.0/BoldReports.Data.Excel.dll": {}
         }
       },
-      "BoldReports.Data.MicrosoftFabric/16.1.12": {
+      "BoldReports.Data.MicrosoftFabric/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Microsoft.Data.SqlClient": "7.0.2",
           "Microsoft.Identity.Client": "4.83.0"
         },
@@ -2195,37 +2195,37 @@
           "lib/net10.0/BoldReports.Data.MicrosoftFabric.dll": {}
         }
       },
-      "BoldReports.Data.SSAS/16.1.12": {
+      "BoldReports.Data.SSAS/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Microsoft.AnalysisServices.AdomdClient": "19.88.3"
         },
         "compile": {
           "lib/net10.0/BoldReports.Data.SSAS.dll": {}
         }
       },
-      "BoldReports.Data.Trino/16.1.12": {
+      "BoldReports.Data.Trino/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Newtonsoft.Json": "13.0.3"
         },
         "compile": {
           "lib/net10.0/BoldReports.Data.Trino.dll": {}
         }
       },
-      "BoldReports.Data.WebData/16.1.12": {
+      "BoldReports.Data.WebData/16.1.14": {
         "dependencies": {
-          "BoldReports.Data.Csv": "16.1.12",
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Data.Csv": "16.1.14",
+          "BoldReports.Net.Core": "16.1.14",
           "Newtonsoft.Json": "13.0.3"
         },
         "compile": {
           "lib/net10.0/BoldReports.Data.WebData.dll": {}
         }
       },
-      "BoldReports.Net.Core/16.1.12": {
+      "BoldReports.Net.Core/16.1.14": {
         "dependencies": {
-          "Bold.Licensing": "16.1.12",
+          "Bold.Licensing": "16.1.14",
           "Microsoft.Agents.AI": "1.25.0",
           "Microsoft.CodeAnalysis.VisualBasic": "5.12.0",
           "Microsoft.Data.SqlClient": "7.0.2",
@@ -3713,57 +3713,57 @@
           "lib/net7.0/ZString.dll": {}
         }
       },
-      "Syncfusion.EmailSender.Base/16.1.12": {
+      "Syncfusion.EmailSender.Base/16.1.14": {
         "dependencies": {
           "AWSSDK.Core": "4.0.102.16",
           "AWSSDK.SimpleEmail": "4.0.100.20",
           "MimeKit": "4.17.0",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
           "System.Security.Cryptography.Pkcs": "10.0.15"
         },
         "compile": {
           "Syncfusion.EmailSender.Base.dll": {}
         }
       },
-      "Syncfusion.Server.API.Base/16.1.12": {
+      "Syncfusion.Server.API.Base/16.1.14": {
         "dependencies": {
           "Microsoft.CodeAnalysis.CSharp": "5.12.0",
           "Microsoft.CodeAnalysis.Common": "5.12.0",
-          "Syncfusion.Server.Base": "16.1.12",
-          "Syncfusion.Server.Base.ActiveDirectory": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.MarkdownSharp": "16.1.12"
+          "Syncfusion.Server.Base": "16.1.14",
+          "Syncfusion.Server.Base.ActiveDirectory": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.MarkdownSharp": "16.1.14"
         },
         "compile": {
           "Syncfusion.Server.API.Base.dll": {}
         }
       },
-      "Syncfusion.Server.Base/16.1.12": {
+      "Syncfusion.Server.Base/16.1.14": {
         "dependencies": {
           "AWSSDK.CognitoIdentityProvider": "4.0.106.6",
           "AWSSDK.Core": "4.0.102.16",
           "AWSSDK.SimpleEmailV2": "4.0.106.7",
           "Azure.Identity": "1.18.0",
-          "Bold.Licensing": "16.1.12",
-          "BoldReports.CRI.Barcode": "16.1.12",
-          "BoldReports.CRI.Html": "16.1.12",
-          "BoldReports.CRI.Pdf": "16.1.12",
-          "BoldReports.CRI.PredictiveAnalytics": "16.1.12",
-          "BoldReports.CRI.Shape": "16.1.12",
-          "BoldReports.CRI.Signature": "16.1.12",
-          "BoldReports.Data.AWSSecretsManager": "16.1.12",
-          "BoldReports.Data.Csv": "16.1.12",
-          "BoldReports.Data.Databricks": "16.1.12",
-          "BoldReports.Data.ElasticSearch": "16.1.12",
-          "BoldReports.Data.Excel": "16.1.12",
-          "BoldReports.Data.MicrosoftFabric": "16.1.12",
-          "BoldReports.Data.SSAS": "16.1.12",
-          "BoldReports.Data.Trino": "16.1.12",
-          "BoldReports.Data.WebData": "16.1.12",
-          "BoldReports.Net.Core": "16.1.12",
+          "Bold.Licensing": "16.1.14",
+          "BoldReports.CRI.Barcode": "16.1.14",
+          "BoldReports.CRI.Html": "16.1.14",
+          "BoldReports.CRI.Pdf": "16.1.14",
+          "BoldReports.CRI.PredictiveAnalytics": "16.1.14",
+          "BoldReports.CRI.Shape": "16.1.14",
+          "BoldReports.CRI.Signature": "16.1.14",
+          "BoldReports.Data.AWSSecretsManager": "16.1.14",
+          "BoldReports.Data.Csv": "16.1.14",
+          "BoldReports.Data.Databricks": "16.1.14",
+          "BoldReports.Data.ElasticSearch": "16.1.14",
+          "BoldReports.Data.Excel": "16.1.14",
+          "BoldReports.Data.MicrosoftFabric": "16.1.14",
+          "BoldReports.Data.SSAS": "16.1.14",
+          "BoldReports.Data.Trino": "16.1.14",
+          "BoldReports.Data.WebData": "16.1.14",
+          "BoldReports.Net.Core": "16.1.14",
           "HtmlSanitizer": "9.2.1039",
           "MailKit": "4.17.0",
           "Microsoft.CodeAnalysis.CSharp": "5.12.0",
@@ -3778,17 +3778,17 @@
           "SkiaSharp.NativeAssets.Linux": "4.155.0",
           "SkiaSharp.NativeAssets.Win32": "4.155.0",
           "SkiaSharp.NativeAssets.macOS": "4.155.0",
-          "Syncfusion.EmailSender.Base": "16.1.12",
-          "Syncfusion.Server.Base.ActiveDirectory": "16.1.12",
-          "Syncfusion.Server.Base.Data": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.IdPDirectory": "16.1.12",
-          "Syncfusion.Server.Base.IntranetService": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.MarkdownSharp": "16.1.12",
-          "Syncfusion.Server.Base.Resources.Storage": "16.1.12",
-          "Syncfusion.Server.Base.TemplateGenerator": "16.1.12",
+          "Syncfusion.EmailSender.Base": "16.1.14",
+          "Syncfusion.Server.Base.ActiveDirectory": "16.1.14",
+          "Syncfusion.Server.Base.Data": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.IdPDirectory": "16.1.14",
+          "Syncfusion.Server.Base.IntranetService": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.MarkdownSharp": "16.1.14",
+          "Syncfusion.Server.Base.Resources.Storage": "16.1.14",
+          "Syncfusion.Server.Base.TemplateGenerator": "16.1.14",
           "System.CodeDom": "10.0.15",
           "System.Configuration.ConfigurationManager": "10.0.15",
           "System.Drawing.Common": "10.0.15",
@@ -3800,11 +3800,11 @@
           "Syncfusion.Server.Base.dll": {}
         }
       },
-      "Syncfusion.Server.Base.ActiveDirectory/16.1.12": {
+      "Syncfusion.Server.Base.ActiveDirectory/16.1.14": {
         "dependencies": {
           "HtmlSanitizer": "9.2.1039",
           "Microsoft.IdentityModel.Clients.ActiveDirectory": "5.3.0",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
           "System.DirectoryServices.Protocols": "10.0.15",
           "log4net": "3.3.0"
         },
@@ -3812,33 +3812,33 @@
           "Syncfusion.Server.Base.ActiveDirectory.dll": {}
         }
       },
-      "Syncfusion.Server.Base.Collaboration/16.1.12": {
+      "Syncfusion.Server.Base.Collaboration/16.1.14": {
         "dependencies": {
           "Microsoft.CodeAnalysis.CSharp": "5.12.0",
           "Microsoft.CodeAnalysis.Common": "5.12.0",
           "Newtonsoft.Json": "13.0.3",
-          "Syncfusion.Server.Base": "16.1.12",
-          "Syncfusion.Server.Base.Data": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Item": "16.1.12",
-          "Syncfusion.Server.Base.Resources.Storage": "16.1.12",
+          "Syncfusion.Server.Base": "16.1.14",
+          "Syncfusion.Server.Base.Data": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Item": "16.1.14",
+          "Syncfusion.Server.Base.Resources.Storage": "16.1.14",
           "TimeZoneConverter": "7.0.0"
         },
         "compile": {
           "Syncfusion.Server.Base.Collaboration.dll": {}
         }
       },
-      "Syncfusion.Server.Base.Data/16.1.12": {
+      "Syncfusion.Server.Base.Data/16.1.14": {
         "dependencies": {
           "Microsoft.Data.SqlClient": "7.0.2",
           "MySqlConnector": "2.6.1",
           "Npgsql": "10.0.1",
           "Oracle.ManagedDataAccess.Core": "23.26.100",
-          "Syncfusion.Server.Base.ActiveDirectory": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.MarkdownSharp": "16.1.12",
+          "Syncfusion.Server.Base.ActiveDirectory": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.MarkdownSharp": "16.1.14",
           "System.Data.Odbc": "10.0.15",
           "System.Data.OleDb": "10.0.15",
           "System.Security.Cryptography.Pkcs": "10.0.15"
@@ -3847,78 +3847,78 @@
           "Syncfusion.Server.Base.Data.dll": {}
         }
       },
-      "Syncfusion.Server.Base.DataClasses/16.1.12": {
+      "Syncfusion.Server.Base.DataClasses/16.1.14": {
         "dependencies": {
           "AWSSDK.Core": "4.0.102.16",
           "Newtonsoft.Json": "13.0.3",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.MarkdownSharp": "16.1.12",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.MarkdownSharp": "16.1.14",
           "System.Configuration.ConfigurationManager": "10.0.15"
         },
         "compile": {
           "Syncfusion.Server.Base.DataClasses.dll": {}
         }
       },
-      "Syncfusion.Server.Base.DesignerService/16.1.12": {
+      "Syncfusion.Server.Base.DesignerService/16.1.14": {
         "dependencies": {
           "Newtonsoft.Json": "13.0.3",
-          "Syncfusion.Server.Base": "16.1.12",
-          "Syncfusion.Server.Base.ActiveDirectory": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.MarkdownSharp": "16.1.12"
+          "Syncfusion.Server.Base": "16.1.14",
+          "Syncfusion.Server.Base.ActiveDirectory": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.MarkdownSharp": "16.1.14"
         },
         "compile": {
           "Syncfusion.Server.Base.DesignerService.dll": {}
         }
       },
-      "Syncfusion.Server.Base.Encryption/16.1.12": {
+      "Syncfusion.Server.Base.Encryption/16.1.14": {
         "compile": {
           "Syncfusion.Server.Base.Encryption.dll": {}
         }
       },
-      "Syncfusion.Server.Base.IdPDirectory/16.1.12": {
+      "Syncfusion.Server.Base.IdPDirectory/16.1.14": {
         "dependencies": {
           "Newtonsoft.Json": "13.0.3",
-          "Syncfusion.Server.Base.ActiveDirectory": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.MarkdownSharp": "16.1.12"
+          "Syncfusion.Server.Base.ActiveDirectory": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.MarkdownSharp": "16.1.14"
         },
         "compile": {
           "Syncfusion.Server.Base.IdPDirectory.dll": {}
         }
       },
-      "Syncfusion.Server.Base.IntranetService/16.1.12": {
+      "Syncfusion.Server.Base.IntranetService/16.1.14": {
         "dependencies": {
-          "Syncfusion.EmailSender.Base": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
+          "Syncfusion.EmailSender.Base": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
           "System.Security.Cryptography.Pkcs": "10.0.15"
         },
         "compile": {
           "Syncfusion.Server.Base.IntranetService.dll": {}
         }
       },
-      "Syncfusion.Server.Base.Item/16.1.12": {
+      "Syncfusion.Server.Base.Item/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Microsoft.CodeAnalysis.CSharp": "5.12.0",
           "Microsoft.CodeAnalysis.Common": "5.12.0",
-          "Syncfusion.Server.Base": "16.1.12",
-          "Syncfusion.Server.Base.Data": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Resources.Storage": "16.1.12",
+          "Syncfusion.Server.Base": "16.1.14",
+          "Syncfusion.Server.Base.Data": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Resources.Storage": "16.1.14",
           "TimeZoneConverter": "7.0.0"
         },
         "compile": {
           "Syncfusion.Server.Base.Item.dll": {}
         }
       },
-      "Syncfusion.Server.Base.Logger/16.1.12": {
+      "Syncfusion.Server.Base.Logger/16.1.14": {
         "dependencies": {
           "Exceptionless.Log4net": "6.1.0",
           "Microsoft.ApplicationInsights.Log4NetAppender": "2.23.0",
@@ -3940,7 +3940,7 @@
           "Syncfusion.Server.Base.Logger.dll": {}
         }
       },
-      "Syncfusion.Server.Base.MarkdownSharp/16.1.12": {
+      "Syncfusion.Server.Base.MarkdownSharp/16.1.14": {
         "dependencies": {
           "System.Configuration.ConfigurationManager": "10.0.15"
         },
@@ -3948,58 +3948,58 @@
           "Syncfusion.Server.Base.MarkdownSharp.dll": {}
         }
       },
-      "Syncfusion.Server.Base.Notification/16.1.12": {
+      "Syncfusion.Server.Base.Notification/16.1.14": {
         "dependencies": {
           "Microsoft.CodeAnalysis.CSharp": "5.12.0",
           "Microsoft.CodeAnalysis.Common": "5.12.0",
-          "Syncfusion.Server.Base": "16.1.12",
-          "Syncfusion.Server.Base.Collaboration": "16.1.12",
-          "Syncfusion.Server.Base.Data": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Item": "16.1.12"
+          "Syncfusion.Server.Base": "16.1.14",
+          "Syncfusion.Server.Base.Collaboration": "16.1.14",
+          "Syncfusion.Server.Base.Data": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Item": "16.1.14"
         },
         "compile": {
           "Syncfusion.Server.Base.Notification.dll": {}
         }
       },
-      "Syncfusion.Server.Base.Resources.Storage/16.1.12": {
+      "Syncfusion.Server.Base.Resources.Storage/16.1.14": {
         "dependencies": {
           "AWSSDK.Core": "4.0.102.16",
           "AWSSDK.S3": "4.0.18.5",
           "Azure.Storage.Blobs": "12.27.0",
-          "Syncfusion.Server.Base.ActiveDirectory": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.MarkdownSharp": "16.1.12",
+          "Syncfusion.Server.Base.ActiveDirectory": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.MarkdownSharp": "16.1.14",
           "log4net": "3.3.0"
         },
         "compile": {
           "Syncfusion.Server.Base.Resources.Storage.dll": {}
         }
       },
-      "Syncfusion.Server.Base.Scheduler/16.1.12": {
+      "Syncfusion.Server.Base.Scheduler/16.1.14": {
         "dependencies": {
           "AWSSDK.Core": "4.0.102.16",
           "AWSSDK.S3": "4.0.18.5",
           "AWSSDK.SecurityToken": "4.0.5.9",
-          "Bold.Licensing": "16.1.12",
-          "BoldReports.CRI.Barcode": "16.1.12",
-          "BoldReports.CRI.Html": "16.1.12",
-          "BoldReports.CRI.Pdf": "16.1.12",
-          "BoldReports.CRI.PredictiveAnalytics": "16.1.12",
-          "BoldReports.CRI.Shape": "16.1.12",
-          "BoldReports.CRI.Signature": "16.1.12",
-          "BoldReports.Data.AWSSecretsManager": "16.1.12",
-          "BoldReports.Data.Csv": "16.1.12",
-          "BoldReports.Data.Databricks": "16.1.12",
-          "BoldReports.Data.ElasticSearch": "16.1.12",
-          "BoldReports.Data.Excel": "16.1.12",
-          "BoldReports.Data.MicrosoftFabric": "16.1.12",
-          "BoldReports.Data.SSAS": "16.1.12",
-          "BoldReports.Data.Trino": "16.1.12",
-          "BoldReports.Data.WebData": "16.1.12",
-          "BoldReports.Net.Core": "16.1.12",
+          "Bold.Licensing": "16.1.14",
+          "BoldReports.CRI.Barcode": "16.1.14",
+          "BoldReports.CRI.Html": "16.1.14",
+          "BoldReports.CRI.Pdf": "16.1.14",
+          "BoldReports.CRI.PredictiveAnalytics": "16.1.14",
+          "BoldReports.CRI.Shape": "16.1.14",
+          "BoldReports.CRI.Signature": "16.1.14",
+          "BoldReports.Data.AWSSecretsManager": "16.1.14",
+          "BoldReports.Data.Csv": "16.1.14",
+          "BoldReports.Data.Databricks": "16.1.14",
+          "BoldReports.Data.ElasticSearch": "16.1.14",
+          "BoldReports.Data.Excel": "16.1.14",
+          "BoldReports.Data.MicrosoftFabric": "16.1.14",
+          "BoldReports.Data.SSAS": "16.1.14",
+          "BoldReports.Data.Trino": "16.1.14",
+          "BoldReports.Data.WebData": "16.1.14",
+          "BoldReports.Net.Core": "16.1.14",
           "MassTransit": "8.5.7",
           "MassTransit.Kafka": "8.5.7",
           "Microsoft.CodeAnalysis.Common": "5.12.0",
@@ -4009,19 +4009,19 @@
           "SSH.NET": "2026.0.0",
           "Syncfusion.Compression.NET": "32.1.19",
           "Syncfusion.EJ2.PdfViewer.AspNet.Core": "32.1.23",
-          "Syncfusion.Server.Base": "16.1.12",
-          "Syncfusion.Server.Base.ActiveDirectory": "16.1.12",
-          "Syncfusion.Server.Base.Data": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.DesignerService": "16.1.12",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.IdPDirectory": "16.1.12",
-          "Syncfusion.Server.Base.Item": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.MarkdownSharp": "16.1.12",
-          "Syncfusion.Server.Base.Resources.Storage": "16.1.12",
-          "Syncfusion.Server.Base.TemplateGenerator": "16.1.12",
-          "Syncfusion.Server.Export": "16.1.12",
+          "Syncfusion.Server.Base": "16.1.14",
+          "Syncfusion.Server.Base.ActiveDirectory": "16.1.14",
+          "Syncfusion.Server.Base.Data": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.DesignerService": "16.1.14",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.IdPDirectory": "16.1.14",
+          "Syncfusion.Server.Base.Item": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.MarkdownSharp": "16.1.14",
+          "Syncfusion.Server.Base.Resources.Storage": "16.1.14",
+          "Syncfusion.Server.Base.TemplateGenerator": "16.1.14",
+          "Syncfusion.Server.Export": "16.1.14",
           "System.Configuration.ConfigurationManager": "10.0.15",
           "System.Security.Permissions": "10.0.15",
           "System.ServiceModel.Primitives": "8.1.2"
@@ -4030,19 +4030,19 @@
           "Syncfusion.Server.Base.Scheduler.dll": {}
         }
       },
-      "Syncfusion.Server.Base.TemplateGenerator/16.1.12": {
+      "Syncfusion.Server.Base.TemplateGenerator/16.1.14": {
         "dependencies": {
-          "Syncfusion.Server.Base.DataClasses": "16.1.12"
+          "Syncfusion.Server.Base.DataClasses": "16.1.14"
         },
         "compile": {
           "Syncfusion.Server.Base.TemplateGenerator.dll": {}
         }
       },
-      "Syncfusion.Server.Export/16.1.12": {
+      "Syncfusion.Server.Export/16.1.14": {
         "dependencies": {
           "Azure.Extensions.AspNetCore.Configuration.Secrets": "1.4.0",
           "Azure.Identity": "1.18.0",
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "MassTransit": "8.5.7",
           "MassTransit.Kafka": "8.5.7",
           "Microsoft.ApplicationInsights.AspNetCore": "2.23.0",
@@ -4053,7 +4053,7 @@
           "Microsoft.CodeAnalysis.VisualBasic": "5.12.0",
           "Microsoft.Extensions.Caching.StackExchangeRedis": "10.0.10",
           "PuppeteerSharp": "20.2.2",
-          "Syncfusion.Server.Base.Item": "16.1.12"
+          "Syncfusion.Server.Base.Item": "16.1.14"
         },
         "compile": {
           "Syncfusion.Server.Export.dll": {}
@@ -4061,27 +4061,27 @@
       }
     },
     ".NETCoreApp,Version=v10.0/win-x64": {
-      "Syncfusion.Server.API/16.1.12": {
+      "Syncfusion.Server.API/16.1.14": {
         "dependencies": {
           "Azure.Extensions.AspNetCore.Configuration.Secrets": "1.4.0",
           "Azure.Identity": "1.18.0",
-          "Bold.Licensing": "16.1.12",
-          "BoldReports.CRI.Barcode": "16.1.12",
-          "BoldReports.CRI.Html": "16.1.12",
-          "BoldReports.CRI.Pdf": "16.1.12",
-          "BoldReports.CRI.PredictiveAnalytics": "16.1.12",
-          "BoldReports.CRI.Shape": "16.1.12",
-          "BoldReports.CRI.Signature": "16.1.12",
-          "BoldReports.Data.AWSSecretsManager": "16.1.12",
-          "BoldReports.Data.Csv": "16.1.12",
-          "BoldReports.Data.Databricks": "16.1.12",
-          "BoldReports.Data.ElasticSearch": "16.1.12",
-          "BoldReports.Data.Excel": "16.1.12",
-          "BoldReports.Data.MicrosoftFabric": "16.1.12",
-          "BoldReports.Data.SSAS": "16.1.12",
-          "BoldReports.Data.Trino": "16.1.12",
-          "BoldReports.Data.WebData": "16.1.12",
-          "BoldReports.Net.Core": "16.1.12",
+          "Bold.Licensing": "16.1.14",
+          "BoldReports.CRI.Barcode": "16.1.14",
+          "BoldReports.CRI.Html": "16.1.14",
+          "BoldReports.CRI.Pdf": "16.1.14",
+          "BoldReports.CRI.PredictiveAnalytics": "16.1.14",
+          "BoldReports.CRI.Shape": "16.1.14",
+          "BoldReports.CRI.Signature": "16.1.14",
+          "BoldReports.Data.AWSSecretsManager": "16.1.14",
+          "BoldReports.Data.Csv": "16.1.14",
+          "BoldReports.Data.Databricks": "16.1.14",
+          "BoldReports.Data.ElasticSearch": "16.1.14",
+          "BoldReports.Data.Excel": "16.1.14",
+          "BoldReports.Data.MicrosoftFabric": "16.1.14",
+          "BoldReports.Data.SSAS": "16.1.14",
+          "BoldReports.Data.Trino": "16.1.14",
+          "BoldReports.Data.WebData": "16.1.14",
+          "BoldReports.Net.Core": "16.1.14",
           "Microsoft.ApplicationInsights.AspNetCore": "2.23.0",
           "Microsoft.AspNetCore.Authentication.AzureAD.UI": "6.0.36",
           "Microsoft.AspNetCore.Authentication.JwtBearer": "8.0.14",
@@ -4098,19 +4098,19 @@
           "Oracle.ManagedDataAccess.Core": "23.26.100",
           "SecurityCodeScan.VS2019": "5.6.7",
           "StyleCop.Analyzers": "1.2.0-beta.556",
-          "Syncfusion.Server.API.Base": "16.1.12",
-          "Syncfusion.Server.Base": "16.1.12",
-          "Syncfusion.Server.Base.ActiveDirectory": "16.1.12",
-          "Syncfusion.Server.Base.Collaboration": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.DesignerService": "16.1.12",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.Item": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.MarkdownSharp": "16.1.12",
-          "Syncfusion.Server.Base.Notification": "16.1.12",
-          "Syncfusion.Server.Base.Scheduler": "16.1.12",
-          "Syncfusion.Server.Base.TemplateGenerator": "16.1.12",
+          "Syncfusion.Server.API.Base": "16.1.14",
+          "Syncfusion.Server.Base": "16.1.14",
+          "Syncfusion.Server.Base.ActiveDirectory": "16.1.14",
+          "Syncfusion.Server.Base.Collaboration": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.DesignerService": "16.1.14",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.Item": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.MarkdownSharp": "16.1.14",
+          "Syncfusion.Server.Base.Notification": "16.1.14",
+          "Syncfusion.Server.Base.Scheduler": "16.1.14",
+          "Syncfusion.Server.Base.TemplateGenerator": "16.1.14",
           "System.DirectoryServices": "10.0.15",
           "Microsoft.AspNetCore.Antiforgery": "10.0.0.0",
           "Microsoft.AspNetCore.Authentication.Abstractions": "10.0.0.0",
@@ -5932,212 +5932,212 @@
           }
         }
       },
-      "Bold.Data.Analytics.Base/16.1.12": {
+      "Bold.Data.Analytics.Base/16.1.14": {
         "runtime": {
           "lib/net9.0/Bold.Data.Analytics.Base.dll": {
-            "assemblyVersion": "16.1900.12.0",
-            "fileVersion": "16.1900.12.0"
+            "assemblyVersion": "16.1900.14.0",
+            "fileVersion": "16.1900.14.0"
           }
         }
       },
-      "Bold.Licensing/16.1.12": {
+      "Bold.Licensing/16.1.14": {
         "dependencies": {
           "Newtonsoft.Json": "13.0.3"
         },
         "runtime": {
           "lib/net10.0/Bold.Licensing.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.CRI.Barcode/16.1.12": {
+      "BoldReports.CRI.Barcode/16.1.14": {
         "dependencies": {
           "BarcodeLib": "3.1.5",
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Syncfusion.Pdf.Imaging.Net.Core": "35.2.12"
         },
         "runtime": {
           "lib/net10.0/BoldReports.CRI.Barcode.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.CRI.Html/16.1.12": {
+      "BoldReports.CRI.Html/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Syncfusion.HtmlToPdfConverter.Net.Linux": "35.2.12",
           "Syncfusion.HtmlToPdfConverter.Net.Mac": "35.2.12",
           "Syncfusion.HtmlToPdfConverter.Net.Windows": "35.2.12"
         },
         "runtime": {
           "lib/net10.0/BoldReports.CRI.Html.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.CRI.Pdf/16.1.12": {
+      "BoldReports.CRI.Pdf/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Syncfusion.PdfToImageConverter.Net.Core": "35.2.12"
         },
         "runtime": {
           "lib/net10.0/BoldReports.CRI.Pdf.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.CRI.PredictiveAnalytics/16.1.12": {
+      "BoldReports.CRI.PredictiveAnalytics/16.1.14": {
         "dependencies": {
-          "Bold.Data.Analytics.Base": "16.1.12",
-          "BoldReports.Net.Core": "16.1.12"
+          "Bold.Data.Analytics.Base": "16.1.14",
+          "BoldReports.Net.Core": "16.1.14"
         },
         "runtime": {
           "lib/net10.0/BoldReports.CRI.PredictiveAnalytics.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.CRI.Shape/16.1.12": {
+      "BoldReports.CRI.Shape/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12"
+          "BoldReports.Net.Core": "16.1.14"
         },
         "runtime": {
           "lib/net10.0/BoldReports.CRI.Shape.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.CRI.Signature/16.1.12": {
+      "BoldReports.CRI.Signature/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12"
+          "BoldReports.Net.Core": "16.1.14"
         },
         "runtime": {
           "lib/net10.0/BoldReports.CRI.Signature.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.Data.AWSSecretsManager/16.1.12": {
+      "BoldReports.Data.AWSSecretsManager/16.1.14": {
         "dependencies": {
           "AWSSDK.SecretsManager": "4.0.4.6",
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Newtonsoft.Json": "13.0.3"
         },
         "runtime": {
           "lib/net10.0/BoldReports.Data.AWSSecretsManager.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.Data.Csv/16.1.12": {
+      "BoldReports.Data.Csv/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Newtonsoft.Json": "13.0.3"
         },
         "runtime": {
           "lib/net10.0/BoldReports.Data.Csv.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.Data.Databricks/16.1.12": {
+      "BoldReports.Data.Databricks/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12"
+          "BoldReports.Net.Core": "16.1.14"
         },
         "runtime": {
           "lib/net10.0/BoldReports.Data.Databricks.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.Data.ElasticSearch/16.1.12": {
+      "BoldReports.Data.ElasticSearch/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Newtonsoft.Json": "13.0.3"
         },
         "runtime": {
           "lib/net10.0/BoldReports.Data.ElasticSearch.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.Data.Excel/16.1.12": {
+      "BoldReports.Data.Excel/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Newtonsoft.Json": "13.0.3",
           "Syncfusion.XlsIO.Net.Core": "35.2.12"
         },
         "runtime": {
           "lib/net10.0/BoldReports.Data.Excel.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.Data.MicrosoftFabric/16.1.12": {
+      "BoldReports.Data.MicrosoftFabric/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Microsoft.Data.SqlClient": "7.0.2",
           "Microsoft.Identity.Client": "4.83.0"
         },
         "runtime": {
           "lib/net10.0/BoldReports.Data.MicrosoftFabric.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.Data.SSAS/16.1.12": {
+      "BoldReports.Data.SSAS/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Microsoft.AnalysisServices.AdomdClient": "19.88.3"
         },
         "runtime": {
           "lib/net10.0/BoldReports.Data.SSAS.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.Data.Trino/16.1.12": {
+      "BoldReports.Data.Trino/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Newtonsoft.Json": "13.0.3"
         },
         "runtime": {
           "lib/net10.0/BoldReports.Data.Trino.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.Data.WebData/16.1.12": {
+      "BoldReports.Data.WebData/16.1.14": {
         "dependencies": {
-          "BoldReports.Data.Csv": "16.1.12",
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Data.Csv": "16.1.14",
+          "BoldReports.Net.Core": "16.1.14",
           "Newtonsoft.Json": "13.0.3"
         },
         "runtime": {
           "lib/net10.0/BoldReports.Data.WebData.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.Net.Core/16.1.12": {
+      "BoldReports.Net.Core/16.1.14": {
         "dependencies": {
-          "Bold.Licensing": "16.1.12",
+          "Bold.Licensing": "16.1.14",
           "Microsoft.Agents.AI": "1.25.0",
           "Microsoft.CodeAnalysis.VisualBasic": "5.12.0",
           "Microsoft.Data.SqlClient": "7.0.2",
@@ -6165,8 +6165,8 @@
         },
         "runtime": {
           "lib/net10.0/BoldReports.Web.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
@@ -8155,63 +8155,63 @@
           }
         }
       },
-      "Syncfusion.EmailSender.Base/16.1.12": {
+      "Syncfusion.EmailSender.Base/16.1.14": {
         "dependencies": {
           "AWSSDK.Core": "4.0.102.16",
           "AWSSDK.SimpleEmail": "4.0.100.20",
           "MimeKit": "4.17.0",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
           "System.Security.Cryptography.Pkcs": "10.0.15"
         },
         "runtime": {
           "Syncfusion.EmailSender.Base.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.API.Base/16.1.12": {
+      "Syncfusion.Server.API.Base/16.1.14": {
         "dependencies": {
           "Microsoft.CodeAnalysis.CSharp": "5.12.0",
           "Microsoft.CodeAnalysis.Common": "5.12.0",
-          "Syncfusion.Server.Base": "16.1.12",
-          "Syncfusion.Server.Base.ActiveDirectory": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.MarkdownSharp": "16.1.12"
+          "Syncfusion.Server.Base": "16.1.14",
+          "Syncfusion.Server.Base.ActiveDirectory": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.MarkdownSharp": "16.1.14"
         },
         "runtime": {
           "Syncfusion.Server.API.Base.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base/16.1.12": {
+      "Syncfusion.Server.Base/16.1.14": {
         "dependencies": {
           "AWSSDK.CognitoIdentityProvider": "4.0.106.6",
           "AWSSDK.Core": "4.0.102.16",
           "AWSSDK.SimpleEmailV2": "4.0.106.7",
           "Azure.Identity": "1.18.0",
-          "Bold.Licensing": "16.1.12",
-          "BoldReports.CRI.Barcode": "16.1.12",
-          "BoldReports.CRI.Html": "16.1.12",
-          "BoldReports.CRI.Pdf": "16.1.12",
-          "BoldReports.CRI.PredictiveAnalytics": "16.1.12",
-          "BoldReports.CRI.Shape": "16.1.12",
-          "BoldReports.CRI.Signature": "16.1.12",
-          "BoldReports.Data.AWSSecretsManager": "16.1.12",
-          "BoldReports.Data.Csv": "16.1.12",
-          "BoldReports.Data.Databricks": "16.1.12",
-          "BoldReports.Data.ElasticSearch": "16.1.12",
-          "BoldReports.Data.Excel": "16.1.12",
-          "BoldReports.Data.MicrosoftFabric": "16.1.12",
-          "BoldReports.Data.SSAS": "16.1.12",
-          "BoldReports.Data.Trino": "16.1.12",
-          "BoldReports.Data.WebData": "16.1.12",
-          "BoldReports.Net.Core": "16.1.12",
+          "Bold.Licensing": "16.1.14",
+          "BoldReports.CRI.Barcode": "16.1.14",
+          "BoldReports.CRI.Html": "16.1.14",
+          "BoldReports.CRI.Pdf": "16.1.14",
+          "BoldReports.CRI.PredictiveAnalytics": "16.1.14",
+          "BoldReports.CRI.Shape": "16.1.14",
+          "BoldReports.CRI.Signature": "16.1.14",
+          "BoldReports.Data.AWSSecretsManager": "16.1.14",
+          "BoldReports.Data.Csv": "16.1.14",
+          "BoldReports.Data.Databricks": "16.1.14",
+          "BoldReports.Data.ElasticSearch": "16.1.14",
+          "BoldReports.Data.Excel": "16.1.14",
+          "BoldReports.Data.MicrosoftFabric": "16.1.14",
+          "BoldReports.Data.SSAS": "16.1.14",
+          "BoldReports.Data.Trino": "16.1.14",
+          "BoldReports.Data.WebData": "16.1.14",
+          "BoldReports.Net.Core": "16.1.14",
           "HtmlSanitizer": "9.2.1039",
           "MailKit": "4.17.0",
           "Microsoft.CodeAnalysis.CSharp": "5.12.0",
@@ -8226,17 +8226,17 @@
           "SkiaSharp.NativeAssets.Linux": "4.155.0",
           "SkiaSharp.NativeAssets.Win32": "4.155.0",
           "SkiaSharp.NativeAssets.macOS": "4.155.0",
-          "Syncfusion.EmailSender.Base": "16.1.12",
-          "Syncfusion.Server.Base.ActiveDirectory": "16.1.12",
-          "Syncfusion.Server.Base.Data": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.IdPDirectory": "16.1.12",
-          "Syncfusion.Server.Base.IntranetService": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.MarkdownSharp": "16.1.12",
-          "Syncfusion.Server.Base.Resources.Storage": "16.1.12",
-          "Syncfusion.Server.Base.TemplateGenerator": "16.1.12",
+          "Syncfusion.EmailSender.Base": "16.1.14",
+          "Syncfusion.Server.Base.ActiveDirectory": "16.1.14",
+          "Syncfusion.Server.Base.Data": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.IdPDirectory": "16.1.14",
+          "Syncfusion.Server.Base.IntranetService": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.MarkdownSharp": "16.1.14",
+          "Syncfusion.Server.Base.Resources.Storage": "16.1.14",
+          "Syncfusion.Server.Base.TemplateGenerator": "16.1.14",
           "System.CodeDom": "10.0.15",
           "System.Configuration.ConfigurationManager": "10.0.15",
           "System.Drawing.Common": "10.0.15",
@@ -8246,157 +8246,157 @@
         },
         "runtime": {
           "Syncfusion.Server.Base.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.ActiveDirectory/16.1.12": {
+      "Syncfusion.Server.Base.ActiveDirectory/16.1.14": {
         "dependencies": {
           "HtmlSanitizer": "9.2.1039",
           "Microsoft.IdentityModel.Clients.ActiveDirectory": "5.3.0",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
           "System.DirectoryServices.Protocols": "10.0.15",
           "log4net": "3.3.0"
         },
         "runtime": {
           "Syncfusion.Server.Base.ActiveDirectory.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.Collaboration/16.1.12": {
+      "Syncfusion.Server.Base.Collaboration/16.1.14": {
         "dependencies": {
           "Microsoft.CodeAnalysis.CSharp": "5.12.0",
           "Microsoft.CodeAnalysis.Common": "5.12.0",
           "Newtonsoft.Json": "13.0.3",
-          "Syncfusion.Server.Base": "16.1.12",
-          "Syncfusion.Server.Base.Data": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Item": "16.1.12",
-          "Syncfusion.Server.Base.Resources.Storage": "16.1.12",
+          "Syncfusion.Server.Base": "16.1.14",
+          "Syncfusion.Server.Base.Data": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Item": "16.1.14",
+          "Syncfusion.Server.Base.Resources.Storage": "16.1.14",
           "TimeZoneConverter": "7.0.0"
         },
         "runtime": {
           "Syncfusion.Server.Base.Collaboration.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.Data/16.1.12": {
+      "Syncfusion.Server.Base.Data/16.1.14": {
         "dependencies": {
           "Microsoft.Data.SqlClient": "7.0.2",
           "MySqlConnector": "2.6.1",
           "Npgsql": "10.0.1",
           "Oracle.ManagedDataAccess.Core": "23.26.100",
-          "Syncfusion.Server.Base.ActiveDirectory": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.MarkdownSharp": "16.1.12",
+          "Syncfusion.Server.Base.ActiveDirectory": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.MarkdownSharp": "16.1.14",
           "System.Data.Odbc": "10.0.15",
           "System.Data.OleDb": "10.0.15",
           "System.Security.Cryptography.Pkcs": "10.0.15"
         },
         "runtime": {
           "Syncfusion.Server.Base.Data.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.DataClasses/16.1.12": {
+      "Syncfusion.Server.Base.DataClasses/16.1.14": {
         "dependencies": {
           "AWSSDK.Core": "4.0.102.16",
           "Newtonsoft.Json": "13.0.3",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.MarkdownSharp": "16.1.12",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.MarkdownSharp": "16.1.14",
           "System.Configuration.ConfigurationManager": "10.0.15"
         },
         "runtime": {
           "Syncfusion.Server.Base.DataClasses.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.DesignerService/16.1.12": {
+      "Syncfusion.Server.Base.DesignerService/16.1.14": {
         "dependencies": {
           "Newtonsoft.Json": "13.0.3",
-          "Syncfusion.Server.Base": "16.1.12",
-          "Syncfusion.Server.Base.ActiveDirectory": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.MarkdownSharp": "16.1.12"
+          "Syncfusion.Server.Base": "16.1.14",
+          "Syncfusion.Server.Base.ActiveDirectory": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.MarkdownSharp": "16.1.14"
         },
         "runtime": {
           "Syncfusion.Server.Base.DesignerService.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.Encryption/16.1.12": {
+      "Syncfusion.Server.Base.Encryption/16.1.14": {
         "runtime": {
           "Syncfusion.Server.Base.Encryption.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.IdPDirectory/16.1.12": {
+      "Syncfusion.Server.Base.IdPDirectory/16.1.14": {
         "dependencies": {
           "Newtonsoft.Json": "13.0.3",
-          "Syncfusion.Server.Base.ActiveDirectory": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.MarkdownSharp": "16.1.12"
+          "Syncfusion.Server.Base.ActiveDirectory": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.MarkdownSharp": "16.1.14"
         },
         "runtime": {
           "Syncfusion.Server.Base.IdPDirectory.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.IntranetService/16.1.12": {
+      "Syncfusion.Server.Base.IntranetService/16.1.14": {
         "dependencies": {
-          "Syncfusion.EmailSender.Base": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
+          "Syncfusion.EmailSender.Base": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
           "System.Security.Cryptography.Pkcs": "10.0.15"
         },
         "runtime": {
           "Syncfusion.Server.Base.IntranetService.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.Item/16.1.12": {
+      "Syncfusion.Server.Base.Item/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Microsoft.CodeAnalysis.CSharp": "5.12.0",
           "Microsoft.CodeAnalysis.Common": "5.12.0",
-          "Syncfusion.Server.Base": "16.1.12",
-          "Syncfusion.Server.Base.Data": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Resources.Storage": "16.1.12",
+          "Syncfusion.Server.Base": "16.1.14",
+          "Syncfusion.Server.Base.Data": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Resources.Storage": "16.1.14",
           "TimeZoneConverter": "7.0.0"
         },
         "runtime": {
           "Syncfusion.Server.Base.Item.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.Logger/16.1.12": {
+      "Syncfusion.Server.Base.Logger/16.1.14": {
         "dependencies": {
           "Exceptionless.Log4net": "6.1.0",
           "Microsoft.ApplicationInsights.Log4NetAppender": "2.23.0",
@@ -8416,80 +8416,80 @@
         },
         "runtime": {
           "Syncfusion.Server.Base.Logger.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.MarkdownSharp/16.1.12": {
+      "Syncfusion.Server.Base.MarkdownSharp/16.1.14": {
         "dependencies": {
           "System.Configuration.ConfigurationManager": "10.0.15"
         },
         "runtime": {
           "Syncfusion.Server.Base.MarkdownSharp.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.Notification/16.1.12": {
+      "Syncfusion.Server.Base.Notification/16.1.14": {
         "dependencies": {
           "Microsoft.CodeAnalysis.CSharp": "5.12.0",
           "Microsoft.CodeAnalysis.Common": "5.12.0",
-          "Syncfusion.Server.Base": "16.1.12",
-          "Syncfusion.Server.Base.Collaboration": "16.1.12",
-          "Syncfusion.Server.Base.Data": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Item": "16.1.12"
+          "Syncfusion.Server.Base": "16.1.14",
+          "Syncfusion.Server.Base.Collaboration": "16.1.14",
+          "Syncfusion.Server.Base.Data": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Item": "16.1.14"
         },
         "runtime": {
           "Syncfusion.Server.Base.Notification.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.Resources.Storage/16.1.12": {
+      "Syncfusion.Server.Base.Resources.Storage/16.1.14": {
         "dependencies": {
           "AWSSDK.Core": "4.0.102.16",
           "AWSSDK.S3": "4.0.18.5",
           "Azure.Storage.Blobs": "12.27.0",
-          "Syncfusion.Server.Base.ActiveDirectory": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.MarkdownSharp": "16.1.12",
+          "Syncfusion.Server.Base.ActiveDirectory": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.MarkdownSharp": "16.1.14",
           "log4net": "3.3.0"
         },
         "runtime": {
           "Syncfusion.Server.Base.Resources.Storage.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.Scheduler/16.1.12": {
+      "Syncfusion.Server.Base.Scheduler/16.1.14": {
         "dependencies": {
           "AWSSDK.Core": "4.0.102.16",
           "AWSSDK.S3": "4.0.18.5",
           "AWSSDK.SecurityToken": "4.0.5.9",
-          "Bold.Licensing": "16.1.12",
-          "BoldReports.CRI.Barcode": "16.1.12",
-          "BoldReports.CRI.Html": "16.1.12",
-          "BoldReports.CRI.Pdf": "16.1.12",
-          "BoldReports.CRI.PredictiveAnalytics": "16.1.12",
-          "BoldReports.CRI.Shape": "16.1.12",
-          "BoldReports.CRI.Signature": "16.1.12",
-          "BoldReports.Data.AWSSecretsManager": "16.1.12",
-          "BoldReports.Data.Csv": "16.1.12",
-          "BoldReports.Data.Databricks": "16.1.12",
-          "BoldReports.Data.ElasticSearch": "16.1.12",
-          "BoldReports.Data.Excel": "16.1.12",
-          "BoldReports.Data.MicrosoftFabric": "16.1.12",
-          "BoldReports.Data.SSAS": "16.1.12",
-          "BoldReports.Data.Trino": "16.1.12",
-          "BoldReports.Data.WebData": "16.1.12",
-          "BoldReports.Net.Core": "16.1.12",
+          "Bold.Licensing": "16.1.14",
+          "BoldReports.CRI.Barcode": "16.1.14",
+          "BoldReports.CRI.Html": "16.1.14",
+          "BoldReports.CRI.Pdf": "16.1.14",
+          "BoldReports.CRI.PredictiveAnalytics": "16.1.14",
+          "BoldReports.CRI.Shape": "16.1.14",
+          "BoldReports.CRI.Signature": "16.1.14",
+          "BoldReports.Data.AWSSecretsManager": "16.1.14",
+          "BoldReports.Data.Csv": "16.1.14",
+          "BoldReports.Data.Databricks": "16.1.14",
+          "BoldReports.Data.ElasticSearch": "16.1.14",
+          "BoldReports.Data.Excel": "16.1.14",
+          "BoldReports.Data.MicrosoftFabric": "16.1.14",
+          "BoldReports.Data.SSAS": "16.1.14",
+          "BoldReports.Data.Trino": "16.1.14",
+          "BoldReports.Data.WebData": "16.1.14",
+          "BoldReports.Net.Core": "16.1.14",
           "MassTransit": "8.5.7",
           "MassTransit.Kafka": "8.5.7",
           "Microsoft.CodeAnalysis.Common": "5.12.0",
@@ -8499,46 +8499,46 @@
           "SSH.NET": "2026.0.0",
           "Syncfusion.Compression.NET": "32.1.19",
           "Syncfusion.EJ2.PdfViewer.AspNet.Core": "32.1.23",
-          "Syncfusion.Server.Base": "16.1.12",
-          "Syncfusion.Server.Base.ActiveDirectory": "16.1.12",
-          "Syncfusion.Server.Base.Data": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.DesignerService": "16.1.12",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.IdPDirectory": "16.1.12",
-          "Syncfusion.Server.Base.Item": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.MarkdownSharp": "16.1.12",
-          "Syncfusion.Server.Base.Resources.Storage": "16.1.12",
-          "Syncfusion.Server.Base.TemplateGenerator": "16.1.12",
-          "Syncfusion.Server.Export": "16.1.12",
+          "Syncfusion.Server.Base": "16.1.14",
+          "Syncfusion.Server.Base.ActiveDirectory": "16.1.14",
+          "Syncfusion.Server.Base.Data": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.DesignerService": "16.1.14",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.IdPDirectory": "16.1.14",
+          "Syncfusion.Server.Base.Item": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.MarkdownSharp": "16.1.14",
+          "Syncfusion.Server.Base.Resources.Storage": "16.1.14",
+          "Syncfusion.Server.Base.TemplateGenerator": "16.1.14",
+          "Syncfusion.Server.Export": "16.1.14",
           "System.Configuration.ConfigurationManager": "10.0.15",
           "System.Security.Permissions": "10.0.15",
           "System.ServiceModel.Primitives": "8.1.2"
         },
         "runtime": {
           "Syncfusion.Server.Base.Scheduler.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.TemplateGenerator/16.1.12": {
+      "Syncfusion.Server.Base.TemplateGenerator/16.1.14": {
         "dependencies": {
-          "Syncfusion.Server.Base.DataClasses": "16.1.12"
+          "Syncfusion.Server.Base.DataClasses": "16.1.14"
         },
         "runtime": {
           "Syncfusion.Server.Base.TemplateGenerator.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Export/16.1.12": {
+      "Syncfusion.Server.Export/16.1.14": {
         "dependencies": {
           "Azure.Extensions.AspNetCore.Configuration.Secrets": "1.4.0",
           "Azure.Identity": "1.18.0",
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "MassTransit": "8.5.7",
           "MassTransit.Kafka": "8.5.7",
           "Microsoft.ApplicationInsights.AspNetCore": "2.23.0",
@@ -8549,19 +8549,19 @@
           "Microsoft.CodeAnalysis.VisualBasic": "5.12.0",
           "Microsoft.Extensions.Caching.StackExchangeRedis": "10.0.10",
           "PuppeteerSharp": "20.2.2",
-          "Syncfusion.Server.Base.Item": "16.1.12"
+          "Syncfusion.Server.Base.Item": "16.1.14"
         },
         "runtime": {
           "Syncfusion.Server.Export.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       }
     }
   },
   "libraries": {
-    "Syncfusion.Server.API/16.1.12": {
+    "Syncfusion.Server.API/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
@@ -8702,131 +8702,131 @@
       "path": "bitmiracle.libtiff.net/2.4.649",
       "hashPath": "bitmiracle.libtiff.net.2.4.649.nupkg.sha512"
     },
-    "Bold.Data.Analytics.Base/16.1.12": {
+    "Bold.Data.Analytics.Base/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-1uQeFkZ4tOhJJej+Yjy3Lrpqa9l2y+PICHodI5EmVhcFYIFf+SCED9USd9gvZ78+3T3TRaC1TzxZFY6i1/wh1A==",
-      "path": "bold.data.analytics.base/16.1.12",
-      "hashPath": "bold.data.analytics.base.16.1.12.nupkg.sha512"
+      "sha512": "sha512-f4ZJ7ZFbIlqJjA8q5eKDZXPfde65oijos29AJ9Sq6tSBK1sJtrQ1Uikl174QN3xqXzFGz0XvaNgruIqUg3I5Tg==",
+      "path": "bold.data.analytics.base/16.1.14",
+      "hashPath": "bold.data.analytics.base.16.1.14.nupkg.sha512"
     },
-    "Bold.Licensing/16.1.12": {
+    "Bold.Licensing/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-OzbSzA7lRVmWUb9axJHvRa9eNh7bduvwwwfk2hzbXCIvCT4GF4/gfp6j4wLM6/rwvRcNyUuKreq59THOXq9Lzw==",
-      "path": "bold.licensing/16.1.12",
-      "hashPath": "bold.licensing.16.1.12.nupkg.sha512"
+      "sha512": "sha512-5LmfNkjIYB9/+zDDbW7sKLa/ZhKIGo/Wui+RjmjnUvYCxceBKDjUCXuzFCBcbmMQX5zG3lpvImvK7yoX/LBxKg==",
+      "path": "bold.licensing/16.1.14",
+      "hashPath": "bold.licensing.16.1.14.nupkg.sha512"
     },
-    "BoldReports.CRI.Barcode/16.1.12": {
+    "BoldReports.CRI.Barcode/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-8+94QRU0cacwjm1IO0Pel4tOqMCaOGLCXQ+9+Nqc9uwqsuzO3HhY3lYbPH1P/mITCluQGkJG6bzHOdfIsM2lyg==",
-      "path": "boldreports.cri.barcode/16.1.12",
-      "hashPath": "boldreports.cri.barcode.16.1.12.nupkg.sha512"
+      "sha512": "sha512-A3Mi5XQgysTJqn1YLKelEm1wjqfl16JlzFz61D9UVBHhvAAgGOzizQwMMybtazxtnBDXtULLZWmi7Kua50De1g==",
+      "path": "boldreports.cri.barcode/16.1.14",
+      "hashPath": "boldreports.cri.barcode.16.1.14.nupkg.sha512"
     },
-    "BoldReports.CRI.Html/16.1.12": {
+    "BoldReports.CRI.Html/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-g1jOp3EpOqn4Fw9LnL1KQttMmcWpnVgWKh/PwYygTnckCC6ZwmmoPZtXwDM97JY7OLeyOMhV0CmhrdLXP2yWcQ==",
-      "path": "boldreports.cri.html/16.1.12",
-      "hashPath": "boldreports.cri.html.16.1.12.nupkg.sha512"
+      "sha512": "sha512-Vdl+A+76MLC48sjxJngY8wrPQ0wCvUQhhKyPAUS8Vw5w+Oti0sveuEEkNuarypQXV06dsrse5orHWk1FtX69NA==",
+      "path": "boldreports.cri.html/16.1.14",
+      "hashPath": "boldreports.cri.html.16.1.14.nupkg.sha512"
     },
-    "BoldReports.CRI.Pdf/16.1.12": {
+    "BoldReports.CRI.Pdf/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-a5KVDeU1eq9klIaX0KVpL1xl2eW2MNd3Mst9OAttzwDb41Fze+n6kYL2YK5jr9ZMo1VAR2DTqNRwWUsk0TdAuQ==",
-      "path": "boldreports.cri.pdf/16.1.12",
-      "hashPath": "boldreports.cri.pdf.16.1.12.nupkg.sha512"
+      "sha512": "sha512-EICeU+FZCGVNq97kWK773996t9s4NZA1glZwezpXBfOU6UHZi5kdDUCEYImhYoUcmsJv/Spy2HoHoOxFEXVu5w==",
+      "path": "boldreports.cri.pdf/16.1.14",
+      "hashPath": "boldreports.cri.pdf.16.1.14.nupkg.sha512"
     },
-    "BoldReports.CRI.PredictiveAnalytics/16.1.12": {
+    "BoldReports.CRI.PredictiveAnalytics/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-TH4+T3oZfEQ6Rc4szU7EMv9cjPNCky0HChgm12wnODrpWIK2yy1G3X0i0XAoTcJJFidVmBOXTAnvTl+XaMs9Vw==",
-      "path": "boldreports.cri.predictiveanalytics/16.1.12",
-      "hashPath": "boldreports.cri.predictiveanalytics.16.1.12.nupkg.sha512"
+      "sha512": "sha512-JWJSrzGOd1VCi1Whlz2PcfHshKk9C6VVho8ae7qDRbraxAYOx5X7JFLn8YRJidMHBd77eYhLy9rcWsvp2Os/Bg==",
+      "path": "boldreports.cri.predictiveanalytics/16.1.14",
+      "hashPath": "boldreports.cri.predictiveanalytics.16.1.14.nupkg.sha512"
     },
-    "BoldReports.CRI.Shape/16.1.12": {
+    "BoldReports.CRI.Shape/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-+8msmgQu2vZAbeA4kPM78I/X7uO7Ot5Et3djxzCOr+IsAAq+822Qf3+b1IVF1WtSarI9OKsk2Dz/kCd9ht/nDg==",
-      "path": "boldreports.cri.shape/16.1.12",
-      "hashPath": "boldreports.cri.shape.16.1.12.nupkg.sha512"
+      "sha512": "sha512-32u+5S/ci4TJsfKCMN16RgoEIYc+cKkHMhQjsmDIJhZXX+dIRmp+Xq5CicgaXcbvuqnzVXmNn1txKuMhAXxLDw==",
+      "path": "boldreports.cri.shape/16.1.14",
+      "hashPath": "boldreports.cri.shape.16.1.14.nupkg.sha512"
     },
-    "BoldReports.CRI.Signature/16.1.12": {
+    "BoldReports.CRI.Signature/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-m+jBICGxCXYwUVb+6nKbA7Zm2qp21o1M/yPWxI3bGLVjt/a38DMFVn78f7fe4ujwvA/nwYNph2ptAAxhLvHlvQ==",
-      "path": "boldreports.cri.signature/16.1.12",
-      "hashPath": "boldreports.cri.signature.16.1.12.nupkg.sha512"
+      "sha512": "sha512-JI0MWKcNAQ6P2X8PN+Pbw8luIjPqzU1IMeoGMW2N0bXYl9vhs8kpNCB7J6f/aezAUhF1QGmwVoIabbHryJP+yg==",
+      "path": "boldreports.cri.signature/16.1.14",
+      "hashPath": "boldreports.cri.signature.16.1.14.nupkg.sha512"
     },
-    "BoldReports.Data.AWSSecretsManager/16.1.12": {
+    "BoldReports.Data.AWSSecretsManager/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-Txm40aegMaB8PPBkYJjOrsB3RBXWVDLujTsuqzQ+GC5J95sGNh9T50f2w0TPBe64ulOw63n9HImYz3dr6jMOHw==",
-      "path": "boldreports.data.awssecretsmanager/16.1.12",
-      "hashPath": "boldreports.data.awssecretsmanager.16.1.12.nupkg.sha512"
+      "sha512": "sha512-r4O97BQwMiO9vU6V/lvJFItnc01bULJMnLRKaoyNpIbzxZtyPvFrhB4tWJxC0jaIoYZDqJUkZagRp8WvVz/3Ng==",
+      "path": "boldreports.data.awssecretsmanager/16.1.14",
+      "hashPath": "boldreports.data.awssecretsmanager.16.1.14.nupkg.sha512"
     },
-    "BoldReports.Data.Csv/16.1.12": {
+    "BoldReports.Data.Csv/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-ipISuWnzeDP/wziNCPidhhnjs4yd4EeMzQmaFRty1zDW3Bxb9+8n3zLLStStLMdpaDtq4fS+s8LHlA8mXkMayA==",
-      "path": "boldreports.data.csv/16.1.12",
-      "hashPath": "boldreports.data.csv.16.1.12.nupkg.sha512"
+      "sha512": "sha512-QCw75+/QFJaxatVAyy0+YlaSUVNikOZJxS4R0qmMbfC5uLHZFVt7MobAlpuQuDueCx8MyOfIGBA3Y/pAfcKCKQ==",
+      "path": "boldreports.data.csv/16.1.14",
+      "hashPath": "boldreports.data.csv.16.1.14.nupkg.sha512"
     },
-    "BoldReports.Data.Databricks/16.1.12": {
+    "BoldReports.Data.Databricks/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-pNbefJQKYeXl0CPiCk3gCWWtt8gTg8i2/3arHSTOAdMHRi4ls2zE7Ihp476KpSbVRmy7MDc+6QETol0tP9JRUg==",
-      "path": "boldreports.data.databricks/16.1.12",
-      "hashPath": "boldreports.data.databricks.16.1.12.nupkg.sha512"
+      "sha512": "sha512-0DCEO4dnZ6y+aw6XhupqUQ4tf5hkn5o+F8O97EWSbnvYOTghGpRCpBVwV0OnwVRr2nW5tovEzrKlE4aoKE0l1g==",
+      "path": "boldreports.data.databricks/16.1.14",
+      "hashPath": "boldreports.data.databricks.16.1.14.nupkg.sha512"
     },
-    "BoldReports.Data.ElasticSearch/16.1.12": {
+    "BoldReports.Data.ElasticSearch/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-K0VDKwSfGxtGzCn9yBePGHBiXCu4ZzXVRjcN9wq/wDW53L3PctWDkyoTlzwiOo+EoJlAHSCNtjAQgPLvCtoE6Q==",
-      "path": "boldreports.data.elasticsearch/16.1.12",
-      "hashPath": "boldreports.data.elasticsearch.16.1.12.nupkg.sha512"
+      "sha512": "sha512-ZB19IXZgplb0eV9Lax+kKMq+FnMPgtv3iEuGrQNsMKJm4whapq+CsPpChhmOe5hvKFwlfSi81GkeRie5QBRGpw==",
+      "path": "boldreports.data.elasticsearch/16.1.14",
+      "hashPath": "boldreports.data.elasticsearch.16.1.14.nupkg.sha512"
     },
-    "BoldReports.Data.Excel/16.1.12": {
+    "BoldReports.Data.Excel/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-hpDyT4mMujwdmPOLncJnb9cESGoIQJANtt6vqEKi34wVa4sxe2/af/Eh7XVCubdrPTvkoCX4dUoTPIRPB3SkcA==",
-      "path": "boldreports.data.excel/16.1.12",
-      "hashPath": "boldreports.data.excel.16.1.12.nupkg.sha512"
+      "sha512": "sha512-Q2+E76uCcsIhQo4f8heuWygHc1llpZzIdxFg7WTuWNPCvRf9W5rYDIC3ueNINeDN7buO6dCNPuevAZTN5CYUZw==",
+      "path": "boldreports.data.excel/16.1.14",
+      "hashPath": "boldreports.data.excel.16.1.14.nupkg.sha512"
     },
-    "BoldReports.Data.MicrosoftFabric/16.1.12": {
+    "BoldReports.Data.MicrosoftFabric/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-WRoRkmMkYbcqsM+WSJZBqR+R2Lpa3awToCK2detlS3rkls3PoWkF4fEQwBRx5vmZ8eyvMUPbJKFhSA5QaZkR/Q==",
-      "path": "boldreports.data.microsoftfabric/16.1.12",
-      "hashPath": "boldreports.data.microsoftfabric.16.1.12.nupkg.sha512"
+      "sha512": "sha512-G9k8IITrEB1X6YXYhzIC9PWVUZ812cPFlCvyFN4xzs4N+Uy6wWgp31stc0USFYceO9Zr9J910jXDqrNKyHUlWw==",
+      "path": "boldreports.data.microsoftfabric/16.1.14",
+      "hashPath": "boldreports.data.microsoftfabric.16.1.14.nupkg.sha512"
     },
-    "BoldReports.Data.SSAS/16.1.12": {
+    "BoldReports.Data.SSAS/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-AmKR0J9OImdyim5yuCP7AArKpiOU5Qn/qm2HXnVxyjue9t60aEqg72x2T0F+sFjexyfkJQ2/dNJVI5HXassoyA==",
-      "path": "boldreports.data.ssas/16.1.12",
-      "hashPath": "boldreports.data.ssas.16.1.12.nupkg.sha512"
+      "sha512": "sha512-HL6MLVaqdo2T1ZcAgYA7o+dX3X7zjekqNNNMwIu5YhWkHU9FQQp7IjCQm2UrxABdf/xT2WsFnMWxVLBJftrQYg==",
+      "path": "boldreports.data.ssas/16.1.14",
+      "hashPath": "boldreports.data.ssas.16.1.14.nupkg.sha512"
     },
-    "BoldReports.Data.Trino/16.1.12": {
+    "BoldReports.Data.Trino/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-Q8JOdC2Rbto72kuvLsLp0Y5JBN4eEJWrAylsdXGyTxwD3HHJGey2MpKkRkRhzQc89HvelcMkczaiPFJpT25nGA==",
-      "path": "boldreports.data.trino/16.1.12",
-      "hashPath": "boldreports.data.trino.16.1.12.nupkg.sha512"
+      "sha512": "sha512-Xin0RwXvyOi2nvfeMq+lXJmEdOSlqFmvYuZ7t7hSdK5p4qLO5RXwqNS2YkiXXe3rrQkmMUKxeSnr9RgpWkJFLQ==",
+      "path": "boldreports.data.trino/16.1.14",
+      "hashPath": "boldreports.data.trino.16.1.14.nupkg.sha512"
     },
-    "BoldReports.Data.WebData/16.1.12": {
+    "BoldReports.Data.WebData/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-OuSb/yPqCqo3JiScWP/MiEfgprJLdr8Tu8xpwPoZip/eo3AXwQgzWh08Q1E0qVxRmzm7JJONVtuK+amWuz93Pg==",
-      "path": "boldreports.data.webdata/16.1.12",
-      "hashPath": "boldreports.data.webdata.16.1.12.nupkg.sha512"
+      "sha512": "sha512-fxzz9YZtkuJwiO8Ep1ipN+ofyZcEC6Or8YPvP1FH89ezsLs/UE9dWsfGjeKB+i5vuBbVgWMjm0TW7fNKVN4fjQ==",
+      "path": "boldreports.data.webdata/16.1.14",
+      "hashPath": "boldreports.data.webdata.16.1.14.nupkg.sha512"
     },
-    "BoldReports.Net.Core/16.1.12": {
+    "BoldReports.Net.Core/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-G2p4UPqAorNSIznN1J6H7WCnyyl/ave3rbnJ1WFoubJhgFxzmSnbfw6gyXUD6M3KiaaGYJr/poMrKZ3KRWQzyQ==",
-      "path": "boldreports.net.core/16.1.12",
-      "hashPath": "boldreports.net.core.16.1.12.nupkg.sha512"
+      "sha512": "sha512-8W/PQAz2n49loaHcIy9u1B+ie1/T9yTouQqNCfbG6Wp7R2wIngQuOag2bI5I0QP2BIsl7C992w1d7+ntYcKM0A==",
+      "path": "boldreports.net.core/16.1.14",
+      "hashPath": "boldreports.net.core.16.1.14.nupkg.sha512"
     },
     "BouncyCastle.Cryptography/2.7.0": {
       "type": "package",
@@ -10067,97 +10067,97 @@
       "path": "zstring/2.6.0",
       "hashPath": "zstring.2.6.0.nupkg.sha512"
     },
-    "Syncfusion.EmailSender.Base/16.1.12": {
+    "Syncfusion.EmailSender.Base/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.API.Base/16.1.12": {
+    "Syncfusion.Server.API.Base/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base/16.1.12": {
+    "Syncfusion.Server.Base/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.ActiveDirectory/16.1.12": {
+    "Syncfusion.Server.Base.ActiveDirectory/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.Collaboration/16.1.12": {
+    "Syncfusion.Server.Base.Collaboration/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.Data/16.1.12": {
+    "Syncfusion.Server.Base.Data/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.DataClasses/16.1.12": {
+    "Syncfusion.Server.Base.DataClasses/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.DesignerService/16.1.12": {
+    "Syncfusion.Server.Base.DesignerService/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.Encryption/16.1.12": {
+    "Syncfusion.Server.Base.Encryption/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.IdPDirectory/16.1.12": {
+    "Syncfusion.Server.Base.IdPDirectory/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.IntranetService/16.1.12": {
+    "Syncfusion.Server.Base.IntranetService/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.Item/16.1.12": {
+    "Syncfusion.Server.Base.Item/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.Logger/16.1.12": {
+    "Syncfusion.Server.Base.Logger/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.MarkdownSharp/16.1.12": {
+    "Syncfusion.Server.Base.MarkdownSharp/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.Notification/16.1.12": {
+    "Syncfusion.Server.Base.Notification/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.Resources.Storage/16.1.12": {
+    "Syncfusion.Server.Base.Resources.Storage/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.Scheduler/16.1.12": {
+    "Syncfusion.Server.Base.Scheduler/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.TemplateGenerator/16.1.12": {
+    "Syncfusion.Server.Base.TemplateGenerator/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Export/16.1.12": {
+    "Syncfusion.Server.Export/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

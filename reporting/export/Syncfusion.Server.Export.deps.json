@@ -1,16 +1,17 @@
 {
   "runtimeTarget": {
-    "name": ".NETCoreApp,Version=v10.0",
+    "name": ".NETCoreApp,Version=v10.0/win-x64",
     "signature": ""
   },
   "compilationOptions": {},
   "targets": {
-    ".NETCoreApp,Version=v10.0": {
-      "Syncfusion.Server.Export/16.1.12": {
+    ".NETCoreApp,Version=v10.0": {},
+    ".NETCoreApp,Version=v10.0/win-x64": {
+      "Syncfusion.Server.Export/16.1.14": {
         "dependencies": {
           "Azure.Extensions.AspNetCore.Configuration.Secrets": "1.4.0",
           "Azure.Identity": "1.18.0",
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "MassTransit": "8.5.7",
           "MassTransit.Kafka": "8.5.7",
           "Microsoft.ApplicationInsights.AspNetCore": "2.23.0",
@@ -21,10 +22,1324 @@
           "Microsoft.CodeAnalysis.VisualBasic": "5.12.0",
           "Microsoft.Extensions.Caching.StackExchangeRedis": "10.0.10",
           "PuppeteerSharp": "20.2.2",
-          "Syncfusion.Server.Base.Item": "16.1.12"
+          "Syncfusion.Server.Base.Item": "16.1.14",
+          "runtimepack.Microsoft.NETCore.App.Runtime.win-x64": "10.0.15",
+          "runtimepack.Microsoft.AspNetCore.App.Runtime.win-x64": "10.0.15"
         },
         "runtime": {
           "Syncfusion.Server.Export.dll": {}
+        }
+      },
+      "runtimepack.Microsoft.NETCore.App.Runtime.win-x64/10.0.15": {
+        "runtime": {
+          "Microsoft.CSharp.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.VisualBasic.Core.dll": {
+            "assemblyVersion": "15.0.0.0",
+            "fileVersion": "15.0.1526.53008"
+          },
+          "Microsoft.VisualBasic.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Win32.Primitives.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Win32.Registry.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.AppContext.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Buffers.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Collections.Concurrent.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Collections.Immutable.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Collections.NonGeneric.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Collections.Specialized.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Collections.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.ComponentModel.Annotations.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.ComponentModel.DataAnnotations.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.ComponentModel.EventBasedAsync.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.ComponentModel.Primitives.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.ComponentModel.TypeConverter.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.ComponentModel.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Configuration.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Console.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Core.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Data.Common.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Data.DataSetExtensions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Data.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Diagnostics.Contracts.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Diagnostics.Debug.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Diagnostics.FileVersionInfo.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Diagnostics.Process.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Diagnostics.StackTrace.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Diagnostics.TextWriterTraceListener.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Diagnostics.Tools.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Diagnostics.TraceSource.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Diagnostics.Tracing.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Drawing.Primitives.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Drawing.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Dynamic.Runtime.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Formats.Asn1.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Formats.Tar.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Globalization.Calendars.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Globalization.Extensions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Globalization.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.IO.Compression.Brotli.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.IO.Compression.FileSystem.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.IO.Compression.ZipFile.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.IO.Compression.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.IO.FileSystem.AccessControl.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.IO.FileSystem.DriveInfo.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.IO.FileSystem.Primitives.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.IO.FileSystem.Watcher.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.IO.FileSystem.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.IO.IsolatedStorage.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.IO.MemoryMappedFiles.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.IO.Pipelines.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.IO.Pipes.AccessControl.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.IO.Pipes.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.IO.UnmanagedMemoryStream.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.IO.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Linq.AsyncEnumerable.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Linq.Expressions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Linq.Parallel.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Linq.Queryable.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Linq.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Memory.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Net.Http.Json.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Net.Http.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Net.HttpListener.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Net.Mail.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Net.NameResolution.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Net.NetworkInformation.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Net.Ping.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Net.Primitives.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Net.Quic.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Net.Requests.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Net.Security.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Net.ServerSentEvents.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Net.ServicePoint.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Net.Sockets.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Net.WebClient.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Net.WebHeaderCollection.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Net.WebProxy.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Net.WebSockets.Client.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Net.WebSockets.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Net.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Numerics.Vectors.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Numerics.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.ObjectModel.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Private.CoreLib.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Private.DataContractSerialization.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Private.Uri.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Private.Xml.Linq.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Private.Xml.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Reflection.DispatchProxy.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Reflection.Emit.ILGeneration.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Reflection.Emit.Lightweight.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Reflection.Emit.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Reflection.Extensions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Reflection.Metadata.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Reflection.Primitives.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Reflection.TypeExtensions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Reflection.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Resources.Reader.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Resources.ResourceManager.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Resources.Writer.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Runtime.CompilerServices.Unsafe.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Runtime.CompilerServices.VisualC.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Runtime.Extensions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Runtime.Handles.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Runtime.InteropServices.JavaScript.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Runtime.InteropServices.RuntimeInformation.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Runtime.InteropServices.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Runtime.Intrinsics.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Runtime.Loader.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Runtime.Numerics.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Runtime.Serialization.Formatters.dll": {
+            "assemblyVersion": "8.1.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Runtime.Serialization.Json.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Runtime.Serialization.Primitives.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Runtime.Serialization.Xml.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Runtime.Serialization.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Runtime.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Security.AccessControl.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Security.Claims.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Security.Cryptography.Algorithms.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Security.Cryptography.Cng.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Security.Cryptography.Csp.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Security.Cryptography.Encoding.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Security.Cryptography.OpenSsl.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Security.Cryptography.Primitives.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Security.Cryptography.X509Certificates.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Security.Cryptography.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Security.Principal.Windows.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Security.Principal.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Security.SecureString.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Security.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.ServiceModel.Web.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.ServiceProcess.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Text.Encoding.CodePages.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Text.Encoding.Extensions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Text.Encoding.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Text.Encodings.Web.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Text.Json.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Text.RegularExpressions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Threading.AccessControl.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Threading.Channels.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Threading.Overlapped.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Threading.Tasks.Dataflow.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Threading.Tasks.Extensions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Threading.Tasks.Parallel.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Threading.Tasks.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Threading.Thread.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Threading.ThreadPool.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Threading.Timer.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Threading.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Transactions.Local.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Transactions.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.ValueTuple.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Web.HttpUtility.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Web.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Windows.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Xml.Linq.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Xml.ReaderWriter.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Xml.Serialization.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Xml.XDocument.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Xml.XPath.XDocument.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Xml.XPath.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Xml.XmlDocument.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Xml.XmlSerializer.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Xml.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "WindowsBase.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "mscorlib.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "netstandard.dll": {
+            "assemblyVersion": "2.1.0.0",
+            "fileVersion": "10.0.1526.53008"
+          }
+        },
+        "native": {
+          "Microsoft.DiaSymReader.Native.amd64.dll": {
+            "fileVersion": "14.50.35740.0"
+          },
+          "System.IO.Compression.Native.dll": {
+            "fileVersion": "10.0.1526.53008"
+          },
+          "clretwrc.dll": {
+            "fileVersion": "10.0.1526.53008"
+          },
+          "clrgc.dll": {
+            "fileVersion": "10.0.1526.53008"
+          },
+          "clrgcexp.dll": {
+            "fileVersion": "10.0.1526.53008"
+          },
+          "clrjit.dll": {
+            "fileVersion": "10.0.1526.53008"
+          },
+          "coreclr.dll": {
+            "fileVersion": "10.0.1526.53008"
+          },
+          "createdump.exe": {
+            "fileVersion": "10.0.1526.53008"
+          },
+          "hostfxr.dll": {
+            "fileVersion": "10.0.1526.53008"
+          },
+          "hostpolicy.dll": {
+            "fileVersion": "10.0.1526.53008"
+          },
+          "mscordaccore.dll": {
+            "fileVersion": "10.0.1526.53008"
+          },
+          "mscordaccore_amd64_amd64_10.0.1526.53008.dll": {
+            "fileVersion": "10.0.1526.53008"
+          },
+          "mscordbi.dll": {
+            "fileVersion": "10.0.1526.53008"
+          },
+          "mscorrc.dll": {
+            "fileVersion": "10.0.1526.53008"
+          },
+          "msquic.dll": {
+            "fileVersion": "2.5.12.0"
+          }
+        }
+      },
+      "runtimepack.Microsoft.AspNetCore.App.Runtime.win-x64/10.0.15": {
+        "runtime": {
+          "Microsoft.AspNetCore.Antiforgery.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Authentication.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Authentication.BearerToken.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Authentication.Cookies.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Authentication.Core.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Authentication.OAuth.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Authentication.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Authorization.Policy.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Authorization.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Components.Authorization.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Components.Endpoints.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Components.Forms.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Components.Server.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Components.Web.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Components.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Connections.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.CookiePolicy.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Cors.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Cryptography.Internal.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Cryptography.KeyDerivation.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.DataProtection.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.DataProtection.Extensions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.DataProtection.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Diagnostics.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Diagnostics.HealthChecks.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Diagnostics.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.HostFiltering.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Hosting.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Hosting.Server.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Hosting.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Html.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Http.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Http.Connections.Common.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Http.Connections.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Http.Extensions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Http.Features.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Http.Results.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Http.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.HttpLogging.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.HttpOverrides.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.HttpsPolicy.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Identity.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Localization.Routing.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Localization.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Metadata.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Mvc.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Mvc.ApiExplorer.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Mvc.Core.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Mvc.Cors.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Mvc.DataAnnotations.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Mvc.Formatters.Json.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Mvc.Formatters.Xml.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Mvc.Localization.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Mvc.Razor.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Mvc.RazorPages.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Mvc.TagHelpers.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Mvc.ViewFeatures.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Mvc.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.OutputCaching.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.RateLimiting.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Razor.Runtime.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Razor.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.RequestDecompression.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.ResponseCaching.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.ResponseCaching.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.ResponseCompression.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Rewrite.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Routing.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Routing.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Server.HttpSys.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Server.IIS.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Server.IISIntegration.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Server.Kestrel.Core.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Server.Kestrel.Transport.NamedPipes.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Server.Kestrel.Transport.Quic.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Server.Kestrel.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.Session.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.SignalR.Common.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.SignalR.Core.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.SignalR.Protocols.Json.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.SignalR.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.StaticAssets.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.StaticFiles.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.WebSockets.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.WebUtilities.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.AspNetCore.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Caching.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Caching.Memory.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Configuration.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Configuration.Binder.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Configuration.CommandLine.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Configuration.EnvironmentVariables.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Configuration.FileExtensions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Configuration.Ini.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Configuration.Json.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Configuration.KeyPerFile.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Configuration.UserSecrets.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Configuration.Xml.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Configuration.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.DependencyInjection.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Diagnostics.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Diagnostics.HealthChecks.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Diagnostics.HealthChecks.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Diagnostics.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Features.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.FileProviders.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.FileProviders.Composite.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.FileProviders.Embedded.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.FileProviders.Physical.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.FileSystemGlobbing.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Hosting.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Hosting.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Http.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Identity.Core.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Identity.Stores.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Localization.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Localization.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Logging.Abstractions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Logging.Configuration.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Logging.Console.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Logging.Debug.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Logging.EventLog.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Logging.EventSource.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Logging.TraceSource.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Logging.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.ObjectPool.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Options.ConfigurationExtensions.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Options.DataAnnotations.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Options.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Primitives.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.Validation.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Extensions.WebEncoders.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.JSInterop.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "Microsoft.Net.Http.Headers.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Diagnostics.EventLog.Messages.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "0.0.0.0"
+          },
+          "System.Diagnostics.EventLog.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Formats.Cbor.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Security.Cryptography.Pkcs.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Security.Cryptography.Xml.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          },
+          "System.Threading.RateLimiting.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.1526.53008"
+          }
+        },
+        "native": {
+          "aspnetcorev2_inprocess.dll": {
+            "fileVersion": "20.0.26302.15"
+          }
         }
       },
       "AngleSharp/1.7.2": {
@@ -210,210 +1525,210 @@
           }
         }
       },
-      "Bold.Data.Analytics.Base/16.1.12": {
+      "Bold.Data.Analytics.Base/16.1.14": {
         "runtime": {
           "lib/net9.0/Bold.Data.Analytics.Base.dll": {
-            "assemblyVersion": "16.1900.12.0",
-            "fileVersion": "16.1900.12.0"
+            "assemblyVersion": "16.1900.14.0",
+            "fileVersion": "16.1900.14.0"
           }
         }
       },
-      "Bold.Licensing/16.1.12": {
+      "Bold.Licensing/16.1.14": {
         "dependencies": {
           "Newtonsoft.Json": "13.0.3"
         },
         "runtime": {
           "lib/net10.0/Bold.Licensing.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.CRI.Barcode/16.1.12": {
+      "BoldReports.CRI.Barcode/16.1.14": {
         "dependencies": {
           "BarcodeLib": "3.1.5",
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Syncfusion.Pdf.Imaging.Net.Core": "35.2.12"
         },
         "runtime": {
           "lib/net10.0/BoldReports.CRI.Barcode.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.CRI.Html/16.1.12": {
+      "BoldReports.CRI.Html/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Syncfusion.HtmlToPdfConverter.Net.Linux": "35.2.12"
         },
         "runtime": {
           "lib/net10.0/BoldReports.CRI.Html.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.CRI.Pdf/16.1.12": {
+      "BoldReports.CRI.Pdf/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Syncfusion.PdfToImageConverter.Net.Core": "35.2.12"
         },
         "runtime": {
           "lib/net10.0/BoldReports.CRI.Pdf.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.CRI.PredictiveAnalytics/16.1.12": {
+      "BoldReports.CRI.PredictiveAnalytics/16.1.14": {
         "dependencies": {
-          "Bold.Data.Analytics.Base": "16.1.12",
-          "BoldReports.Net.Core": "16.1.12"
+          "Bold.Data.Analytics.Base": "16.1.14",
+          "BoldReports.Net.Core": "16.1.14"
         },
         "runtime": {
           "lib/net10.0/BoldReports.CRI.PredictiveAnalytics.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.CRI.Shape/16.1.12": {
+      "BoldReports.CRI.Shape/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12"
+          "BoldReports.Net.Core": "16.1.14"
         },
         "runtime": {
           "lib/net10.0/BoldReports.CRI.Shape.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.CRI.Signature/16.1.12": {
+      "BoldReports.CRI.Signature/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12"
+          "BoldReports.Net.Core": "16.1.14"
         },
         "runtime": {
           "lib/net10.0/BoldReports.CRI.Signature.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.Data.AWSSecretsManager/16.1.12": {
+      "BoldReports.Data.AWSSecretsManager/16.1.14": {
         "dependencies": {
           "AWSSDK.SecretsManager": "4.0.4.6",
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Newtonsoft.Json": "13.0.3"
         },
         "runtime": {
           "lib/net10.0/BoldReports.Data.AWSSecretsManager.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.Data.Csv/16.1.12": {
+      "BoldReports.Data.Csv/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Newtonsoft.Json": "13.0.3"
         },
         "runtime": {
           "lib/net10.0/BoldReports.Data.Csv.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.Data.Databricks/16.1.12": {
+      "BoldReports.Data.Databricks/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12"
+          "BoldReports.Net.Core": "16.1.14"
         },
         "runtime": {
           "lib/net10.0/BoldReports.Data.Databricks.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.Data.ElasticSearch/16.1.12": {
+      "BoldReports.Data.ElasticSearch/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Newtonsoft.Json": "13.0.3"
         },
         "runtime": {
           "lib/net10.0/BoldReports.Data.ElasticSearch.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.Data.Excel/16.1.12": {
+      "BoldReports.Data.Excel/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Newtonsoft.Json": "13.0.3",
           "Syncfusion.XlsIO.Net.Core": "35.2.12"
         },
         "runtime": {
           "lib/net10.0/BoldReports.Data.Excel.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.Data.MicrosoftFabric/16.1.12": {
+      "BoldReports.Data.MicrosoftFabric/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Microsoft.Data.SqlClient": "7.0.2",
           "Microsoft.Identity.Client": "4.83.0"
         },
         "runtime": {
           "lib/net10.0/BoldReports.Data.MicrosoftFabric.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.Data.SSAS/16.1.12": {
+      "BoldReports.Data.SSAS/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Microsoft.AnalysisServices.AdomdClient": "19.88.3"
         },
         "runtime": {
           "lib/net10.0/BoldReports.Data.SSAS.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.Data.Trino/16.1.12": {
+      "BoldReports.Data.Trino/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Newtonsoft.Json": "13.0.3"
         },
         "runtime": {
           "lib/net10.0/BoldReports.Data.Trino.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.Data.WebData/16.1.12": {
+      "BoldReports.Data.WebData/16.1.14": {
         "dependencies": {
-          "BoldReports.Data.Csv": "16.1.12",
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Data.Csv": "16.1.14",
+          "BoldReports.Net.Core": "16.1.14",
           "Newtonsoft.Json": "13.0.3"
         },
         "runtime": {
           "lib/net10.0/BoldReports.Data.WebData.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
-      "BoldReports.Net.Core/16.1.12": {
+      "BoldReports.Net.Core/16.1.14": {
         "dependencies": {
-          "Bold.Licensing": "16.1.12",
+          "Bold.Licensing": "16.1.14",
           "Microsoft.Agents.AI": "1.25.0",
           "Microsoft.CodeAnalysis.VisualBasic": "5.12.0",
           "Microsoft.Data.SqlClient": "7.0.2",
@@ -424,7 +1739,6 @@
           "Newtonsoft.Json": "13.0.3",
           "SSH.NET": "2026.0.0",
           "SkiaSharp": "4.155.0",
-          "SkiaSharp.NativeAssets.Linux": "4.155.0",
           "Syncfusion.Compression.Net.Core": "35.2.12",
           "Syncfusion.DocIO.Net.Core": "35.2.12",
           "Syncfusion.OfficeChart.Net.Core": "35.2.12",
@@ -440,8 +1754,8 @@
         },
         "runtime": {
           "lib/net10.0/BoldReports.Web.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         }
       },
@@ -494,8 +1808,7 @@
       },
       "HarfBuzzSharp/14.2.1.1": {
         "dependencies": {
-          "HarfBuzzSharp.NativeAssets.Win32": "14.2.1.1",
-          "HarfBuzzSharp.NativeAssets.macOS": "14.2.1.1"
+          "HarfBuzzSharp.NativeAssets.Win32": "14.2.1.1"
         },
         "runtime": {
           "lib/net10.0/HarfBuzzSharp.dll": {
@@ -504,45 +1817,12 @@
           }
         }
       },
-      "HarfBuzzSharp.NativeAssets.macOS/14.2.1.1": {
-        "runtimeTargets": {
-          "runtimes/osx/native/libHarfBuzzSharp.dylib": {
-            "rid": "osx",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
       "HarfBuzzSharp.NativeAssets.Win32/14.2.1.1": {
-        "runtimeTargets": {
-          "runtimes/win-arm64/native/libHarfBuzzSharp.dll": {
-            "rid": "win-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/win-arm64/native/libHarfBuzzSharp.pdb": {
-            "rid": "win-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
+        "native": {
           "runtimes/win-x64/native/libHarfBuzzSharp.dll": {
-            "rid": "win-x64",
-            "assetType": "native",
             "fileVersion": "0.0.0.0"
           },
           "runtimes/win-x64/native/libHarfBuzzSharp.pdb": {
-            "rid": "win-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/win-x86/native/libHarfBuzzSharp.dll": {
-            "rid": "win-x86",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/win-x86/native/libHarfBuzzSharp.pdb": {
-            "rid": "win-x86",
-            "assetType": "native",
             "fileVersion": "0.0.0.0"
           }
         }
@@ -579,125 +1859,32 @@
         }
       },
       "librdkafka.redist/2.12.0": {
-        "runtimeTargets": {
-          "runtimes/linux-arm64/native/librdkafka.so": {
-            "rid": "linux-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-x64/native/alpine-librdkafka.so": {
-            "rid": "linux-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-x64/native/centos8-librdkafka.so": {
-            "rid": "linux-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-x64/native/librdkafka.so": {
-            "rid": "linux-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/osx-arm64/native/librdkafka.dylib": {
-            "rid": "osx-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/osx-x64/native/librdkafka.dylib": {
-            "rid": "osx-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
+        "native": {
           "runtimes/win-x64/native/libcrypto-3-x64.dll": {
-            "rid": "win-x64",
-            "assetType": "native",
             "fileVersion": "3.3.2.0"
           },
           "runtimes/win-x64/native/libcurl.dll": {
-            "rid": "win-x64",
-            "assetType": "native",
             "fileVersion": "8.10.1.0"
           },
           "runtimes/win-x64/native/librdkafka.dll": {
-            "rid": "win-x64",
-            "assetType": "native",
             "fileVersion": "0.0.0.0"
           },
           "runtimes/win-x64/native/librdkafkacpp.dll": {
-            "rid": "win-x64",
-            "assetType": "native",
             "fileVersion": "0.0.0.0"
           },
           "runtimes/win-x64/native/libssl-3-x64.dll": {
-            "rid": "win-x64",
-            "assetType": "native",
             "fileVersion": "3.3.2.0"
           },
           "runtimes/win-x64/native/msvcp140.dll": {
-            "rid": "win-x64",
-            "assetType": "native",
             "fileVersion": "14.40.33816.0"
           },
           "runtimes/win-x64/native/vcruntime140.dll": {
-            "rid": "win-x64",
-            "assetType": "native",
             "fileVersion": "14.40.33816.0"
           },
           "runtimes/win-x64/native/zlib1.dll": {
-            "rid": "win-x64",
-            "assetType": "native",
             "fileVersion": "1.3.1.0"
           },
           "runtimes/win-x64/native/zstd.dll": {
-            "rid": "win-x64",
-            "assetType": "native",
-            "fileVersion": "1.5.6.0"
-          },
-          "runtimes/win-x86/native/libcrypto-3.dll": {
-            "rid": "win-x86",
-            "assetType": "native",
-            "fileVersion": "3.3.2.0"
-          },
-          "runtimes/win-x86/native/libcurl.dll": {
-            "rid": "win-x86",
-            "assetType": "native",
-            "fileVersion": "8.10.1.0"
-          },
-          "runtimes/win-x86/native/librdkafka.dll": {
-            "rid": "win-x86",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/win-x86/native/librdkafkacpp.dll": {
-            "rid": "win-x86",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/win-x86/native/libssl-3.dll": {
-            "rid": "win-x86",
-            "assetType": "native",
-            "fileVersion": "3.3.2.0"
-          },
-          "runtimes/win-x86/native/msvcp140.dll": {
-            "rid": "win-x86",
-            "assetType": "native",
-            "fileVersion": "14.40.33816.0"
-          },
-          "runtimes/win-x86/native/vcruntime140.dll": {
-            "rid": "win-x86",
-            "assetType": "native",
-            "fileVersion": "14.40.33816.0"
-          },
-          "runtimes/win-x86/native/zlib1.dll": {
-            "rid": "win-x86",
-            "assetType": "native",
-            "fileVersion": "1.3.1.0"
-          },
-          "runtimes/win-x86/native/zstd.dll": {
-            "rid": "win-x86",
-            "assetType": "native",
             "fileVersion": "1.5.6.0"
           }
         }
@@ -802,10 +1989,8 @@
             "fileVersion": "17.0.9.20"
           }
         },
-        "runtimeTargets": {
+        "native": {
           "runtimes/win-x64/native/msasxpress.dll": {
-            "rid": "win-x64",
-            "assetType": "native",
             "fileVersion": "2025.170.9.20"
           }
         }
@@ -1030,21 +2215,7 @@
           "System.Configuration.ConfigurationManager": "10.0.15"
         },
         "runtime": {
-          "lib/net9.0/Microsoft.Data.SqlClient.dll": {
-            "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.0.2.26175"
-          }
-        },
-        "runtimeTargets": {
-          "runtimes/unix/lib/net9.0/Microsoft.Data.SqlClient.dll": {
-            "rid": "unix",
-            "assetType": "runtime",
-            "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.0.2.26175"
-          },
           "runtimes/win/lib/net9.0/Microsoft.Data.SqlClient.dll": {
-            "rid": "win",
-            "assetType": "runtime",
             "assemblyVersion": "7.0.0.0",
             "fileVersion": "7.0.2.26175"
           }
@@ -1070,20 +2241,8 @@
         }
       },
       "Microsoft.Data.SqlClient.SNI.runtime/6.0.2": {
-        "runtimeTargets": {
-          "runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll": {
-            "rid": "win-arm64",
-            "assetType": "native",
-            "fileVersion": "6.2.0.0"
-          },
+        "native": {
           "runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll": {
-            "rid": "win-x64",
-            "assetType": "native",
-            "fileVersion": "6.2.0.0"
-          },
-          "runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll": {
-            "rid": "win-x86",
-            "assetType": "native",
             "fileVersion": "6.2.0.0"
           }
         }
@@ -1232,20 +2391,8 @@
             "fileVersion": "0.16.2.0"
           }
         },
-        "runtimeTargets": {
-          "runtimes/win-arm64/native/msalruntime_arm64.dll": {
-            "rid": "win-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
+        "native": {
           "runtimes/win-x64/native/msalruntime.dll": {
-            "rid": "win-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/win-x86/native/msalruntime_x86.dll": {
-            "rid": "win-x86",
-            "assetType": "native",
             "fileVersion": "0.0.0.0"
           }
         }
@@ -1464,30 +2611,15 @@
             "fileVersion": "16.0.1000.6"
           }
         },
-        "runtimeTargets": {
+        "native": {
           "runtimes/win-x64/native/SqlServerSpatial160.dll": {
-            "rid": "win-x64",
-            "assetType": "native",
-            "fileVersion": "2022.160.1000.6"
-          },
-          "runtimes/win-x86/native/SqlServerSpatial160.dll": {
-            "rid": "win-x86",
-            "assetType": "native",
             "fileVersion": "2022.160.1000.6"
           }
         }
       },
       "Microsoft.Win32.Registry.AccessControl/10.0.15": {
         "runtime": {
-          "lib/net10.0/Microsoft.Win32.Registry.AccessControl.dll": {
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.1526.53008"
-          }
-        },
-        "runtimeTargets": {
           "runtimes/win/lib/net10.0/Microsoft.Win32.Registry.AccessControl.dll": {
-            "rid": "win",
-            "assetType": "runtime",
             "assemblyVersion": "10.0.0.0",
             "fileVersion": "10.0.1526.53008"
           }
@@ -1495,15 +2627,7 @@
       },
       "Microsoft.Win32.SystemEvents/10.0.15": {
         "runtime": {
-          "lib/net10.0/Microsoft.Win32.SystemEvents.dll": {
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.1526.53008"
-          }
-        },
-        "runtimeTargets": {
           "runtimes/win/lib/net10.0/Microsoft.Win32.SystemEvents.dll": {
-            "rid": "win",
-            "assetType": "runtime",
             "assemblyVersion": "10.0.0.0",
             "fileVersion": "10.0.1526.53008"
           }
@@ -1628,17 +2752,6 @@
           "lib/net10.0/OpenTelemetry.Exporter.OpenTelemetryProtocol.dll": {
             "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.21.0.2267"
-          }
-        }
-      },
-      "OpenTelemetry.Exporter.Prometheus.AspNetCore/1.21.0-beta.1": {
-        "dependencies": {
-          "OpenTelemetry": "1.21.0"
-        },
-        "runtime": {
-          "lib/net10.0/OpenTelemetry.Exporter.Prometheus.AspNetCore.dll": {
-            "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.21.0.2268"
           }
         }
       },
@@ -1824,200 +2937,14 @@
           }
         }
       },
-      "runtime.android-arm.runtime.native.System.IO.Ports/10.0.15": {
-        "runtimeTargets": {
-          "runtimes/android-arm/native/libSystem.IO.Ports.Native.so": {
-            "rid": "android-arm",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
-      "runtime.android-arm64.runtime.native.System.IO.Ports/10.0.15": {
-        "runtimeTargets": {
-          "runtimes/android-arm64/native/libSystem.IO.Ports.Native.so": {
-            "rid": "android-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
-      "runtime.android-x64.runtime.native.System.IO.Ports/10.0.15": {
-        "runtimeTargets": {
-          "runtimes/android-x64/native/libSystem.IO.Ports.Native.so": {
-            "rid": "android-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
-      "runtime.android-x86.runtime.native.System.IO.Ports/10.0.15": {
-        "runtimeTargets": {
-          "runtimes/android-x86/native/libSystem.IO.Ports.Native.so": {
-            "rid": "android-x86",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
-      "runtime.linux-arm.runtime.native.System.IO.Ports/10.0.15": {
-        "runtimeTargets": {
-          "runtimes/linux-arm/native/libSystem.IO.Ports.Native.so": {
-            "rid": "linux-arm",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
-      "runtime.linux-arm64.runtime.native.System.IO.Ports/10.0.15": {
-        "runtimeTargets": {
-          "runtimes/linux-arm64/native/libSystem.IO.Ports.Native.so": {
-            "rid": "linux-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
-      "runtime.linux-bionic-arm64.runtime.native.System.IO.Ports/10.0.15": {
-        "runtimeTargets": {
-          "runtimes/linux-bionic-arm64/native/libSystem.IO.Ports.Native.so": {
-            "rid": "linux-bionic-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
-      "runtime.linux-bionic-x64.runtime.native.System.IO.Ports/10.0.15": {
-        "runtimeTargets": {
-          "runtimes/linux-bionic-x64/native/libSystem.IO.Ports.Native.so": {
-            "rid": "linux-bionic-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
-      "runtime.linux-musl-arm.runtime.native.System.IO.Ports/10.0.15": {
-        "runtimeTargets": {
-          "runtimes/linux-musl-arm/native/libSystem.IO.Ports.Native.so": {
-            "rid": "linux-musl-arm",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
-      "runtime.linux-musl-arm64.runtime.native.System.IO.Ports/10.0.15": {
-        "runtimeTargets": {
-          "runtimes/linux-musl-arm64/native/libSystem.IO.Ports.Native.so": {
-            "rid": "linux-musl-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
-      "runtime.linux-musl-x64.runtime.native.System.IO.Ports/10.0.15": {
-        "runtimeTargets": {
-          "runtimes/linux-musl-x64/native/libSystem.IO.Ports.Native.so": {
-            "rid": "linux-musl-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
-      "runtime.linux-x64.runtime.native.System.IO.Ports/10.0.15": {
-        "runtimeTargets": {
-          "runtimes/linux-x64/native/libSystem.IO.Ports.Native.so": {
-            "rid": "linux-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
-      "runtime.maccatalyst-arm64.runtime.native.System.IO.Ports/10.0.15": {
-        "runtimeTargets": {
-          "runtimes/maccatalyst-arm64/native/libSystem.IO.Ports.Native.dylib": {
-            "rid": "maccatalyst-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
-      "runtime.maccatalyst-x64.runtime.native.System.IO.Ports/10.0.15": {
-        "runtimeTargets": {
-          "runtimes/maccatalyst-x64/native/libSystem.IO.Ports.Native.dylib": {
-            "rid": "maccatalyst-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
       "runtime.native.System.Data.SqlClient.sni/4.4.0": {
         "dependencies": {
-          "runtime.win-arm64.runtime.native.System.Data.SqlClient.sni": "4.4.0",
-          "runtime.win-x64.runtime.native.System.Data.SqlClient.sni": "4.4.0",
-          "runtime.win-x86.runtime.native.System.Data.SqlClient.sni": "4.4.0"
-        }
-      },
-      "runtime.native.System.IO.Ports/10.0.15": {
-        "dependencies": {
-          "runtime.android-arm.runtime.native.System.IO.Ports": "10.0.15",
-          "runtime.android-arm64.runtime.native.System.IO.Ports": "10.0.15",
-          "runtime.android-x64.runtime.native.System.IO.Ports": "10.0.15",
-          "runtime.android-x86.runtime.native.System.IO.Ports": "10.0.15",
-          "runtime.linux-arm.runtime.native.System.IO.Ports": "10.0.15",
-          "runtime.linux-arm64.runtime.native.System.IO.Ports": "10.0.15",
-          "runtime.linux-bionic-arm64.runtime.native.System.IO.Ports": "10.0.15",
-          "runtime.linux-bionic-x64.runtime.native.System.IO.Ports": "10.0.15",
-          "runtime.linux-musl-arm.runtime.native.System.IO.Ports": "10.0.15",
-          "runtime.linux-musl-arm64.runtime.native.System.IO.Ports": "10.0.15",
-          "runtime.linux-musl-x64.runtime.native.System.IO.Ports": "10.0.15",
-          "runtime.linux-x64.runtime.native.System.IO.Ports": "10.0.15",
-          "runtime.maccatalyst-arm64.runtime.native.System.IO.Ports": "10.0.15",
-          "runtime.maccatalyst-x64.runtime.native.System.IO.Ports": "10.0.15",
-          "runtime.osx-arm64.runtime.native.System.IO.Ports": "10.0.15",
-          "runtime.osx-x64.runtime.native.System.IO.Ports": "10.0.15"
-        }
-      },
-      "runtime.osx-arm64.runtime.native.System.IO.Ports/10.0.15": {
-        "runtimeTargets": {
-          "runtimes/osx-arm64/native/libSystem.IO.Ports.Native.dylib": {
-            "rid": "osx-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
-      "runtime.osx-x64.runtime.native.System.IO.Ports/10.0.15": {
-        "runtimeTargets": {
-          "runtimes/osx-x64/native/libSystem.IO.Ports.Native.dylib": {
-            "rid": "osx-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
-      "runtime.win-arm64.runtime.native.System.Data.SqlClient.sni/4.4.0": {
-        "runtimeTargets": {
-          "runtimes/win-arm64/native/sni.dll": {
-            "rid": "win-arm64",
-            "assetType": "native",
-            "fileVersion": "4.6.25512.1"
-          }
+          "runtime.win-x64.runtime.native.System.Data.SqlClient.sni": "4.4.0"
         }
       },
       "runtime.win-x64.runtime.native.System.Data.SqlClient.sni/4.4.0": {
-        "runtimeTargets": {
+        "native": {
           "runtimes/win-x64/native/sni.dll": {
-            "rid": "win-x64",
-            "assetType": "native",
-            "fileVersion": "4.6.25512.1"
-          }
-        }
-      },
-      "runtime.win-x86.runtime.native.System.Data.SqlClient.sni/4.4.0": {
-        "runtimeTargets": {
-          "runtimes/win-x86/native/sni.dll": {
-            "rid": "win-x86",
-            "assetType": "native",
             "fileVersion": "4.6.25512.1"
           }
         }
@@ -2066,8 +2993,7 @@
       },
       "SkiaSharp/4.155.0": {
         "dependencies": {
-          "SkiaSharp.NativeAssets.Win32": "4.155.0",
-          "SkiaSharp.NativeAssets.macOS": "4.155.0"
+          "SkiaSharp.NativeAssets.Win32": "4.155.0"
         },
         "runtime": {
           "lib/net10.0/SkiaSharp.dll": {
@@ -2088,114 +3014,12 @@
           }
         }
       },
-      "SkiaSharp.NativeAssets.Linux/4.155.0": {
-        "runtimeTargets": {
-          "runtimes/linux-arm/native/libSkiaSharp.so": {
-            "rid": "linux-arm",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-arm64/native/libSkiaSharp.so": {
-            "rid": "linux-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-bionic-arm64/native/libSkiaSharp.so": {
-            "rid": "linux-bionic-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-bionic-x64/native/libSkiaSharp.so": {
-            "rid": "linux-bionic-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-loongarch64/native/libSkiaSharp.so": {
-            "rid": "linux-loongarch64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-musl-arm/native/libSkiaSharp.so": {
-            "rid": "linux-musl-arm",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-musl-arm64/native/libSkiaSharp.so": {
-            "rid": "linux-musl-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-musl-loongarch64/native/libSkiaSharp.so": {
-            "rid": "linux-musl-loongarch64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-musl-riscv64/native/libSkiaSharp.so": {
-            "rid": "linux-musl-riscv64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-musl-x64/native/libSkiaSharp.so": {
-            "rid": "linux-musl-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-riscv64/native/libSkiaSharp.so": {
-            "rid": "linux-riscv64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-x64/native/libSkiaSharp.so": {
-            "rid": "linux-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-x86/native/libSkiaSharp.so": {
-            "rid": "linux-x86",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
-      "SkiaSharp.NativeAssets.macOS/4.155.0": {
-        "runtimeTargets": {
-          "runtimes/osx/native/libSkiaSharp.dylib": {
-            "rid": "osx",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          }
-        }
-      },
       "SkiaSharp.NativeAssets.Win32/4.155.0": {
-        "runtimeTargets": {
-          "runtimes/win-arm64/native/libSkiaSharp.dll": {
-            "rid": "win-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/win-arm64/native/libSkiaSharp.pdb": {
-            "rid": "win-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
+        "native": {
           "runtimes/win-x64/native/libSkiaSharp.dll": {
-            "rid": "win-x64",
-            "assetType": "native",
             "fileVersion": "0.0.0.0"
           },
           "runtimes/win-x64/native/libSkiaSharp.pdb": {
-            "rid": "win-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/win-x86/native/libSkiaSharp.dll": {
-            "rid": "win-x86",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/win-x86/native/libSkiaSharp.pdb": {
-            "rid": "win-x86",
-            "assetType": "native",
             "fileVersion": "0.0.0.0"
           }
         }
@@ -2335,40 +3159,8 @@
             "fileVersion": "35.2.12.0"
           }
         },
-        "runtimeTargets": {
-          "runtimes/linux-arm64/native/libpdfium.so": {
-            "rid": "linux-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/linux-x64/native/libpdfium.so": {
-            "rid": "linux-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/osx-arm64/native/libpdfium.dylib": {
-            "rid": "osx-arm64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/osx-x64/native/libpdfium.dylib": {
-            "rid": "osx-x64",
-            "assetType": "native",
-            "fileVersion": "0.0.0.0"
-          },
-          "runtimes/win-arm64/native/pdfium.dll": {
-            "rid": "win-arm64",
-            "assetType": "native",
-            "fileVersion": "34.1.0.0"
-          },
+        "native": {
           "runtimes/win-x64/native/pdfium.dll": {
-            "rid": "win-x64",
-            "assetType": "native",
-            "fileVersion": "34.1.0.0"
-          },
-          "runtimes/win-x86/native/pdfium.dll": {
-            "rid": "win-x86",
-            "assetType": "native",
             "fileVersion": "34.1.0.0"
           }
         }
@@ -2474,21 +3266,7 @@
       },
       "System.Data.Odbc/10.0.15": {
         "runtime": {
-          "lib/net10.0/System.Data.Odbc.dll": {
-            "assemblyVersion": "10.0.0.15",
-            "fileVersion": "10.0.1526.53008"
-          }
-        },
-        "runtimeTargets": {
-          "runtimes/unix/lib/net10.0/System.Data.Odbc.dll": {
-            "rid": "unix",
-            "assetType": "runtime",
-            "assemblyVersion": "10.0.0.15",
-            "fileVersion": "10.0.1526.53008"
-          },
           "runtimes/win/lib/net10.0/System.Data.Odbc.dll": {
-            "rid": "win",
-            "assetType": "runtime",
             "assemblyVersion": "10.0.0.15",
             "fileVersion": "10.0.1526.53008"
           }
@@ -2500,15 +3278,7 @@
           "System.Diagnostics.PerformanceCounter": "10.0.15"
         },
         "runtime": {
-          "lib/net10.0/System.Data.OleDb.dll": {
-            "assemblyVersion": "10.0.0.15",
-            "fileVersion": "10.0.1526.53008"
-          }
-        },
-        "runtimeTargets": {
           "runtimes/win/lib/net10.0/System.Data.OleDb.dll": {
-            "rid": "win",
-            "assetType": "runtime",
             "assemblyVersion": "10.0.0.15",
             "fileVersion": "10.0.1526.53008"
           }
@@ -2519,21 +3289,7 @@
           "runtime.native.System.Data.SqlClient.sni": "4.4.0"
         },
         "runtime": {
-          "lib/net8.0/System.Data.SqlClient.dll": {
-            "assemblyVersion": "4.6.1.6",
-            "fileVersion": "4.900.126.11103"
-          }
-        },
-        "runtimeTargets": {
-          "runtimes/unix/lib/net8.0/System.Data.SqlClient.dll": {
-            "rid": "unix",
-            "assetType": "runtime",
-            "assemblyVersion": "4.6.1.6",
-            "fileVersion": "4.900.126.11103"
-          },
           "runtimes/win/lib/net8.0/System.Data.SqlClient.dll": {
-            "rid": "win",
-            "assetType": "runtime",
             "assemblyVersion": "4.6.1.6",
             "fileVersion": "4.900.126.11103"
           }
@@ -2552,15 +3308,7 @@
           "System.Configuration.ConfigurationManager": "10.0.15"
         },
         "runtime": {
-          "lib/net10.0/System.Diagnostics.PerformanceCounter.dll": {
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.1526.53008"
-          }
-        },
-        "runtimeTargets": {
           "runtimes/win/lib/net10.0/System.Diagnostics.PerformanceCounter.dll": {
-            "rid": "win",
-            "assetType": "runtime",
             "assemblyVersion": "10.0.0.0",
             "fileVersion": "10.0.1526.53008"
           }
@@ -2568,15 +3316,7 @@
       },
       "System.DirectoryServices/10.0.15": {
         "runtime": {
-          "lib/net10.0/System.DirectoryServices.dll": {
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.1526.53008"
-          }
-        },
-        "runtimeTargets": {
           "runtimes/win/lib/net10.0/System.DirectoryServices.dll": {
-            "rid": "win",
-            "assetType": "runtime",
             "assemblyVersion": "10.0.0.0",
             "fileVersion": "10.0.1526.53008"
           }
@@ -2589,15 +3329,7 @@
           "System.DirectoryServices.Protocols": "10.0.15"
         },
         "runtime": {
-          "lib/net10.0/System.DirectoryServices.AccountManagement.dll": {
-            "assemblyVersion": "10.0.0.15",
-            "fileVersion": "10.0.1526.53008"
-          }
-        },
-        "runtimeTargets": {
           "runtimes/win/lib/net10.0/System.DirectoryServices.AccountManagement.dll": {
-            "rid": "win",
-            "assetType": "runtime",
             "assemblyVersion": "10.0.0.15",
             "fileVersion": "10.0.1526.53008"
           }
@@ -2605,27 +3337,7 @@
       },
       "System.DirectoryServices.Protocols/10.0.15": {
         "runtime": {
-          "lib/net10.0/System.DirectoryServices.Protocols.dll": {
-            "assemblyVersion": "10.0.0.15",
-            "fileVersion": "10.0.1526.53008"
-          }
-        },
-        "runtimeTargets": {
-          "runtimes/linux/lib/net10.0/System.DirectoryServices.Protocols.dll": {
-            "rid": "linux",
-            "assetType": "runtime",
-            "assemblyVersion": "10.0.0.15",
-            "fileVersion": "10.0.1526.53008"
-          },
-          "runtimes/osx/lib/net10.0/System.DirectoryServices.Protocols.dll": {
-            "rid": "osx",
-            "assetType": "runtime",
-            "assemblyVersion": "10.0.0.15",
-            "fileVersion": "10.0.1526.53008"
-          },
           "runtimes/win/lib/net10.0/System.DirectoryServices.Protocols.dll": {
-            "rid": "win",
-            "assetType": "runtime",
             "assemblyVersion": "10.0.0.15",
             "fileVersion": "10.0.1526.53008"
           }
@@ -2679,25 +3391,8 @@
         }
       },
       "System.IO.Ports/10.0.15": {
-        "dependencies": {
-          "runtime.native.System.IO.Ports": "10.0.15"
-        },
         "runtime": {
-          "lib/net10.0/System.IO.Ports.dll": {
-            "assemblyVersion": "10.0.0.15",
-            "fileVersion": "10.0.1526.53008"
-          }
-        },
-        "runtimeTargets": {
-          "runtimes/unix/lib/net10.0/System.IO.Ports.dll": {
-            "rid": "unix",
-            "assetType": "runtime",
-            "assemblyVersion": "10.0.0.15",
-            "fileVersion": "10.0.1526.53008"
-          },
           "runtimes/win/lib/net10.0/System.IO.Ports.dll": {
-            "rid": "win",
-            "assetType": "runtime",
             "assemblyVersion": "10.0.0.15",
             "fileVersion": "10.0.1526.53008"
           }
@@ -2708,15 +3403,7 @@
           "System.CodeDom": "10.0.15"
         },
         "runtime": {
-          "lib/net10.0/System.Management.dll": {
-            "assemblyVersion": "10.0.0.15",
-            "fileVersion": "10.0.1526.53008"
-          }
-        },
-        "runtimeTargets": {
           "runtimes/win/lib/net10.0/System.Management.dll": {
-            "rid": "win",
-            "assetType": "runtime",
             "assemblyVersion": "10.0.0.15",
             "fileVersion": "10.0.1526.53008"
           }
@@ -2759,15 +3446,7 @@
           "System.Configuration.ConfigurationManager": "10.0.15"
         },
         "runtime": {
-          "lib/net10.0/System.Runtime.Caching.dll": {
-            "assemblyVersion": "10.0.0.15",
-            "fileVersion": "10.0.1526.53008"
-          }
-        },
-        "runtimeTargets": {
           "runtimes/win/lib/net10.0/System.Runtime.Caching.dll": {
-            "rid": "win",
-            "assetType": "runtime",
             "assemblyVersion": "10.0.0.15",
             "fileVersion": "10.0.1526.53008"
           }
@@ -2856,15 +3535,7 @@
       },
       "System.ServiceProcess.ServiceController/10.0.15": {
         "runtime": {
-          "lib/net10.0/System.ServiceProcess.ServiceController.dll": {
-            "assemblyVersion": "10.0.0.15",
-            "fileVersion": "10.0.1526.53008"
-          }
-        },
-        "runtimeTargets": {
           "runtimes/win/lib/net10.0/System.ServiceProcess.ServiceController.dll": {
-            "rid": "win",
-            "assetType": "runtime",
             "assemblyVersion": "10.0.0.15",
             "fileVersion": "10.0.1526.53008"
           }
@@ -2872,15 +3543,7 @@
       },
       "System.Speech/10.0.15": {
         "runtime": {
-          "lib/net10.0/System.Speech.dll": {
-            "assemblyVersion": "10.0.0.15",
-            "fileVersion": "10.0.1526.53008"
-          }
-        },
-        "runtimeTargets": {
           "runtimes/win/lib/net10.0/System.Speech.dll": {
-            "rid": "win",
-            "assetType": "runtime",
             "assemblyVersion": "10.0.0.15",
             "fileVersion": "10.0.1526.53008"
           }
@@ -2896,15 +3559,7 @@
       },
       "System.Windows.Extensions/10.0.15": {
         "runtime": {
-          "lib/net10.0/System.Windows.Extensions.dll": {
-            "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.1526.53008"
-          }
-        },
-        "runtimeTargets": {
           "runtimes/win/lib/net10.0/System.Windows.Extensions.dll": {
-            "rid": "win",
-            "assetType": "runtime",
             "assemblyVersion": "10.0.0.0",
             "fileVersion": "10.0.1526.53008"
           }
@@ -2926,44 +3581,44 @@
           }
         }
       },
-      "Syncfusion.EmailSender.Base/16.1.12": {
+      "Syncfusion.EmailSender.Base/16.1.14": {
         "dependencies": {
           "AWSSDK.Core": "4.0.102.16",
           "AWSSDK.SimpleEmail": "4.0.100.20",
           "MimeKit": "4.17.0",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12"
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14"
         },
         "runtime": {
           "Syncfusion.EmailSender.Base.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base/16.1.12": {
+      "Syncfusion.Server.Base/16.1.14": {
         "dependencies": {
           "AWSSDK.CognitoIdentityProvider": "4.0.106.6",
           "AWSSDK.Core": "4.0.102.16",
           "AWSSDK.SimpleEmailV2": "4.0.106.7",
           "Azure.Identity": "1.18.0",
-          "Bold.Licensing": "16.1.12",
-          "BoldReports.CRI.Barcode": "16.1.12",
-          "BoldReports.CRI.Html": "16.1.12",
-          "BoldReports.CRI.Pdf": "16.1.12",
-          "BoldReports.CRI.PredictiveAnalytics": "16.1.12",
-          "BoldReports.CRI.Shape": "16.1.12",
-          "BoldReports.CRI.Signature": "16.1.12",
-          "BoldReports.Data.AWSSecretsManager": "16.1.12",
-          "BoldReports.Data.Csv": "16.1.12",
-          "BoldReports.Data.Databricks": "16.1.12",
-          "BoldReports.Data.ElasticSearch": "16.1.12",
-          "BoldReports.Data.Excel": "16.1.12",
-          "BoldReports.Data.MicrosoftFabric": "16.1.12",
-          "BoldReports.Data.SSAS": "16.1.12",
-          "BoldReports.Data.Trino": "16.1.12",
-          "BoldReports.Data.WebData": "16.1.12",
-          "BoldReports.Net.Core": "16.1.12",
+          "Bold.Licensing": "16.1.14",
+          "BoldReports.CRI.Barcode": "16.1.14",
+          "BoldReports.CRI.Html": "16.1.14",
+          "BoldReports.CRI.Pdf": "16.1.14",
+          "BoldReports.CRI.PredictiveAnalytics": "16.1.14",
+          "BoldReports.CRI.Shape": "16.1.14",
+          "BoldReports.CRI.Signature": "16.1.14",
+          "BoldReports.Data.AWSSecretsManager": "16.1.14",
+          "BoldReports.Data.Csv": "16.1.14",
+          "BoldReports.Data.Databricks": "16.1.14",
+          "BoldReports.Data.ElasticSearch": "16.1.14",
+          "BoldReports.Data.Excel": "16.1.14",
+          "BoldReports.Data.MicrosoftFabric": "16.1.14",
+          "BoldReports.Data.SSAS": "16.1.14",
+          "BoldReports.Data.Trino": "16.1.14",
+          "BoldReports.Data.WebData": "16.1.14",
+          "BoldReports.Net.Core": "16.1.14",
           "HtmlSanitizer": "9.2.1039",
           "MailKit": "4.17.0",
           "Microsoft.CodeAnalysis.CSharp": "5.12.0",
@@ -2975,20 +3630,18 @@
           "PuppeteerSharp": "20.2.2",
           "RazorEngine.NetCore": "3.1.0",
           "SkiaSharp": "4.155.0",
-          "SkiaSharp.NativeAssets.Linux": "4.155.0",
           "SkiaSharp.NativeAssets.Win32": "4.155.0",
-          "SkiaSharp.NativeAssets.macOS": "4.155.0",
-          "Syncfusion.EmailSender.Base": "16.1.12",
-          "Syncfusion.Server.Base.ActiveDirectory": "16.1.12",
-          "Syncfusion.Server.Base.Data": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.IdPDirectory": "16.1.12",
-          "Syncfusion.Server.Base.IntranetService": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.MarkdownSharp": "16.1.12",
-          "Syncfusion.Server.Base.Resources.Storage": "16.1.12",
-          "Syncfusion.Server.Base.TemplateGenerator": "16.1.12",
+          "Syncfusion.EmailSender.Base": "16.1.14",
+          "Syncfusion.Server.Base.ActiveDirectory": "16.1.14",
+          "Syncfusion.Server.Base.Data": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.IdPDirectory": "16.1.14",
+          "Syncfusion.Server.Base.IntranetService": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.MarkdownSharp": "16.1.14",
+          "Syncfusion.Server.Base.Resources.Storage": "16.1.14",
+          "Syncfusion.Server.Base.TemplateGenerator": "16.1.14",
           "System.CodeDom": "10.0.15",
           "System.Configuration.ConfigurationManager": "10.0.15",
           "System.Drawing.Common": "10.0.15",
@@ -2997,126 +3650,125 @@
         },
         "runtime": {
           "Syncfusion.Server.Base.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.ActiveDirectory/16.1.12": {
+      "Syncfusion.Server.Base.ActiveDirectory/16.1.14": {
         "dependencies": {
           "HtmlSanitizer": "9.2.1039",
           "Microsoft.IdentityModel.Clients.ActiveDirectory": "5.3.0",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
           "System.DirectoryServices.Protocols": "10.0.15",
           "log4net": "3.3.0"
         },
         "runtime": {
           "Syncfusion.Server.Base.ActiveDirectory.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.Data/16.1.12": {
+      "Syncfusion.Server.Base.Data/16.1.14": {
         "dependencies": {
           "Microsoft.Data.SqlClient": "7.0.2",
           "MySqlConnector": "2.6.1",
           "Npgsql": "10.0.1",
           "Oracle.ManagedDataAccess.Core": "23.26.100",
-          "Syncfusion.Server.Base.ActiveDirectory": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.MarkdownSharp": "16.1.12",
+          "Syncfusion.Server.Base.ActiveDirectory": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.MarkdownSharp": "16.1.14",
           "System.Data.Odbc": "10.0.15",
           "System.Data.OleDb": "10.0.15"
         },
         "runtime": {
           "Syncfusion.Server.Base.Data.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.DataClasses/16.1.12": {
+      "Syncfusion.Server.Base.DataClasses/16.1.14": {
         "dependencies": {
           "AWSSDK.Core": "4.0.102.16",
           "Newtonsoft.Json": "13.0.3",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.MarkdownSharp": "16.1.12",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.MarkdownSharp": "16.1.14",
           "System.Configuration.ConfigurationManager": "10.0.15"
         },
         "runtime": {
           "Syncfusion.Server.Base.DataClasses.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.Encryption/16.1.12": {
+      "Syncfusion.Server.Base.Encryption/16.1.14": {
         "runtime": {
           "Syncfusion.Server.Base.Encryption.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.IdPDirectory/16.1.12": {
+      "Syncfusion.Server.Base.IdPDirectory/16.1.14": {
         "dependencies": {
           "Newtonsoft.Json": "13.0.3",
-          "Syncfusion.Server.Base.ActiveDirectory": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.MarkdownSharp": "16.1.12"
+          "Syncfusion.Server.Base.ActiveDirectory": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.MarkdownSharp": "16.1.14"
         },
         "runtime": {
           "Syncfusion.Server.Base.IdPDirectory.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.IntranetService/16.1.12": {
+      "Syncfusion.Server.Base.IntranetService/16.1.14": {
         "dependencies": {
-          "Syncfusion.EmailSender.Base": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12"
+          "Syncfusion.EmailSender.Base": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14"
         },
         "runtime": {
           "Syncfusion.Server.Base.IntranetService.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.Item/16.1.12": {
+      "Syncfusion.Server.Base.Item/16.1.14": {
         "dependencies": {
-          "BoldReports.Net.Core": "16.1.12",
+          "BoldReports.Net.Core": "16.1.14",
           "Microsoft.CodeAnalysis.CSharp": "5.12.0",
           "Microsoft.CodeAnalysis.Common": "5.12.0",
-          "Syncfusion.Server.Base": "16.1.12",
-          "Syncfusion.Server.Base.Data": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Resources.Storage": "16.1.12",
+          "Syncfusion.Server.Base": "16.1.14",
+          "Syncfusion.Server.Base.Data": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Resources.Storage": "16.1.14",
           "TimeZoneConverter": "7.0.0"
         },
         "runtime": {
           "Syncfusion.Server.Base.Item.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.Logger/16.1.12": {
+      "Syncfusion.Server.Base.Logger/16.1.14": {
         "dependencies": {
           "Exceptionless.Log4net": "6.1.0",
           "Microsoft.ApplicationInsights.Log4NetAppender": "2.23.0",
           "OpenTelemetry": "1.21.0",
           "OpenTelemetry.Api": "1.21.0",
           "OpenTelemetry.Exporter.OpenTelemetryProtocol": "1.21.0",
-          "OpenTelemetry.Exporter.Prometheus.AspNetCore": "1.21.0-beta.1",
           "OpenTelemetry.Extensions.Hosting": "1.21.0",
           "OpenTelemetry.Instrumentation.AspNetCore": "1.21.0",
           "OpenTelemetry.Instrumentation.Http": "1.21.0",
@@ -3130,57 +3782,67 @@
         },
         "runtime": {
           "Syncfusion.Server.Base.Logger.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.MarkdownSharp/16.1.12": {
+      "Syncfusion.Server.Base.MarkdownSharp/16.1.14": {
         "dependencies": {
           "System.Configuration.ConfigurationManager": "10.0.15"
         },
         "runtime": {
           "Syncfusion.Server.Base.MarkdownSharp.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.Resources.Storage/16.1.12": {
+      "Syncfusion.Server.Base.Resources.Storage/16.1.14": {
         "dependencies": {
           "AWSSDK.Core": "4.0.102.16",
           "AWSSDK.S3": "4.0.18.5",
           "Azure.Storage.Blobs": "12.27.0",
-          "Syncfusion.Server.Base.ActiveDirectory": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses": "16.1.12",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.MarkdownSharp": "16.1.12",
+          "Syncfusion.Server.Base.ActiveDirectory": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses": "16.1.14",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.MarkdownSharp": "16.1.14",
           "log4net": "3.3.0"
         },
         "runtime": {
           "Syncfusion.Server.Base.Resources.Storage.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       },
-      "Syncfusion.Server.Base.TemplateGenerator/16.1.12": {
+      "Syncfusion.Server.Base.TemplateGenerator/16.1.14": {
         "dependencies": {
-          "Syncfusion.Server.Base.DataClasses": "16.1.12"
+          "Syncfusion.Server.Base.DataClasses": "16.1.14"
         },
         "runtime": {
           "Syncfusion.Server.Base.TemplateGenerator.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         }
       }
     }
   },
   "libraries": {
-    "Syncfusion.Server.Export/16.1.12": {
+    "Syncfusion.Server.Export/16.1.14": {
       "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "runtimepack.Microsoft.NETCore.App.Runtime.win-x64/10.0.15": {
+      "type": "runtimepack",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "runtimepack.Microsoft.AspNetCore.App.Runtime.win-x64/10.0.15": {
+      "type": "runtimepack",
       "serviceable": false,
       "sha512": ""
     },
@@ -3303,131 +3965,131 @@
       "path": "bitmiracle.libtiff.net/2.4.649",
       "hashPath": "bitmiracle.libtiff.net.2.4.649.nupkg.sha512"
     },
-    "Bold.Data.Analytics.Base/16.1.12": {
+    "Bold.Data.Analytics.Base/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-z+g3X7WPnXyQuxj0NIpoJ9PHZcT+RpRMC/t+qDSSQTZdap9UXFNhbPV7hwls35ee3PAIjgYrSX9O8AN7eliDnQ==",
-      "path": "bold.data.analytics.base/16.1.12",
-      "hashPath": "bold.data.analytics.base.16.1.12.nupkg.sha512"
+      "sha512": "sha512-f4ZJ7ZFbIlqJjA8q5eKDZXPfde65oijos29AJ9Sq6tSBK1sJtrQ1Uikl174QN3xqXzFGz0XvaNgruIqUg3I5Tg==",
+      "path": "bold.data.analytics.base/16.1.14",
+      "hashPath": "bold.data.analytics.base.16.1.14.nupkg.sha512"
     },
-    "Bold.Licensing/16.1.12": {
+    "Bold.Licensing/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-fJH3FybPtySR5uNtnUNadNgvlsWboqhImn6vzY1y88T4OhvKqf/Q91iK6R82KPfO58Tys95ibNVM6gfTH9hBzw==",
-      "path": "bold.licensing/16.1.12",
-      "hashPath": "bold.licensing.16.1.12.nupkg.sha512"
+      "sha512": "sha512-5LmfNkjIYB9/+zDDbW7sKLa/ZhKIGo/Wui+RjmjnUvYCxceBKDjUCXuzFCBcbmMQX5zG3lpvImvK7yoX/LBxKg==",
+      "path": "bold.licensing/16.1.14",
+      "hashPath": "bold.licensing.16.1.14.nupkg.sha512"
     },
-    "BoldReports.CRI.Barcode/16.1.12": {
+    "BoldReports.CRI.Barcode/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-LcJ1vnU29idyNc2CN6hYmDJWqR4bowwsuWtKHjp8Wtl1T/3MzuxBiTTTiKXok6zrG3MzPfxulK7oJvwk2mZo3A==",
-      "path": "boldreports.cri.barcode/16.1.12",
-      "hashPath": "boldreports.cri.barcode.16.1.12.nupkg.sha512"
+      "sha512": "sha512-A3Mi5XQgysTJqn1YLKelEm1wjqfl16JlzFz61D9UVBHhvAAgGOzizQwMMybtazxtnBDXtULLZWmi7Kua50De1g==",
+      "path": "boldreports.cri.barcode/16.1.14",
+      "hashPath": "boldreports.cri.barcode.16.1.14.nupkg.sha512"
     },
-    "BoldReports.CRI.Html/16.1.12": {
+    "BoldReports.CRI.Html/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-Kry+x/DEjtBEbrDnlbzMYN8K4uJ0Jr7l3KGHfEUgpxqdgTvIRewX0N5WeCvYKFAa4+n/K5xA6uiyXpGH0kEPPQ==",
-      "path": "boldreports.cri.html/16.1.12",
-      "hashPath": "boldreports.cri.html.16.1.12.nupkg.sha512"
+      "sha512": "sha512-Vdl+A+76MLC48sjxJngY8wrPQ0wCvUQhhKyPAUS8Vw5w+Oti0sveuEEkNuarypQXV06dsrse5orHWk1FtX69NA==",
+      "path": "boldreports.cri.html/16.1.14",
+      "hashPath": "boldreports.cri.html.16.1.14.nupkg.sha512"
     },
-    "BoldReports.CRI.Pdf/16.1.12": {
+    "BoldReports.CRI.Pdf/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-Y924lsTBcciiSlpbI7x1X6c+qZaqXa/MpyrZHtlIlVo3wD+gp7FRmr2XeEAWTVXfT0XIBVeP6l9w0sBw42K6Gw==",
-      "path": "boldreports.cri.pdf/16.1.12",
-      "hashPath": "boldreports.cri.pdf.16.1.12.nupkg.sha512"
+      "sha512": "sha512-EICeU+FZCGVNq97kWK773996t9s4NZA1glZwezpXBfOU6UHZi5kdDUCEYImhYoUcmsJv/Spy2HoHoOxFEXVu5w==",
+      "path": "boldreports.cri.pdf/16.1.14",
+      "hashPath": "boldreports.cri.pdf.16.1.14.nupkg.sha512"
     },
-    "BoldReports.CRI.PredictiveAnalytics/16.1.12": {
+    "BoldReports.CRI.PredictiveAnalytics/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-+p/hmsW/IDH43m4TiUigA9cR9e6sNnlE3DCh/Ta+IOeszG2w5kFFLPvJM+Ydvt5s9fG+WXSsIRSQiv39kdmfHg==",
-      "path": "boldreports.cri.predictiveanalytics/16.1.12",
-      "hashPath": "boldreports.cri.predictiveanalytics.16.1.12.nupkg.sha512"
+      "sha512": "sha512-JWJSrzGOd1VCi1Whlz2PcfHshKk9C6VVho8ae7qDRbraxAYOx5X7JFLn8YRJidMHBd77eYhLy9rcWsvp2Os/Bg==",
+      "path": "boldreports.cri.predictiveanalytics/16.1.14",
+      "hashPath": "boldreports.cri.predictiveanalytics.16.1.14.nupkg.sha512"
     },
-    "BoldReports.CRI.Shape/16.1.12": {
+    "BoldReports.CRI.Shape/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-FIfVyVTdukybfW7elYY6HW7gtdaCcXfFP1B8eRh+CTcUfZBbi/EtpNm9SEzOpSe8K1Th/m71374jJlUPasWN7A==",
-      "path": "boldreports.cri.shape/16.1.12",
-      "hashPath": "boldreports.cri.shape.16.1.12.nupkg.sha512"
+      "sha512": "sha512-32u+5S/ci4TJsfKCMN16RgoEIYc+cKkHMhQjsmDIJhZXX+dIRmp+Xq5CicgaXcbvuqnzVXmNn1txKuMhAXxLDw==",
+      "path": "boldreports.cri.shape/16.1.14",
+      "hashPath": "boldreports.cri.shape.16.1.14.nupkg.sha512"
     },
-    "BoldReports.CRI.Signature/16.1.12": {
+    "BoldReports.CRI.Signature/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-4nM+8Nu1hEIqsovSaJZGgm17NBCarkvNo9q/jiDfnnEiwjjrMKHIL8LLfknNwFNh4i00tpeZtS1upK1cRNcH7g==",
-      "path": "boldreports.cri.signature/16.1.12",
-      "hashPath": "boldreports.cri.signature.16.1.12.nupkg.sha512"
+      "sha512": "sha512-JI0MWKcNAQ6P2X8PN+Pbw8luIjPqzU1IMeoGMW2N0bXYl9vhs8kpNCB7J6f/aezAUhF1QGmwVoIabbHryJP+yg==",
+      "path": "boldreports.cri.signature/16.1.14",
+      "hashPath": "boldreports.cri.signature.16.1.14.nupkg.sha512"
     },
-    "BoldReports.Data.AWSSecretsManager/16.1.12": {
+    "BoldReports.Data.AWSSecretsManager/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-XrgfRPLNkIU7kqh3ZCZsZyvNCA2mqmoQkp9Zx6WEK7wA4wG1dR+6rpNy7h+wfwDLtS6TYg6n4SoKDnJHCthJCQ==",
-      "path": "boldreports.data.awssecretsmanager/16.1.12",
-      "hashPath": "boldreports.data.awssecretsmanager.16.1.12.nupkg.sha512"
+      "sha512": "sha512-r4O97BQwMiO9vU6V/lvJFItnc01bULJMnLRKaoyNpIbzxZtyPvFrhB4tWJxC0jaIoYZDqJUkZagRp8WvVz/3Ng==",
+      "path": "boldreports.data.awssecretsmanager/16.1.14",
+      "hashPath": "boldreports.data.awssecretsmanager.16.1.14.nupkg.sha512"
     },
-    "BoldReports.Data.Csv/16.1.12": {
+    "BoldReports.Data.Csv/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-/dIps6tAtmovkEiA0Ys1U5AwSUCs35b6qwi9zNrGZ4cfQ3Ig3RcHocxTK+kRr+j1XwP86r9oQxoN85URVf6tEA==",
-      "path": "boldreports.data.csv/16.1.12",
-      "hashPath": "boldreports.data.csv.16.1.12.nupkg.sha512"
+      "sha512": "sha512-QCw75+/QFJaxatVAyy0+YlaSUVNikOZJxS4R0qmMbfC5uLHZFVt7MobAlpuQuDueCx8MyOfIGBA3Y/pAfcKCKQ==",
+      "path": "boldreports.data.csv/16.1.14",
+      "hashPath": "boldreports.data.csv.16.1.14.nupkg.sha512"
     },
-    "BoldReports.Data.Databricks/16.1.12": {
+    "BoldReports.Data.Databricks/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-5ja9nVD3iKdn0+y8EgXVk98iL3cNudN0I9AlP61Ds1ti3Aq7s/E5xwLNbtz9dYfTdxaJfj0cotXDz0ON9pinfw==",
-      "path": "boldreports.data.databricks/16.1.12",
-      "hashPath": "boldreports.data.databricks.16.1.12.nupkg.sha512"
+      "sha512": "sha512-0DCEO4dnZ6y+aw6XhupqUQ4tf5hkn5o+F8O97EWSbnvYOTghGpRCpBVwV0OnwVRr2nW5tovEzrKlE4aoKE0l1g==",
+      "path": "boldreports.data.databricks/16.1.14",
+      "hashPath": "boldreports.data.databricks.16.1.14.nupkg.sha512"
     },
-    "BoldReports.Data.ElasticSearch/16.1.12": {
+    "BoldReports.Data.ElasticSearch/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-wFhiCTR0mNl8sVxioSgwRXsSru7ma8JOvhXR12sk/JN43U2cPEN2+x6zYIvSDgkHCjLlv+MTo3ojroaFyzLj3A==",
-      "path": "boldreports.data.elasticsearch/16.1.12",
-      "hashPath": "boldreports.data.elasticsearch.16.1.12.nupkg.sha512"
+      "sha512": "sha512-ZB19IXZgplb0eV9Lax+kKMq+FnMPgtv3iEuGrQNsMKJm4whapq+CsPpChhmOe5hvKFwlfSi81GkeRie5QBRGpw==",
+      "path": "boldreports.data.elasticsearch/16.1.14",
+      "hashPath": "boldreports.data.elasticsearch.16.1.14.nupkg.sha512"
     },
-    "BoldReports.Data.Excel/16.1.12": {
+    "BoldReports.Data.Excel/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-WslS2PwlExQ2uhRW1AyB2CUQEuN+nqy2mpeoXBqBWDvzQMEiZ/4sYeW8A/0Fdgk8GA7AvIaxyGDfoFdQ5/lGZw==",
-      "path": "boldreports.data.excel/16.1.12",
-      "hashPath": "boldreports.data.excel.16.1.12.nupkg.sha512"
+      "sha512": "sha512-Q2+E76uCcsIhQo4f8heuWygHc1llpZzIdxFg7WTuWNPCvRf9W5rYDIC3ueNINeDN7buO6dCNPuevAZTN5CYUZw==",
+      "path": "boldreports.data.excel/16.1.14",
+      "hashPath": "boldreports.data.excel.16.1.14.nupkg.sha512"
     },
-    "BoldReports.Data.MicrosoftFabric/16.1.12": {
+    "BoldReports.Data.MicrosoftFabric/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-1XAdIeVmN2A4H980YsIcNfiyx3YtLl3wgWIq31zgs79HiCN3CsBJMtvMnXSVepnKqvNeYB28jkVM9ACHF254og==",
-      "path": "boldreports.data.microsoftfabric/16.1.12",
-      "hashPath": "boldreports.data.microsoftfabric.16.1.12.nupkg.sha512"
+      "sha512": "sha512-G9k8IITrEB1X6YXYhzIC9PWVUZ812cPFlCvyFN4xzs4N+Uy6wWgp31stc0USFYceO9Zr9J910jXDqrNKyHUlWw==",
+      "path": "boldreports.data.microsoftfabric/16.1.14",
+      "hashPath": "boldreports.data.microsoftfabric.16.1.14.nupkg.sha512"
     },
-    "BoldReports.Data.SSAS/16.1.12": {
+    "BoldReports.Data.SSAS/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-sBC+bip7O2c5pPB5GNRM4pzgUiGmvCodcxxeztCr8UuH2ierOARnW/DF1OI24Ye0qVPtnRDIM5hygWmRUMPZrg==",
-      "path": "boldreports.data.ssas/16.1.12",
-      "hashPath": "boldreports.data.ssas.16.1.12.nupkg.sha512"
+      "sha512": "sha512-HL6MLVaqdo2T1ZcAgYA7o+dX3X7zjekqNNNMwIu5YhWkHU9FQQp7IjCQm2UrxABdf/xT2WsFnMWxVLBJftrQYg==",
+      "path": "boldreports.data.ssas/16.1.14",
+      "hashPath": "boldreports.data.ssas.16.1.14.nupkg.sha512"
     },
-    "BoldReports.Data.Trino/16.1.12": {
+    "BoldReports.Data.Trino/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-cmj26bIzMR+LFZ5/bgdLGgh10zH/Qi/znExV5zWG55L+wbxHrKdJ+Va0GvG4RKr0HBBP8O4vON9fZcJecQJJGA==",
-      "path": "boldreports.data.trino/16.1.12",
-      "hashPath": "boldreports.data.trino.16.1.12.nupkg.sha512"
+      "sha512": "sha512-Xin0RwXvyOi2nvfeMq+lXJmEdOSlqFmvYuZ7t7hSdK5p4qLO5RXwqNS2YkiXXe3rrQkmMUKxeSnr9RgpWkJFLQ==",
+      "path": "boldreports.data.trino/16.1.14",
+      "hashPath": "boldreports.data.trino.16.1.14.nupkg.sha512"
     },
-    "BoldReports.Data.WebData/16.1.12": {
+    "BoldReports.Data.WebData/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-ZyY9lK9lfEOJExGlMloLrbnc9tVGIBRDI5CqkfhbJqN/oJKeX1heD4cs6iEhRbUL6sH3KyNdOOR2virla3xk3Q==",
-      "path": "boldreports.data.webdata/16.1.12",
-      "hashPath": "boldreports.data.webdata.16.1.12.nupkg.sha512"
+      "sha512": "sha512-fxzz9YZtkuJwiO8Ep1ipN+ofyZcEC6Or8YPvP1FH89ezsLs/UE9dWsfGjeKB+i5vuBbVgWMjm0TW7fNKVN4fjQ==",
+      "path": "boldreports.data.webdata/16.1.14",
+      "hashPath": "boldreports.data.webdata.16.1.14.nupkg.sha512"
     },
-    "BoldReports.Net.Core/16.1.12": {
+    "BoldReports.Net.Core/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-Kk/QI0cOzKGuqfmUVJX0BvMSVr2nzfhkpVCRmkhijloVBECWJnghFg8fjf8YTl+pICnXSYJXjQzmRgtYUUMBcg==",
-      "path": "boldreports.net.core/16.1.12",
-      "hashPath": "boldreports.net.core.16.1.12.nupkg.sha512"
+      "sha512": "sha512-8W/PQAz2n49loaHcIy9u1B+ie1/T9yTouQqNCfbG6Wp7R2wIngQuOag2bI5I0QP2BIsl7C992w1d7+ntYcKM0A==",
+      "path": "boldreports.net.core/16.1.14",
+      "hashPath": "boldreports.net.core.16.1.14.nupkg.sha512"
     },
     "BouncyCastle.Cryptography/2.7.0": {
       "type": "package",
@@ -3470,13 +4132,6 @@
       "sha512": "sha512-7XDWIol7Iq0Lw2MxJLjI3ec1mGQspC5BM0Ao85TDCSMgr94mmdRReSO00ZxHiy+j8OMpOkuu8B9x2brhKSlWaw==",
       "path": "harfbuzzsharp/14.2.1.1",
       "hashPath": "harfbuzzsharp.14.2.1.1.nupkg.sha512"
-    },
-    "HarfBuzzSharp.NativeAssets.macOS/14.2.1.1": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-WkvDdOQN940zZAbRfHbYTmtUKVgrmmeFI0W6IIbNAj2FyYMWrgX3OvpRFrcftdnczpxrPNDE2YzykoorIdCuZw==",
-      "path": "harfbuzzsharp.nativeassets.macos/14.2.1.1",
-      "hashPath": "harfbuzzsharp.nativeassets.macos.14.2.1.1.nupkg.sha512"
     },
     "HarfBuzzSharp.NativeAssets.Win32/14.2.1.1": {
       "type": "package",
@@ -4045,13 +4700,6 @@
       "path": "opentelemetry.exporter.opentelemetryprotocol/1.21.0",
       "hashPath": "opentelemetry.exporter.opentelemetryprotocol.1.21.0.nupkg.sha512"
     },
-    "OpenTelemetry.Exporter.Prometheus.AspNetCore/1.21.0-beta.1": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-Q0aAozCDzs28KmfdnpF8DQ5z/rywf+Htc19mVQj1345LEHkSm5zrbr0fwlxsr/tPGqNzRf8a13Ae97l6hwyY+A==",
-      "path": "opentelemetry.exporter.prometheus.aspnetcore/1.21.0-beta.1",
-      "hashPath": "opentelemetry.exporter.prometheus.aspnetcore.1.21.0-beta.1.nupkg.sha512"
-    },
     "OpenTelemetry.Extensions.Hosting/1.21.0": {
       "type": "package",
       "serviceable": true,
@@ -4157,104 +4805,6 @@
       "path": "razorengine.netcore/3.1.0",
       "hashPath": "razorengine.netcore.3.1.0.nupkg.sha512"
     },
-    "runtime.android-arm.runtime.native.System.IO.Ports/10.0.15": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-LLKIzL8fcicpjoL0t9Rl9lzc/CNcLDypClc2Xtdh3xdEB0Sa/kn1vVJj5h1txPMBaaZpNTwboye+rd1DNmn8lQ==",
-      "path": "runtime.android-arm.runtime.native.system.io.ports/10.0.15",
-      "hashPath": "runtime.android-arm.runtime.native.system.io.ports.10.0.15.nupkg.sha512"
-    },
-    "runtime.android-arm64.runtime.native.System.IO.Ports/10.0.15": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-lUYYrc4Ia/XONxmmHo6Ow6gaHVYQCcjvst6Rq4BPrDlK/aT8tRgsdkO2fnRUvjADS2Vs/UevbWfxjnJBKmkzng==",
-      "path": "runtime.android-arm64.runtime.native.system.io.ports/10.0.15",
-      "hashPath": "runtime.android-arm64.runtime.native.system.io.ports.10.0.15.nupkg.sha512"
-    },
-    "runtime.android-x64.runtime.native.System.IO.Ports/10.0.15": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-4EEdiCE/xYb11oMfCFeAB0PCaUTd+MIXbVcz75rhWYPOqN1+IFS5mTfPVIPTuVmbhCoF8GqXR/DDhSlcBESPsw==",
-      "path": "runtime.android-x64.runtime.native.system.io.ports/10.0.15",
-      "hashPath": "runtime.android-x64.runtime.native.system.io.ports.10.0.15.nupkg.sha512"
-    },
-    "runtime.android-x86.runtime.native.System.IO.Ports/10.0.15": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-DCsBlWPzil0/nRqDapgC4iX3sn4NAINPvcQIbsBOSMSOy2Rb0s1udNTJyipDQz6rqjxWwXFUBhkieA/4oGfrhg==",
-      "path": "runtime.android-x86.runtime.native.system.io.ports/10.0.15",
-      "hashPath": "runtime.android-x86.runtime.native.system.io.ports.10.0.15.nupkg.sha512"
-    },
-    "runtime.linux-arm.runtime.native.System.IO.Ports/10.0.15": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-OOY7mOK6vZ4JEtmXmr2EQbatv0MmZFVJPWZowxy9UzYxBo5Rkpv8ZiX4S6MCK90A8+Dwb6p2ACnsyONGyWZjlA==",
-      "path": "runtime.linux-arm.runtime.native.system.io.ports/10.0.15",
-      "hashPath": "runtime.linux-arm.runtime.native.system.io.ports.10.0.15.nupkg.sha512"
-    },
-    "runtime.linux-arm64.runtime.native.System.IO.Ports/10.0.15": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-TMl99Up8OtdNabbTP9vvkZh0LOQoLcDkPiOxQ7cN3LQj4FfuK0B+WhG3ynijB2W8liibrj5NVxTqzHQou3TkoQ==",
-      "path": "runtime.linux-arm64.runtime.native.system.io.ports/10.0.15",
-      "hashPath": "runtime.linux-arm64.runtime.native.system.io.ports.10.0.15.nupkg.sha512"
-    },
-    "runtime.linux-bionic-arm64.runtime.native.System.IO.Ports/10.0.15": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-3eAp5OCr/+k0rkisBOLykhRNTQFHFu/FQ7KU4KWjsD6vMK1qePOeT5rbo1NBoZMTo/19Za9YqHzYBf3/I4EjWg==",
-      "path": "runtime.linux-bionic-arm64.runtime.native.system.io.ports/10.0.15",
-      "hashPath": "runtime.linux-bionic-arm64.runtime.native.system.io.ports.10.0.15.nupkg.sha512"
-    },
-    "runtime.linux-bionic-x64.runtime.native.System.IO.Ports/10.0.15": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-vxTHz2hz38xlM+iI0G2PzdPkYnih2WL7wB4fvxEQRv1Gy6n/OsOiNWS8BB26USpyMX5UmDsQjrL9m07fw9cO5g==",
-      "path": "runtime.linux-bionic-x64.runtime.native.system.io.ports/10.0.15",
-      "hashPath": "runtime.linux-bionic-x64.runtime.native.system.io.ports.10.0.15.nupkg.sha512"
-    },
-    "runtime.linux-musl-arm.runtime.native.System.IO.Ports/10.0.15": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-C339ete8ygrurn3ppjIiPJ0bugogwrSlbkjFYyHNKxFKTFCc4FHXA3rOUoJshnkT0ZmZGwR+BYG1pYL1s6rrQg==",
-      "path": "runtime.linux-musl-arm.runtime.native.system.io.ports/10.0.15",
-      "hashPath": "runtime.linux-musl-arm.runtime.native.system.io.ports.10.0.15.nupkg.sha512"
-    },
-    "runtime.linux-musl-arm64.runtime.native.System.IO.Ports/10.0.15": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-I5eeKkdK5zJavN3c7txsyGzAkkggeK3TnXh+WDZldRlcRtyWhipW0xDssN+LB0TJ6uDfTFgwMh6MeW0g4ZA+2g==",
-      "path": "runtime.linux-musl-arm64.runtime.native.system.io.ports/10.0.15",
-      "hashPath": "runtime.linux-musl-arm64.runtime.native.system.io.ports.10.0.15.nupkg.sha512"
-    },
-    "runtime.linux-musl-x64.runtime.native.System.IO.Ports/10.0.15": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-+jbjLMo02ITdagj//XNMCkV/6hAMUphIfN1u97FnS1GmD+ifyI5/tEyTOQx5vfvosS6VkwsM5d+39sA+ZAV/6w==",
-      "path": "runtime.linux-musl-x64.runtime.native.system.io.ports/10.0.15",
-      "hashPath": "runtime.linux-musl-x64.runtime.native.system.io.ports.10.0.15.nupkg.sha512"
-    },
-    "runtime.linux-x64.runtime.native.System.IO.Ports/10.0.15": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-UpT8lOgMdSTD7zEKHNUz2D6q+W9/1PzgYa13YGBe5KpA+5lzWEnNwaJuDNaAg5lk44DcnzUY68jhyJgF3q5yDQ==",
-      "path": "runtime.linux-x64.runtime.native.system.io.ports/10.0.15",
-      "hashPath": "runtime.linux-x64.runtime.native.system.io.ports.10.0.15.nupkg.sha512"
-    },
-    "runtime.maccatalyst-arm64.runtime.native.System.IO.Ports/10.0.15": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-wbiXiq5qPvP2X7iljofV8u+otOPyZFOYn38xDrkI5F/I4d5KObzP8/+H3UizXBjxs6qDWwZZQfSithf5d1TNMw==",
-      "path": "runtime.maccatalyst-arm64.runtime.native.system.io.ports/10.0.15",
-      "hashPath": "runtime.maccatalyst-arm64.runtime.native.system.io.ports.10.0.15.nupkg.sha512"
-    },
-    "runtime.maccatalyst-x64.runtime.native.System.IO.Ports/10.0.15": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-iKLlQ3TE52vhdiQWHCJWb8f1AkVe/uZ4/BE3PrvfB4YY8g3Zy8TYDpNkKWd0IiFZZWBhI/BTefCfbOC2qbOiPw==",
-      "path": "runtime.maccatalyst-x64.runtime.native.system.io.ports/10.0.15",
-      "hashPath": "runtime.maccatalyst-x64.runtime.native.system.io.ports.10.0.15.nupkg.sha512"
-    },
     "runtime.native.System.Data.SqlClient.sni/4.4.0": {
       "type": "package",
       "serviceable": true,
@@ -4262,47 +4812,12 @@
       "path": "runtime.native.system.data.sqlclient.sni/4.4.0",
       "hashPath": "runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512"
     },
-    "runtime.native.System.IO.Ports/10.0.15": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-cKB3Ru6x7kGGuZNV3CEytAvGPkK3Yk2e9jTp+SrvdUBY+Nbn04wGrPmbzH7p8P7Dnnm6qYDuAx3lRMDA7ZGtKg==",
-      "path": "runtime.native.system.io.ports/10.0.15",
-      "hashPath": "runtime.native.system.io.ports.10.0.15.nupkg.sha512"
-    },
-    "runtime.osx-arm64.runtime.native.System.IO.Ports/10.0.15": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-dlUPfOGVcnn1VNoGmTFm5I9yyNdhhL6qtIT5eTgXaWoSyONk8SXglQoPrXltQdRD5xW/pS4/d9urdmYXSCNifg==",
-      "path": "runtime.osx-arm64.runtime.native.system.io.ports/10.0.15",
-      "hashPath": "runtime.osx-arm64.runtime.native.system.io.ports.10.0.15.nupkg.sha512"
-    },
-    "runtime.osx-x64.runtime.native.System.IO.Ports/10.0.15": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-rTwu9ncTbga5Nhj73WrS9Go3B54HIc0YWQLm/xAbeXM8RoCQbiJhx0qyCfeUSnRWIyB5Eju/qrVCl98Jx9+XPg==",
-      "path": "runtime.osx-x64.runtime.native.system.io.ports/10.0.15",
-      "hashPath": "runtime.osx-x64.runtime.native.system.io.ports.10.0.15.nupkg.sha512"
-    },
-    "runtime.win-arm64.runtime.native.System.Data.SqlClient.sni/4.4.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-LbrynESTp3bm5O/+jGL8v0Qg5SJlTV08lpIpFesXjF6uGNMWqFnUQbYBJwZTeua6E/Y7FIM1C54Ey1btLWupdg==",
-      "path": "runtime.win-arm64.runtime.native.system.data.sqlclient.sni/4.4.0",
-      "hashPath": "runtime.win-arm64.runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512"
-    },
     "runtime.win-x64.runtime.native.System.Data.SqlClient.sni/4.4.0": {
       "type": "package",
       "serviceable": true,
       "sha512": "sha512-38ugOfkYJqJoX9g6EYRlZB5U2ZJH51UP8ptxZgdpS07FgOEToV+lS11ouNK2PM12Pr6X/PpT5jK82G3DwH/SxQ==",
       "path": "runtime.win-x64.runtime.native.system.data.sqlclient.sni/4.4.0",
       "hashPath": "runtime.win-x64.runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512"
-    },
-    "runtime.win-x86.runtime.native.System.Data.SqlClient.sni/4.4.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-YhEdSQUsTx+C8m8Bw7ar5/VesXvCFMItyZF7G1AUY+OM0VPZUOeAVpJ4Wl6fydBGUYZxojTDR3I6Bj/+BPkJNA==",
-      "path": "runtime.win-x86.runtime.native.system.data.sqlclient.sni/4.4.0",
-      "hashPath": "runtime.win-x86.runtime.native.system.data.sqlclient.sni.4.4.0.nupkg.sha512"
     },
     "Sentry/6.6.0": {
       "type": "package",
@@ -4345,20 +4860,6 @@
       "sha512": "sha512-ufL06cWlXgEpgtFeBpLi15ovGpuSfxe4tmDMBbGKdaEJVuA9Ko0vV7l00zqobGXDfu883VZuulMR/pxUKw+1MA==",
       "path": "skiasharp.harfbuzz/4.150.1",
       "hashPath": "skiasharp.harfbuzz.4.150.1.nupkg.sha512"
-    },
-    "SkiaSharp.NativeAssets.Linux/4.155.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-thcEQh8XAWbunlK9kvabMgGr12Bhy7bXGDEAQa42XwjFK293YI1I+ee9RvVGM2qewO5S9XTpUabIFaF9yQRmEw==",
-      "path": "skiasharp.nativeassets.linux/4.155.0",
-      "hashPath": "skiasharp.nativeassets.linux.4.155.0.nupkg.sha512"
-    },
-    "SkiaSharp.NativeAssets.macOS/4.155.0": {
-      "type": "package",
-      "serviceable": true,
-      "sha512": "sha512-NaXi75WZBJWW1+zdHTdh319vBpPR2m04uznYZ9Z2BcIue7Ip4YNIycMgWjz88giLP0fVh5FCcng66+if/tqF8Q==",
-      "path": "skiasharp.nativeassets.macos/4.155.0",
-      "hashPath": "skiasharp.nativeassets.macos.4.155.0.nupkg.sha512"
     },
     "SkiaSharp.NativeAssets.Win32/4.155.0": {
       "type": "package",
@@ -4738,70 +5239,77 @@
       "path": "zstring/2.6.0",
       "hashPath": "zstring.2.6.0.nupkg.sha512"
     },
-    "Syncfusion.EmailSender.Base/16.1.12": {
+    "Syncfusion.EmailSender.Base/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base/16.1.12": {
+    "Syncfusion.Server.Base/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.ActiveDirectory/16.1.12": {
+    "Syncfusion.Server.Base.ActiveDirectory/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.Data/16.1.12": {
+    "Syncfusion.Server.Base.Data/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.DataClasses/16.1.12": {
+    "Syncfusion.Server.Base.DataClasses/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.Encryption/16.1.12": {
+    "Syncfusion.Server.Base.Encryption/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.IdPDirectory/16.1.12": {
+    "Syncfusion.Server.Base.IdPDirectory/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.IntranetService/16.1.12": {
+    "Syncfusion.Server.Base.IntranetService/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.Item/16.1.12": {
+    "Syncfusion.Server.Base.Item/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.Logger/16.1.12": {
+    "Syncfusion.Server.Base.Logger/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.MarkdownSharp/16.1.12": {
+    "Syncfusion.Server.Base.MarkdownSharp/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.Resources.Storage/16.1.12": {
+    "Syncfusion.Server.Base.Resources.Storage/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.TemplateGenerator/16.1.12": {
+    "Syncfusion.Server.Base.TemplateGenerator/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     }
+  },
+  "runtimes": {
+    "win-x64": [
+      "win",
+      "any",
+      "base"
+    ]
   }
 }

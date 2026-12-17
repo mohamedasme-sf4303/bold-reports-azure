@@ -36,7 +36,7 @@
   },
   "targets": {
     ".NETCoreApp,Version=v10.0": {
-      "Syncfusion.TenantManagement.Core/16.1.12": {
+      "Syncfusion.TenantManagement.Core/16.1.14": {
         "dependencies": {
           "AWS.Logger.Log4net": "4.1.0",
           "AWSSDK.S3": "4.0.101.4",
@@ -59,20 +59,20 @@
           "OrchardCore.Localization.Core": "3.0.1",
           "StyleCop.Analyzers": "1.2.0-beta.435",
           "Syncfusion.Bold.Core": "3.5.1",
-          "Syncfusion.Server.API.Base.Core": "16.1.12",
-          "Syncfusion.Server.Base.Core": "16.1.12",
-          "Syncfusion.Server.Base.Data.Core": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses.Core": "16.1.12",
-          "Syncfusion.Server.Base.LicenseManagement.Core": "16.1.12",
-          "Syncfusion.Server.Base.Localization": "16.1.12",
-          "Syncfusion.Server.Base.MarkdownSharp.Core": "16.1.12",
-          "Syncfusion.Server.Base.Middlewares": "16.1.12",
-          "Syncfusion.Server.Base.Resources.Storage.Core": "16.1.12",
-          "Syncfusion.Server.Base.TemplateGenerator": "16.1.12",
-          "Syncfusion.Server.Base.TenantManagement.Client.Core": "16.1.12",
+          "Syncfusion.Server.API.Base.Core": "16.1.14",
+          "Syncfusion.Server.Base.Core": "16.1.14",
+          "Syncfusion.Server.Base.Data.Core": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses.Core": "16.1.14",
+          "Syncfusion.Server.Base.LicenseManagement.Core": "16.1.14",
+          "Syncfusion.Server.Base.Localization": "16.1.14",
+          "Syncfusion.Server.Base.MarkdownSharp.Core": "16.1.14",
+          "Syncfusion.Server.Base.Middlewares": "16.1.14",
+          "Syncfusion.Server.Base.Resources.Storage.Core": "16.1.14",
+          "Syncfusion.Server.Base.TemplateGenerator": "16.1.14",
+          "Syncfusion.Server.Base.TenantManagement.Client.Core": "16.1.14",
           "System.Reflection.Primitives": "4.3.0",
           "System.Security.Cryptography.Xml": "10.0.13",
-          "System.Text.Json": "10.0.4",
+          "System.Text.Json": "10.0.16",
           "System.Text.RegularExpressions": "4.3.1",
           "System.Windows.Extensions": "9.0.5",
           "TimeZoneConverter": "7.2.0",
@@ -616,14 +616,14 @@
           "lib/net10.0/Azure.Storage.Common.dll": {}
         }
       },
-      "Bold.Licensing/16.1.12": {
+      "Bold.Licensing/16.1.14": {
         "dependencies": {
           "Newtonsoft.Json": "13.0.4"
         },
         "runtime": {
           "lib/net10.0/Bold.Licensing.dll": {
-            "assemblyVersion": "16.1100.12.0",
-            "fileVersion": "16.1100.12.0"
+            "assemblyVersion": "16.1100.14.0",
+            "fileVersion": "16.1100.14.0"
           }
         },
         "compile": {
@@ -1186,11 +1186,11 @@
           "lib/netstandard2.1/Microsoft.Bcl.AsyncInterfaces.dll": {}
         }
       },
-      "Microsoft.Bcl.Cryptography/10.0.2": {
+      "Microsoft.Bcl.Cryptography/10.0.16": {
         "runtime": {
           "lib/net10.0/Microsoft.Bcl.Cryptography.dll": {
-            "assemblyVersion": "10.0.0.2",
-            "fileVersion": "10.0.225.61305"
+            "assemblyVersion": "10.0.0.16",
+            "fileVersion": "10.0.1626.57010"
           }
         },
         "compile": {
@@ -1325,7 +1325,7 @@
       },
       "Microsoft.Data.SqlClient/7.1.0": {
         "dependencies": {
-          "Microsoft.Bcl.Cryptography": "10.0.2",
+          "Microsoft.Bcl.Cryptography": "10.0.16",
           "Microsoft.Data.SqlClient.Extensions.Abstractions": "7.1.0",
           "Microsoft.Data.SqlClient.Internal.Logging": "7.1.0",
           "Microsoft.Data.SqlClient.SNI.runtime": "7.1.0",
@@ -1618,7 +1618,7 @@
       },
       "Microsoft.IdentityModel.Tokens/8.19.2": {
         "dependencies": {
-          "Microsoft.Bcl.Cryptography": "10.0.2",
+          "Microsoft.Bcl.Cryptography": "10.0.16",
           "Microsoft.IdentityModel.Logging": "8.19.2"
         },
         "runtime": {
@@ -2683,41 +2683,42 @@
           "lib/net7.0/ZString.dll": {}
         }
       },
-      "Syncfusion.Server.API.Base.Core/16.1.12": {
+      "Syncfusion.Server.API.Base.Core/16.1.14": {
         "dependencies": {
           "AWS.Logger.Log4net": "4.1.0",
           "ClosedXML": "0.105.0",
           "Microsoft.Graph": "6.1.0",
           "Microsoft.Kiota.Abstractions": "2.0.0",
           "Syncfusion.Bold.Core": "3.5.1",
-          "Syncfusion.Server.Base.Core": "16.1.12",
-          "Syncfusion.Server.Base.Data.Core": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses.Core": "16.1.12",
-          "Syncfusion.Server.Base.Resources.Storage.Core": "16.1.12",
+          "Syncfusion.Server.Base.Core": "16.1.14",
+          "Syncfusion.Server.Base.Data.Core": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses.Core": "16.1.14",
+          "Syncfusion.Server.Base.Resources.Storage.Core": "16.1.14",
           "log4net": "3.3.1"
         },
         "runtime": {
           "Syncfusion.Server.API.Base.Core.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         },
         "compile": {
           "Syncfusion.Server.API.Base.Core.dll": {}
         }
       },
-      "Syncfusion.Server.Base.Core/16.1.12": {
+      "Syncfusion.Server.Base.Core/16.1.14": {
         "dependencies": {
           "AWS.Logger.Log4net": "4.1.0",
           "Amazon.AspNetCore.DataProtection.SSM": "4.0.3",
           "Azure.Extensions.AspNetCore.DataProtection.Blobs": "1.5.4",
           "Azure.Identity": "1.21.0",
           "Azure.Storage.Blobs": "12.29.2",
-          "Bold.Licensing": "16.1.12",
+          "Bold.Licensing": "16.1.14",
           "ClosedXML": "0.105.0",
           "HtmlSanitizer": "9.1.968-beta",
           "MailKit": "4.16.0",
           "Microsoft.Azure.Management.AppService.Fluent": "1.38.1",
+          "Microsoft.Bcl.Cryptography": "10.0.16",
           "Microsoft.Graph": "6.1.0",
           "Microsoft.IdentityModel.Tokens": "8.19.2",
           "Microsoft.Kiota.Abstractions": "2.0.0",
@@ -2732,14 +2733,14 @@
           "SkiaSharp.NativeAssets.Win32": "4.150.1",
           "SkiaSharp.NativeAssets.macOS": "4.150.1",
           "Syncfusion.Bold.Core": "3.5.1",
-          "Syncfusion.Server.Base.Data.Core": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses.Core": "16.1.12",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.Localization": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.MarkdownSharp.Core": "16.1.12",
-          "Syncfusion.Server.Base.Resources.Storage.Core": "16.1.12",
-          "Syncfusion.Server.Base.TemplateGenerator": "16.1.12",
+          "Syncfusion.Server.Base.Data.Core": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses.Core": "16.1.14",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.Localization": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.MarkdownSharp.Core": "16.1.14",
+          "Syncfusion.Server.Base.Resources.Storage.Core": "16.1.14",
+          "Syncfusion.Server.Base.TemplateGenerator": "16.1.14",
           "System.CodeDom": "8.0.0",
           "System.DirectoryServices.AccountManagement": "8.0.0",
           "System.DirectoryServices.Protocols": "8.0.0",
@@ -2749,15 +2750,15 @@
         },
         "runtime": {
           "Syncfusion.Server.Base.Core.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         },
         "compile": {
           "Syncfusion.Server.Base.Core.dll": {}
         }
       },
-      "Syncfusion.Server.Base.Data.Core/16.1.12": {
+      "Syncfusion.Server.Base.Data.Core/16.1.14": {
         "dependencies": {
           "AWS.Logger.Log4net": "4.1.0",
           "ClosedXML": "0.105.0",
@@ -2765,7 +2766,7 @@
           "MySqlConnector": "2.6.1",
           "Npgsql": "7.0.7",
           "Oracle.ManagedDataAccess.Core": "3.21.130",
-          "Syncfusion.Server.Base.DataClasses.Core": "16.1.12",
+          "Syncfusion.Server.Base.DataClasses.Core": "16.1.14",
           "System.Data.Odbc": "8.0.0",
           "System.IdentityModel.Tokens.Jwt": "8.18.0",
           "System.Security.Cryptography.Pkcs": "10.0.13",
@@ -2774,139 +2775,139 @@
         },
         "runtime": {
           "Syncfusion.Server.Base.Data.Core.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         },
         "compile": {
           "Syncfusion.Server.Base.Data.Core.dll": {}
         }
       },
-      "Syncfusion.Server.Base.DataClasses.Core/16.1.12": {
+      "Syncfusion.Server.Base.DataClasses.Core/16.1.14": {
         "dependencies": {
           "AWS.Logger.Log4net": "4.1.0",
           "AWSSDK.S3": "4.0.101.4",
           "ClosedXML": "0.105.0",
           "CsvHelper.Excel.Core": "27.2.1",
           "Newtonsoft.Json": "13.0.4",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.Localization": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.Localization": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
           "System.Configuration.ConfigurationManager": "9.0.18",
           "log4net": "3.3.1"
         },
         "runtime": {
           "Syncfusion.Server.Base.DataClasses.Core.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         },
         "compile": {
           "Syncfusion.Server.Base.DataClasses.Core.dll": {}
         }
       },
-      "Syncfusion.Server.Base.Encryption/16.1.12": {
+      "Syncfusion.Server.Base.Encryption/16.1.14": {
         "dependencies": {
           "Newtonsoft.Json": "13.0.4",
-          "Syncfusion.Server.Base.Logger": "16.1.12"
+          "Syncfusion.Server.Base.Logger": "16.1.14"
         },
         "runtime": {
           "Syncfusion.Server.Base.Encryption.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         },
         "compile": {
           "Syncfusion.Server.Base.Encryption.dll": {}
         }
       },
-      "Syncfusion.Server.Base.LicenseManagement.Core/16.1.12": {
+      "Syncfusion.Server.Base.LicenseManagement.Core/16.1.14": {
         "dependencies": {
           "ClosedXML": "0.105.0",
           "Newtonsoft.Json": "13.0.4",
           "Syncfusion.Bold.Core": "3.5.1",
-          "Syncfusion.Server.Base.Core": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses.Core": "16.1.12",
-          "Syncfusion.Server.Base.Encryption": "16.1.12",
-          "Syncfusion.Server.Base.Resources.Storage.Core": "16.1.12"
+          "Syncfusion.Server.Base.Core": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses.Core": "16.1.14",
+          "Syncfusion.Server.Base.Encryption": "16.1.14",
+          "Syncfusion.Server.Base.Resources.Storage.Core": "16.1.14"
         },
         "runtime": {
           "Syncfusion.Server.Base.LicenseManagement.Core.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         },
         "compile": {
           "Syncfusion.Server.Base.LicenseManagement.Core.dll": {}
         }
       },
-      "Syncfusion.Server.Base.Localization/16.1.12": {
+      "Syncfusion.Server.Base.Localization/16.1.14": {
         "runtime": {
           "Syncfusion.Server.Base.Localization.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         },
         "compile": {
           "Syncfusion.Server.Base.Localization.dll": {}
         }
       },
-      "Syncfusion.Server.Base.Logger/16.1.12": {
+      "Syncfusion.Server.Base.Logger/16.1.14": {
         "dependencies": {
           "AWS.Logger.Log4net": "4.1.0",
           "AWSSDK.S3": "4.0.101.4",
           "Microsoft.ApplicationInsights.Log4NetAppender": "2.21.0",
-          "Syncfusion.Server.Base.Telemetry.Contracts": "16.1.12",
+          "Syncfusion.Server.Base.Telemetry.Contracts": "16.1.14",
           "System.Configuration.ConfigurationManager": "9.0.18",
           "log4net": "3.3.1"
         },
         "runtime": {
           "Syncfusion.Server.Base.Logger.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         },
         "compile": {
           "Syncfusion.Server.Base.Logger.dll": {}
         }
       },
-      "Syncfusion.Server.Base.MarkdownSharp.Core/16.1.12": {
+      "Syncfusion.Server.Base.MarkdownSharp.Core/16.1.14": {
         "dependencies": {
           "System.Configuration.ConfigurationManager": "9.0.18"
         },
         "runtime": {
           "Syncfusion.Server.Base.MarkdownSharp.Core.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         },
         "compile": {
           "Syncfusion.Server.Base.MarkdownSharp.Core.dll": {}
         }
       },
-      "Syncfusion.Server.Base.Middlewares/16.1.12": {
+      "Syncfusion.Server.Base.Middlewares/16.1.14": {
         "dependencies": {
           "ClosedXML": "0.105.0",
           "Microsoft.ApplicationInsights.AspNetCore": "2.21.0",
           "Microsoft.Graph": "6.1.0",
           "Microsoft.Kiota.Abstractions": "2.0.0",
           "Syncfusion.Bold.Core": "3.5.1",
-          "Syncfusion.Server.Base.Core": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.Observability": "16.1.12",
-          "Syncfusion.Server.Base.Telemetry.Contracts": "16.1.12"
+          "Syncfusion.Server.Base.Core": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.Observability": "16.1.14",
+          "Syncfusion.Server.Base.Telemetry.Contracts": "16.1.14"
         },
         "runtime": {
           "Syncfusion.Server.Base.Middlewares.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         },
         "compile": {
           "Syncfusion.Server.Base.Middlewares.dll": {}
         }
       },
-      "Syncfusion.Server.Base.Observability/16.1.12": {
+      "Syncfusion.Server.Base.Observability/16.1.14": {
         "dependencies": {
           "OpenTelemetry.Exporter.Console": "1.15.3",
           "OpenTelemetry.Exporter.OpenTelemetryProtocol": "1.21.0",
@@ -2915,67 +2916,67 @@
           "OpenTelemetry.Instrumentation.Http": "1.21.0",
           "Sentry.Extensions.Logging": "6.6.0",
           "Sentry.OpenTelemetry": "6.6.0",
-          "Syncfusion.Server.Base.Telemetry.Contracts": "16.1.12"
+          "Syncfusion.Server.Base.Telemetry.Contracts": "16.1.14"
         },
         "runtime": {
           "Syncfusion.Server.Base.Observability.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         },
         "compile": {
           "Syncfusion.Server.Base.Observability.dll": {}
         }
       },
-      "Syncfusion.Server.Base.Resources.Storage.Core/16.1.12": {
+      "Syncfusion.Server.Base.Resources.Storage.Core/16.1.14": {
         "dependencies": {
           "AWS.Logger.Log4net": "4.1.0",
           "AWSSDK.S3": "4.0.101.4",
           "Azure.Storage.Blobs": "12.29.2",
           "ClosedXML": "0.105.0",
           "Microsoft.Azure.Storage.Blob": "11.2.3",
-          "Syncfusion.Server.Base.DataClasses.Core": "16.1.12",
-          "Syncfusion.Server.Base.Logger": "16.1.12",
-          "Syncfusion.Server.Base.TemplateGenerator": "16.1.12",
+          "Syncfusion.Server.Base.DataClasses.Core": "16.1.14",
+          "Syncfusion.Server.Base.Logger": "16.1.14",
+          "Syncfusion.Server.Base.TemplateGenerator": "16.1.14",
           "log4net": "3.3.1"
         },
         "runtime": {
           "Syncfusion.Server.Base.Resources.Storage.Core.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         },
         "compile": {
           "Syncfusion.Server.Base.Resources.Storage.Core.dll": {}
         }
       },
-      "Syncfusion.Server.Base.Telemetry.Contracts/16.1.12": {
+      "Syncfusion.Server.Base.Telemetry.Contracts/16.1.14": {
         "runtime": {
           "Syncfusion.Server.Base.Telemetry.Contracts.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         },
         "compile": {
           "Syncfusion.Server.Base.Telemetry.Contracts.dll": {}
         }
       },
-      "Syncfusion.Server.Base.TemplateGenerator/16.1.12": {
+      "Syncfusion.Server.Base.TemplateGenerator/16.1.14": {
         "dependencies": {
           "ClosedXML": "0.105.0",
-          "Syncfusion.Server.Base.DataClasses.Core": "16.1.12"
+          "Syncfusion.Server.Base.DataClasses.Core": "16.1.14"
         },
         "runtime": {
           "Syncfusion.Server.Base.TemplateGenerator.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         },
         "compile": {
           "Syncfusion.Server.Base.TemplateGenerator.dll": {}
         }
       },
-      "Syncfusion.Server.Base.TenantManagement.Client.Core/16.1.12": {
+      "Syncfusion.Server.Base.TenantManagement.Client.Core/16.1.14": {
         "dependencies": {
           "AWS.Logger.Log4net": "4.1.0",
           "AWSSDK.S3": "4.0.101.4",
@@ -2985,14 +2986,14 @@
           "OCI.DotNetSDK.Common": "106.0.0",
           "OCI.DotNetSDK.Objectstorage": "106.0.0",
           "Syncfusion.Bold.Core": "3.5.1",
-          "Syncfusion.Server.Base.Core": "16.1.12",
-          "Syncfusion.Server.Base.DataClasses.Core": "16.1.12",
+          "Syncfusion.Server.Base.Core": "16.1.14",
+          "Syncfusion.Server.Base.DataClasses.Core": "16.1.14",
           "log4net": "3.3.1"
         },
         "runtime": {
           "Syncfusion.Server.Base.TenantManagement.Client.Core.dll": {
-            "assemblyVersion": "16.1.12.0",
-            "fileVersion": "16.1.12.0"
+            "assemblyVersion": "16.1.14.0",
+            "fileVersion": "16.1.14.0"
           }
         },
         "compile": {
@@ -4902,7 +4903,7 @@
         },
         "compileOnly": true
       },
-      "System.Text.Json/10.0.4": {
+      "System.Text.Json/10.0.16": {
         "compileOnly": true
       },
       "System.Text.RegularExpressions/4.3.1": {
@@ -4911,7 +4912,7 @@
     }
   },
   "libraries": {
-    "Syncfusion.TenantManagement.Core/16.1.12": {
+    "Syncfusion.TenantManagement.Core/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
@@ -5028,12 +5029,12 @@
       "path": "azure.storage.common/12.28.0",
       "hashPath": "azure.storage.common.12.28.0.nupkg.sha512"
     },
-    "Bold.Licensing/16.1.12": {
+    "Bold.Licensing/16.1.14": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-OzbSzA7lRVmWUb9axJHvRa9eNh7bduvwwwfk2hzbXCIvCT4GF4/gfp6j4wLM6/rwvRcNyUuKreq59THOXq9Lzw==",
-      "path": "bold.licensing/16.1.12",
-      "hashPath": "bold.licensing.16.1.12.nupkg.sha512"
+      "sha512": "sha512-5LmfNkjIYB9/+zDDbW7sKLa/ZhKIGo/Wui+RjmjnUvYCxceBKDjUCXuzFCBcbmMQX5zG3lpvImvK7yoX/LBxKg==",
+      "path": "bold.licensing/16.1.14",
+      "hashPath": "bold.licensing.16.1.14.nupkg.sha512"
     },
     "BouncyCastle.Cryptography/2.6.2": {
       "type": "package",
@@ -5301,12 +5302,12 @@
       "path": "microsoft.bcl.asyncinterfaces/10.0.9",
       "hashPath": "microsoft.bcl.asyncinterfaces.10.0.9.nupkg.sha512"
     },
-    "Microsoft.Bcl.Cryptography/10.0.2": {
+    "Microsoft.Bcl.Cryptography/10.0.16": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-LG9Yll3B5aNpxv0+D47g6LiOiKBIlodhcHdQwcYzo8VeexFLGqx5ymetmA2aBRyo9cCcWsQWrFsdbsr8LvmWDw==",
-      "path": "microsoft.bcl.cryptography/10.0.2",
-      "hashPath": "microsoft.bcl.cryptography.10.0.2.nupkg.sha512"
+      "sha512": "sha512-RwBTKBhOWE9vu8iX9RQPoEooRSaBwGdQMK+fRRjzan21cmjstnitC5d31xmxzdtXnpxXSFVhw1GZFOIo7NTHkA==",
+      "path": "microsoft.bcl.cryptography/10.0.16",
+      "hashPath": "microsoft.bcl.cryptography.10.0.16.nupkg.sha512"
     },
     "Microsoft.CodeAnalysis.Common/4.0.0": {
       "type": "package",
@@ -5903,77 +5904,77 @@
       "path": "zstring/2.6.0",
       "hashPath": "zstring.2.6.0.nupkg.sha512"
     },
-    "Syncfusion.Server.API.Base.Core/16.1.12": {
+    "Syncfusion.Server.API.Base.Core/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.Core/16.1.12": {
+    "Syncfusion.Server.Base.Core/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.Data.Core/16.1.12": {
+    "Syncfusion.Server.Base.Data.Core/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.DataClasses.Core/16.1.12": {
+    "Syncfusion.Server.Base.DataClasses.Core/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.Encryption/16.1.12": {
+    "Syncfusion.Server.Base.Encryption/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.LicenseManagement.Core/16.1.12": {
+    "Syncfusion.Server.Base.LicenseManagement.Core/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.Localization/16.1.12": {
+    "Syncfusion.Server.Base.Localization/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.Logger/16.1.12": {
+    "Syncfusion.Server.Base.Logger/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.MarkdownSharp.Core/16.1.12": {
+    "Syncfusion.Server.Base.MarkdownSharp.Core/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.Middlewares/16.1.12": {
+    "Syncfusion.Server.Base.Middlewares/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.Observability/16.1.12": {
+    "Syncfusion.Server.Base.Observability/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.Resources.Storage.Core/16.1.12": {
+    "Syncfusion.Server.Base.Resources.Storage.Core/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.Telemetry.Contracts/16.1.12": {
+    "Syncfusion.Server.Base.Telemetry.Contracts/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.TemplateGenerator/16.1.12": {
+    "Syncfusion.Server.Base.TemplateGenerator/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
     },
-    "Syncfusion.Server.Base.TenantManagement.Client.Core/16.1.12": {
+    "Syncfusion.Server.Base.TenantManagement.Client.Core/16.1.14": {
       "type": "project",
       "serviceable": false,
       "sha512": ""
@@ -7627,12 +7628,12 @@
       "path": "system.security.cryptography.xml/10.0.13",
       "hashPath": "system.security.cryptography.xml.10.0.13.nupkg.sha512"
     },
-    "System.Text.Json/10.0.4": {
+    "System.Text.Json/10.0.16": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-1tRPRt8D/kzjGL7em1uJ3iJlvVIC3G/sZJ+ZgSvtVYLXGGO26Clkqy2b5uts/pyR706Yw8/xA7exeI2PI50dpw==",
-      "path": "system.text.json/10.0.4",
-      "hashPath": "system.text.json.10.0.4.nupkg.sha512"
+      "sha512": "sha512-z6dXhGH77lAOQXKUUmYMlAWXsLAnORVqAMRzrQ8ZluLGw9wVar2UY54GIlvf+Bw8U0ZsjH0pAq1B+SPoguDHJg==",
+      "path": "system.text.json/10.0.16",
+      "hashPath": "system.text.json.10.0.16.nupkg.sha512"
     },
     "System.Text.RegularExpressions/4.3.1": {
       "type": "package",

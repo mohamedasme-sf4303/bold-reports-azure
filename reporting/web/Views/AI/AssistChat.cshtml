@@ -2192,7 +2192,7 @@
             reportList: @Json.Serialize(ViewBag.ReportList),
             mentionReportList: @Json.Serialize(ViewBag.MentionReportList),
             mentionDatasetList: @Json.Serialize(ViewBag.MentionDatasetList),
-            aiservicekey: "@ViewBag.AiAssistLicenseKey",
+            aiservicekey: @Json.Serialize((string)ViewBag.AiAssistLicenseKey ?? string.Empty),
             reportServiceUrl: "@ViewBag.AiAssistReportServiceUrl"
         };
     </script>

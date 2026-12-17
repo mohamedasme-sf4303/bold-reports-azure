@@ -112,7 +112,7 @@
            </span>
        {{/if}}
        {{/if}}
-       {{if @(Convert.ToBoolean(hideExport).ToString().ToLower()) == false && !IsMultiDashboard}}
+       {{if !IsDraft && @(Convert.ToBoolean(hideExport).ToString().ToLower()) == false && !IsMultiDashboard}}
            <span class="grid-hover-options" title="@T["Export"]" data-item-id="{{:Id}}" data-item-name="{{:Name}}" data-category-id="{{:Id}}" data-category-name="{{:CategoryName}}" id="export-report">
                 <i class="su su-upload"></i>
            </span>

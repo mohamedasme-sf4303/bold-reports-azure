@@ -2237,6 +2237,19 @@
         <member name="P:BoldReports.Ai.Base.Helpers.Agents.ReportsRouteState.RouterModelFailed">
             <summary>Gets or sets a value indicating whether the router model failed in this session: the router uses the chat's model.</summary>
         </member>
+        <member name="T:BoldReports.Ai.Base.Helpers.AiServiceKeyDecryptor">
+            <summary>
+            Decrypts the AI service key that the server sends in the <c>X-Report-AI-Key</c> header.
+            </summary>
+        </member>
+        <member name="M:BoldReports.Ai.Base.Helpers.AiServiceKeyDecryptor.Decrypt(System.String)">
+            <summary>
+            Decrypts the header value with the server's token cryptography. Values without the <c>enc:</c> prefix
+            (older clients) are returned unchanged.
+            </summary>
+            <param name="headerValue">The header value as received.</param>
+            <returns>The clear text key, or an empty string when it cannot be decrypted.</returns>
+        </member>
         <member name="T:BoldReports.Ai.Base.Helpers.AmountUpdateHelper">
             <summary>
             Helper class for managing and updating the cost of each request to OpenAI based on token usage.

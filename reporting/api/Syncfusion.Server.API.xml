@@ -4,6 +4,12 @@
         <name>Syncfusion.Server.API</name>
     </assembly>
     <members>
+        <member name="T:Syncfusion.Server.API.ActionFilters.AiServiceActionFilter">
+            <summary>
+            Allows a request only when it comes from the Reports AI service or the designer (data) service: a valid, recent
+            <c>X-Internal-App</c> header that names one of them, sent to the local (internal) Reports API address.
+            </summary>
+        </member>
         <member name="M:Syncfusion.Server.API.ActionFilters.ApiItemAddActionFilterAttribute.IsOwnDefaultCategoryReport(System.Object,Syncfusion.Server.Base.Item.IItemManagement,System.Int32)">
             <summary>
             Returns true when the request's ItemId is a report in the user's own My Reports category.

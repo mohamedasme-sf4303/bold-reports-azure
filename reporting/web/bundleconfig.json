@@ -42,7 +42,7 @@
     "inputFiles": [
       "wwwroot/Scripts/AI/AssistChat.js"
     ],
-    "integrity": "sha384-l9d97PGFsg0H08vp2Wtx2iBEH9HdWKx13EZPbaqLaInPkg8LJSmGMICFy1s1v0A6"
+    "integrity": "sha384-1DqgSR45OI7BEL++csXN+Mt4sRGNbDji1irXW8BiAV2B1qt2EJ+YfyWLbH8OgazV"
   },
   {
     "outputFileName": "wwwroot/cdn/css/create-slideshow.min.css",
@@ -1122,7 +1122,7 @@
       "wwwroot/Scripts/Items/external.sites.js",
       "wwwroot/Scripts/Core/ServerCommon.js"
     ],
-    "integrity": "sha384-R5aaPVdXJFiOqo2OoAJW1pdUz8Q2p3TJSKY1r3Nl+6RDXTrwkUU8esXY6hltfuj6"
+    "integrity": "sha384-K6aP3BBL4HyGj9Xc5JXR49AMCqVBRx5cDT5eeNl7cALgU88Kj5NzrNVYgLl6Qspp"
   },
   {
     "outputFileName": "wwwroot/cdn/css/itemversion.min.css",

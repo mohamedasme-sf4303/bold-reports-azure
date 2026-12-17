@@ -1107,6 +1107,21 @@
             Gets the request origin, preserving HTTPS reported by a reverse proxy.
             </summary>
         </member>
+        <member name="T:BoldReports.Ai.Service.Infrastructure.McpTokenRequestHelper">
+            <summary>
+            Reads the MCP authorization token from the <c>X-McpToken</c> request header.
+            </summary>
+        </member>
+        <member name="M:BoldReports.Ai.Service.Infrastructure.McpTokenRequestHelper.ApplyTokenHeader(Microsoft.AspNetCore.Http.HttpRequest,System.String)">
+            <summary>
+            Puts the token from the <c>X-McpToken</c> header into the request body's <c>mcpAuthorization</c> property,
+            so the rest of the service reads it from one place. When the header is absent (older clients that send the
+            token in the body) the body is returned unchanged.
+            </summary>
+            <param name="request">The current HTTP request.</param>
+            <param name="jsonBody">The request body as JSON.</param>
+            <returns>The JSON body that carries the token.</returns>
+        </member>
         <member name="T:BoldReports.Ai.Service.Infrastructure.SseResponseHelper">
             <summary>
             Provides reusable helpers for Server-Sent Events (SSE) streaming responses.
